@@ -1,5 +1,7 @@
 # Another Eden — 변경 기록 (append-only, 최신이 위)
 
+- 2026-11-29 | ai | guides/grasta.md, characters/guildna.md·altena.md·aldo.md, guides/meikyoukai.md·kaisei.md·slash_party.md, raids/muru_ankun.md, glossary.md·index.md·backlog.md | 글래스터 문서에 陣の呪 7종·大樹の陰バッジ·받기 내성 글래스터·常勝 계열을 넣고 不退転·重装 배지 입수처, 常勝ノ盃 5%/10% 갈림, ヒートカッター獲得バッジ 표기를 바로잡음 | Seesaa 「グラスタ一覧」·「バッジ一覧」·「封じられし禍つ魍魎の試練」·「サイラス」
+
 - 2026-11-28 | ai | characters/akane_alter.md·isuka.md·claude_es.md·komachi_as.md 신규, guides/slash_party.md·earth_party.md·meta_characters.md, glossary.md·index.md·backlog.md | 베기·땅 파티가 멤버로 소개한 국화의 검객 아카네·이스카·클로드(ES)·코마치(AS) 카드를 쓰고 파티 문서와 명단에서 링크함 | Seesaa 「菊花の剣客」·「イスカ」·「クロード(エクストラスタイル)」·「コマチ(アナザースタイル)」
 
 - 2026-11-27 | ai | raids/arekuto.md 신규, guides/wind_party.md·zone.md·meta_equipment.md·superbosses.md·rasen_no_kioku.md·thunder_party.md, characters/tsubame_alter.md·cyan_scyther_as.md·zidane.md·guildna.md, glossary.md·index.md·backlog.md | 憂う死神のアレクト 강적 문서를 쓰고 바람 파티에 Ver3.12.10 이후 편성을 모으며 ZONE 어빌리티 표의 출처 차이와 새 어빌리티 셋, 精霊 무기 주의를 넣음 | Seesaa 「憂う死神のアレクト」·「碧光の鎌使い(アナザースタイル)」·「烏夜の隠密」·「ジタン」·「ZONE・応援効果まとめ」·「ミナルカ(アナザースタイル)」

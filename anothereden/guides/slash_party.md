@@ -10,9 +10,10 @@ sources:
   - https://anothereden.game-info.wiki/d/%A5%F4%A5%A3%A5%AF%A5%C8 (Seesaa Wiki 「ヴィクト」, 2026-04-05 수정본)
   - https://anothereden.game-info.wiki/d/%A5%B8%A5%EB%A5%D0%A1%BC%28%A5%A2%A5%CA%A5%B6%A1%BC%A5%B9%A5%BF%A5%A4%A5%EB%29 (Seesaa Wiki 「ジルバー(アナザースタイル)」, 2025-08-04 수정본)
   - https://anothereden.game-info.wiki/d/ZONE%A1%A6%B1%FE%B1%E7%B8%FA%B2%CC%A4%DE%A4%C8%A4%E1 (Seesaa Wiki 「ZONE・応援効果まとめ」, 2026-11-13 수정본. 煌斬陣 배율)
+  - https://anothereden.game-info.wiki/d/%A5%D0%A5%C3%A5%B8%B0%EC%CD%F7 (Seesaa Wiki 「バッジ一覧」, 2025-08-23 수정본. ヒートカッター獲得バッジ)
   - 사이트 데이터 ae_translation_all (동료·퍼스널리티 표기)
 created: 2026-11-19
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # 베기 파티 (煌斬陣 편성)
@@ -81,7 +82,7 @@ updated: 2026-11-28
 
 ### 무속성 베기 (Seesaa 「ジルバー(アナザースタイル)」, 2025-08)
 
-전위 심홍의 사자 이루루(베기 ANOTHER ZONE + 追撃) · 클로드(ES)(서포터) · [마츠리카](../characters/mazrika.md)(서포터, 連携) · [질버(AS)](../characters/zilva_as.md), 후위 이루루 · 베네디트(글래스터 담당). 마츠리카의 공격은 주로 마법이라 「ヒートカッター習得バッジ」나 「水ノ斬<斧>」로 베기를 하게 해 둔다. 버디 릴레노로 베기 ANOTHER ZONE을 다시 편다. 질버(AS)는 「絶影」·「残香」으로 煌斬陣 아래 혼자 1턴에 AF 게이지 +30%를 번다.
+전위 심홍의 사자 이루루(베기 ANOTHER ZONE + 追撃) · 클로드(ES)(서포터) · [마츠리카](../characters/mazrika.md)(서포터, 連携) · [질버(AS)](../characters/zilva_as.md), 후위 이루루 · 베네디트(글래스터 담당). 마츠리카의 공격은 주로 마법이라 「ヒートカッター獲得バッジ」(知性 비례 불 베기)나 「水ノ斬<斧>」로 베기를 하게 해 둔다. 버디 릴레노로 베기 ANOTHER ZONE을 다시 편다. 질버(AS)는 「絶影」·「残香」으로 煌斬陣 아래 혼자 1턴에 AF 게이지 +30%를 번다.
 
 ### 다른 문서의 편성
 
