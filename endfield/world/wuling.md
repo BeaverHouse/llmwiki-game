@@ -1,7 +1,7 @@
 ---
 title: 무릉 (Wuling)
 type: guide
-aliases: [무릉, Wuling, 武陵, 무릉 과학 개발 구역, 무릉성, 무릉 대균열, 청파채, 수돈, 응룡 관문, 응룡 특수부대, Yinglung Special Task Force, 봉, Summit, 언, Phrase, 북쪽 금지 구역, North Wuling Exclusion Zone, 담검당, Tanjian Hall, 축 교관, Instructor Zhu, 진뢰, Blitzcrash, 창적, Cangzei Pirates, 이당가, Ruan Lin, 장검 골짜기, Sword Vault Dale, Deep Vaulted Steel, 침식 안개, Blight Miasma, 메인 스토리 2장, 수명, Suiming, 遂明, 여소귀, Yu Shigui, Bell of Recollection, Waking Bell, 선조의 샘, Ancestral Spring, Patron of the Spring, Du Ming, Marker Stone, 首礎, 수돈 내부, Marker Stone Interiors, 잔영, Æthillu, 원 천사, Tianshi Ruan, 무릉성 순찰대, Wuling Watchguards, 가반, Jia Ban, 철묘, Iron Boatswain, 수구, Rusty Hook, 도시 건설관, Urban Development Hall, 영수벽, Eternal Wall, 안사원, Serenity Garden, 공적비, Merit Stones, 귀환의 종소리, 기억의 종소리, 상진, Shang Jin, 알림종, 삼도종, Bell of Three Presences, 검이 숨겨진 골짜기, 연효무, Lian Xiaowu, 월턴, Walton, 유적 검 기둥, Ancient Sword Stele, 샘의 나그네, 두명, Du Ming, 슬픔은 늘 소리 없이 찾아온다, 침묵 속에 울려 퍼지는 슬픔, 무명검록, 무명의 칼날, Nameless Blades, 돌아갈 길이 없다, 닿을 수 없는 고향, Home Beyond Reach, 전우, Comrades, 강정구, 강정무, 강 천사, 능월, 옛 인연과의 재회, Old Acquaintance, 해묵, Xi Mo, 심교아, Shen Jiao'e, 실험 구역, Test Area, 다시 찾아온 봄, Spring's Return, 육령향, Lu Lingxiang, C형 천사장, Type-C Tianshi Pillar, C형 보조 기둥, Type-C Auxiliary Pillar, 기계 핵심 모듈, 경위 논밭, Meridian Grids, 정수 노드, Purification Node, 언녕, Yan Ning, 응룡 전갑, Yinglung War Case, 조, Brightfire, 령, Frigid, 구체원석충, 봉수장, Balepyre Tower, 골짜기의 검 기둥, Cliffside Riddles of Steel, 모서, 시민 광장, Citizen Square, 침식의 그림자 관찰 일지, Blightshade Watch, 하지, 과거의 보물, Treasures of the Past, 낙안, 순조부, 내 손안의 구세주, Palm-Top Savior, 식양 호리병, 좌고언, Zuo Guyan, 료무흔, 백상, 옛 댐, 진균 생태원, 거대 버섯을 향해서, 취기가 지나고, 로저, 시브카, 이이릴, L329 특수 사건]
+aliases: [무릉, Wuling, 武陵, 무릉 과학 개발 구역, 무릉성, 무릉 대균열, 청파채, 수돈, 응룡 관문, 응룡 특수부대, Yinglung Special Task Force, 봉, Summit, 언, Phrase, 북쪽 금지 구역, North Wuling Exclusion Zone, 담검당, Tanjian Hall, 축 교관, Instructor Zhu, 진뢰, Blitzcrash, 창적, Cangzei Pirates, 이당가, Ruan Lin, 장검 골짜기, Sword Vault Dale, Deep Vaulted Steel, 침식 안개, Blight Miasma, 메인 스토리 2장, 수명, Suiming, 遂明, 여소귀, Yu Shigui, Bell of Recollection, Waking Bell, 선조의 샘, Ancestral Spring, Patron of the Spring, Du Ming, Marker Stone, 首礎, 수돈 내부, Marker Stone Interiors, 잔영, Æthillu, 원 천사, Tianshi Ruan, 무릉성 순찰대, Wuling Watchguards, 가반, Jia Ban, 철묘, Iron Boatswain, 수구, Rusty Hook, 도시 건설관, Urban Development Hall, 영수벽, Eternal Wall, 안사원, Serenity Garden, 공적비, Merit Stones, 귀환의 종소리, 기억의 종소리, 상진, Shang Jin, 알림종, 삼도종, Bell of Three Presences, 검이 숨겨진 골짜기, 연효무, Lian Xiaowu, 월턴, Walton, 유적 검 기둥, Ancient Sword Stele, 샘의 나그네, 두명, Du Ming, 슬픔은 늘 소리 없이 찾아온다, 침묵 속에 울려 퍼지는 슬픔, 무명검록, 무명의 칼날, Nameless Blades, 돌아갈 길이 없다, 닿을 수 없는 고향, Home Beyond Reach, 전우, Comrades, 강정구, 강정무, 강 천사, 능월, 옛 인연과의 재회, Old Acquaintance, 해묵, Xi Mo, 심교아, Shen Jiao'e, 실험 구역, Test Area, 다시 찾아온 봄, Spring's Return, 육령향, Lu Lingxiang, C형 천사장, Type-C Tianshi Pillar, C형 보조 기둥, Type-C Auxiliary Pillar, 기계 핵심 모듈, 경위 논밭, Meridian Grids, 정수 노드, Purification Node, 언녕, Yan Ning, 응룡 전갑, Yinglung War Case, 조, Brightfire, 령, Frigid, 구체원석충, 봉수장, Balepyre Tower, 골짜기의 검 기둥, Cliffside Riddles of Steel, 모서, 시민 광장, Citizen Square, 침식의 그림자 관찰 일지, Blightshade Watch, 하지, 과거의 보물, Treasures of the Past, 낙안, 순조부, 내 손안의 구세주, Palm-Top Savior, 식양 호리병, 좌고언, Zuo Guyan, 료무흔, 백상, 옛 댐, 진균 생태원, 거대 버섯을 향해서, 취기가 지나고, 로저, 시브카, 이이릴, L329 특수 사건, 드래곤 버블 여행기, Chubby Lung Journey, 식양 드래곤 버블, Xiranite Chubby Lung, 천장, sky pole]
 sources:
   - https://namu.wiki/w/명일방주:%20엔드필드/지역 (수명·장검 골짜기·수돈 문단 포함, 2026-11-03 수정본, 2026-11-04 열람, CC BY-NC-SA 2.0 KR)
   - https://namu.wiki/w/명일방주:%20엔드필드/등장인물%20및%20세력 (청파채·봉·수구와 철묘 문단 포함, 2026-10-25 수정본, 2026-11-05 열람, CC BY-NC-SA 2.0 KR)
@@ -29,6 +29,7 @@ sources:
   - https://warfarin.wiki/en/missions/sm2l4m5 · sm2l4m6 · sm2l5m1 · sm2l5m3 (같은 임무의 영어 이름과 대사, 2026-11-23 열람)
   - https://warfarin.wiki/kr/missions/gm02m17 · gm02m18 · gm02m19 (무명검록(1)~(3)) · gm02m21 (돌아갈 길이 없다) · gm02m15 (골짜기의 검 기둥) · gm02m27 (귀환의 종소리) · gm02m8 (종이 세 번 울릴 때) 한국어 대사와 목표, /en/missions/gm02m15 · gm02m18 · gm02m19 · gm02m21 영어 대사, v1.6 데이터, 2026-11-25 열람 · gm02m20 (침식의 그림자 관찰 일지) · gm02m23 (과거의 보물) 한국어 대사와 목표, v1.7 데이터, 2026-11-27 열람
   - https://warfarin.wiki/kr/missions/a1m8d1 · a1m8d2 · a1m8d3 (내 손안의 구세주(1)~(3)) · gm02m28 (거대 버섯을 향해서) · sm2l11m1 (취기가 지나고) 한국어 대사와 목표 · /kr/medals/dam-treader (댐 여행자 훈장), v1.7 데이터, 2026-11-28 열람
+  - https://warfarin.wiki/kr/missions/a1m16d1 · a1m16d2 · a1m16d3 · a1m16d4 (드래곤 버블 여행기(1)~(3)) 한국어 대사와 목표, /en/missions/a1m16d1 · a1m16d2 · a1m16d3 영어 대사, v1.7 데이터, 2026-11-29 열람
   - https://endfield.wiki.gg/wiki/AIC_Support:_Palm-Top_Savior (내 손안의 구세주의 이벤트 이름, 2026-09-17 수정본, 2026-11-28 열람)
   - https://endfield.wiki.gg/wiki/Nameless_Blades_III (2026-09-05 수정본, 영어 임무 목표와 감시 작전 보고서, 2026-11-22 열람)
   - https://endfield.wiki.gg/wiki/North_Wuling_Exclusion_Zone (2026-10-19 수정본)
@@ -47,7 +48,7 @@ sources:
   - https://gamewith.net/akendfield/73207 (영문 챕터명)
   - https://appmedia.jp/?p=79690247 (일본어 지명)
 created: 2026-10-18
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # 무릉 (Wuling)
@@ -150,7 +151,7 @@ updated: 2026-11-28
 3. 전우 · 기념: 철묘는 청파채 주민인 자신이 부탁할 수 없다며 형의 이름을 영수벽에 몰래 새기려 하지만, 벽에는 이미 '강정구'와 '수구'가 새로 새겨져 있다. 진천우는 수구의 본명을 아는 미브가 새겼다고 짐작한다. 추도식에서 미브는 이곳에 잠든 이들이 진정한 승리자라며 애도한다.
 4. 전우 · 내일: 도시 건설관의 고장 난 천사장을 고친다. 철묘는 다음 주 수습 순찰대원이 되면 사고가 잦은 수돈 쪽 근무를 신청해 할아버지와 형을 지키겠다고 말한다.
 
-endfield.wiki.gg 명단에는 여풍도 수습 대원으로 올라 있고, 그 밖에 Huang Di, Ji Bing, Lan Shan, Li Liangliang, Li Zhui, Liu, Ren Zhenyun, Yan Lin, Yu Shi, Zuo Guyan이 대원으로 적혀 있다. Zuo Guyan은 「[내 손안의 구세주](#내-손안의-구세주)」와 「드래곤 버블 여행기」의 순찰대원 좌고언이다. 여풍이 순찰대 소속이라는 게임 안 기록은 확인하지 못했다.
+endfield.wiki.gg 명단에는 여풍도 수습 대원으로 올라 있고, 그 밖에 Huang Di, Ji Bing, Lan Shan, Li Liangliang, Li Zhui, Liu, Ren Zhenyun, Yan Lin, Yu Shi, Zuo Guyan이 대원으로 적혀 있다. Zuo Guyan은 「[내 손안의 구세주](#내-손안의-구세주)」와 「[드래곤 버블 여행기](#드래곤-버블-여행기)」의 순찰대원 좌고언이다. 여풍이 순찰대 소속이라는 게임 안 기록은 확인하지 못했다.
 
 ### 청파채
 
@@ -190,6 +191,14 @@ endfield.wiki.gg 명단에는 여풍도 수습 대원으로 올라 있고, 그 �
 3. 내 손안의 구세주(3): 료무흔과 함께 죽순을 캐러 다니던 화이가 아침에 다른 사람들과 숲에 나간 뒤 침식이 심해져 돌아오지 않는다. 주민들은 호리병으로도 못 막을까 봐 나서지 못한다. 새 호리병을 가져온 좌고언이 '무릉성에서 온 순찰대원'을 내세워 주민들을 자극하고, 관리자 일행은 수화자를 쓰러뜨려 화이 일행을 데려온다. 좌고언은 그사이 돌아갔다. 료무흔은 몇 년 전 어두운 밤 청파채로 돌아가다 수화자에게 공격받던 무릉 사람을 구했는데, 그 사람이 책에 도움받으면 반드시 갚으라고 쓰여 있다며 떠들어 그냥 가 버렸다고 말한다. 좌고언이 찾던 은인은 료무흔이다. 료무흔과 청파채 사람들은 식양 호리병을 '보물 호리병'이라 부른다.
 
 언녕은 좌고언에게 '언녕 천사님', 백상에게 '스승님'으로 불리는 천사다.
+
+#### 드래곤 버블 여행기
+
+「내 손안의 구세주」 뒤에 이어지는 이벤트 임무 세 편이다. 한국어 대사로 옮겼다. 천장(영어 sky pole)은 침식 이상을 보고하는 장치다.
+
+1. 드래곤 버블 여행기(1): 천왕 평지 밖에서 단서를 찾던 좌고언을 만난다. 좌고언은 언녕을 도와 이상 현상을 조사하고 있다. 천장이 몇몇 장소의 이상 현상을 보고했지만 순찰대원이 가 보면 아무것도 없었다. 이 천장은 응룡 특수부대가 업그레이드해 새로 들여온 모델로 북쪽 금지 구역에서도 문제가 없었고, 천사들이 여러 번 점검해도 고장은 없었다. 좌고언은 처음 보는 침식 재해일지 모른다고 본다. 순찰대원용 자동 탐지 장치는 침식을 감지하지 못해 좌고언은 직접 단서를 찾아다녔다. 관리자가 그 설계도를 개조해 침식 탐지 모듈을 넣은 드래곤 버블 모양 장치 식양 드래곤 버블을 만든다. 침식에 가까워지면 안의 식양이 빠르게 소모되고, 그때 탐지 모듈이 작동한다. 탕탕을 찾으러 왔던 진천우도 돕는다. 관리자가 생산하고 좌고언이 바깥에 설치한다.
+2. 드래곤 버블 여행기(2): 무릉 전체를 뒤졌지만 이상 데이터의 단서는 없다. 식양 드래곤 버블 덕분에 침식을 제때 처리해 사람을 구하기는 했다. 망가진 드래곤 버블을 회수하고 온 진천우가 고장 사례를 전한다. 버든비스트에게 들이받히거나 산에서 뛰어내리거나 아겔로스를 들이받다 부서졌고, 겉은 멀쩡한데 탐지 모듈만 망가진 한 대도 있었다. 진천우는 어릴 때 버든비스트에게 들이받힌 뒤 한동안 큰 소리만 들려도 버든비스트가 달려오는 줄 알았다고 말한다. 언녕과 백상이 고장을 처리한다. 기체를 처리할 수 있게 되면 중식양 드래곤 버블도 만들 수 있다.
+3. 드래곤 버블 여행기(3): 언녕과 백상이 장 책임자에게 조사 상황을 보고하러 간 사이, 관리자가 천왕 평지에서 진상을 밝힌다. 진천우와 좌고언이 구한 청파채 주민의 [식양 호리병](#내-손안의-구세주)은 주변에 침식이 있으면 식양을 뿜는다. 단기간에 만든 식양 드래곤 버블은 이 식양 때문에 탐지 데이터가 어긋나 모듈이 고장 났다. 천장은 고장이 없었다. 북쪽 금지 구역의 높은 심도에 오래 맞춰진 탓에 과적합이 생겨, 호리병이 공기 중에 뿜는 식양과 침식의 미세한 반응을 이상으로 판정했다. 관리자는 진천우의 버든비스트 이야기에서 이를 떠올렸다. 이상 데이터의 원인은 사람들에게 배포한 호리병이다. 언녕은 다른 천사들과 기술 검증을 진행한다.
 
 #### 창적
 
@@ -459,6 +468,7 @@ C형 천사장(Type-C Tianshi Pillar)과 그것을 보조하는 C형 보조 기�
 
 ## 히스토리
 
+- 2026-11-29: 청파채 절에 이벤트 임무 「드래곤 버블 여행기」(천장 이상 보고의 원인은 식양 호리병과 과적합) 추가.
 - 2026-11-28: 청파채 절에 이벤트 임무 「내 손안의 구세주」(언녕은 천사, 좌고언은 순찰대원) 추가. 1.7 하위 지역 옛 댐 절(버섯 장치, 「거대 버섯을 향해서」, 「취기가 지나고」) 추가.
 - 2026-11-27: 북쪽 금지 구역에 탐색 임무 「침식의 그림자 관찰 일지」(하지의 협동 가설)와 「과거의 보물」(낙안과 대균열 실험팀의 원시 데이터 백업) 추가.
 
