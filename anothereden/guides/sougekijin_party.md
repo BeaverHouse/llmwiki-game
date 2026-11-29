@@ -9,7 +9,7 @@ sources:
   - 강적 적성은 이 위키의 [ムル・トリオ](../raids/muru_three_parties.md), [カプトニク](../raids/kaputoniku.md), [トビノオサマ](../raids/tobinoosama.md), [マークヴァヴ](../raids/maakuvavu.md) 경유
   - 사이트 데이터 ae_character·ae_translation_all (동료 표기)
 created: 2026-11-24
-updated: 2026-11-24
+updated: 2026-11-30
 ---
 
 # 双撃陣 혼성 파티 (斬突·斬魔)
@@ -115,7 +115,7 @@ ZONE 어빌리티 수치는 [ZONE](zone.md).
 | [틸릴(ES)](../characters/thillelille_es.md) | 서포터. 마법 동료 다수가 명이라 명 버프가 맞는다. 冥 SB ANOTHER ZONE 연장으로 極・双撃陣・斬魔를 이어 가고, 連撃数 버프로 CA·「オガリンラディア」 화력을 올린다. 「星屑のバッジ」를 달면 마법 공격으로 CA도 켠다 |
 | [셴화](../characters/xianhua.md) | 마법 어태커 첫 후보. SB 「テッセラクト」 弱点看破<魔> |
 | 에바 | 원래 마법 약점인 적의 어태커. 再行動으로 CA를 빨리 쌓는다 |
-| 어둠 잠식의 몽마 | 「ドリームバイツ」 최대 4연격으로 CA 4회, MP 회수와 「マナ・ルアス」가 빨리 찬다. 魔法オーバークリティカル·魔法クリティカル 피해 버프도 건다 |
+| [어둠 잠식의 몽마](../characters/mighty_alter.md) | 「ドリームバイツ」 최대 4연격으로 CA 4회, MP 회수와 「マナ・ルアス」가 빨리 찬다. SB로 아군 전체 魔法オーバークリティカル |
 | [이즈나](../characters/izuna.md) | AF를 빨리 돌리는 마법 어태커 |
 | [고답의 요묘 네코코](../characters/necoco_alter.md) | 장기전 腕知 디버프. 받기가 필요 없으면 이즈나·어둠 잠식의 몽마·에바로 바꾼다 |
 | 엘레노아 / [애니](../characters/eni.md) / 니나 | 마법 편성의 약한 받기를 메운다. 화력은 조금 준다 |
