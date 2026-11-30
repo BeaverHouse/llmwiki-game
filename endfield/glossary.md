@@ -126,11 +126,11 @@ sources:
   - https://endfield.wiki.gg/wiki/Arsenal_Ticket · Laevatain/File (2026-11-09 열람), https://namu.wiki/w/레바테인(명일방주:%20엔드필드) (크래드 한국어 표기, 2026-11-05 수정본, CC BY-NC-SA 2.0 KR)
   - https://endfield.gryphline.com/ko-kr/news/0753 (공식 만화 <약속> 공지)
   - https://namu.wiki/w/명일방주:%20엔드필드/스토리 (이벤트 스토리 제목, 2026-11-03 수정본, CC BY-NC-SA 2.0 KR) · 이벤트별 endfield.wiki.gg 문서는 world/event_stories.md sources 참고
-  - https://warfarin.wiki/kr/missions/c37m1 · c37m2 · c37m3 · c40m1 · c40m2 · c40m3 · gm02m20 · gm02m23 (2026-11-27 열람) · a1m8d1 · a1m8d2 · a1m8d3 · a1m16d1 · gm02m28 · sm2l11m1 · /kr/medals/dam-treader (2026-11-28 열람) (한국어 대사, v1.7 데이터)
+  - https://warfarin.wiki/kr/missions/c37m1 · c37m2 · c37m3 · c40m1 · c40m2 · c40m3 · gm02m20 · gm02m23 (2026-11-27 열람) · a1m8d1 · a1m8d2 · a1m8d3 · gm02m28 · sm2l11m1 · /kr/medals/dam-treader (2026-11-28 열람) · a1m16d1 · a1m16d2 · a1m16d3와 /en/missions/a1m16d1~d3 (2026-11-29 열람) (한국어 대사, v1.7 데이터)
   - https://endfield.wiki.gg/wiki/AIC_Support:_Palm-Top_Savior (이벤트 영어 이름, Xiranite Gourd·Xiranite Jade Gourd, 2026-11-28 열람)
   - https://namu.wiki/w/명하(명일방주:%20엔드필드) · https://namu.wiki/w/케르 (오퍼레이터 스토리 이름, 명하 기본 파일·파일 자료·대사 한국어 텍스트, 2026-11-26 수정본, 2026-11-28 열람, CC BY-NC-SA 2.0 KR)
 created: 2026-10-12
-updated: 2026-11-28
+updated: 2026-11-29
 ---
 
 # 엔드필드 고유명사 표기 (ko/en/ja)
@@ -338,7 +338,7 @@ updated: 2026-11-28
 | 무릉 과학 개발 구역 | Wuling Scientific Developmental District | — | 2차 | 무릉의 정식 명칭 |
 | 무릉성 | — | — | 미확인 | 무릉의 도시 |
 | 경옥 골짜기 | Jingyu Valley | 景玉谷 | 2차 | |
-| 천왕 평지 | — | — | 미확인 | 경옥 골짜기의 청파채 주민 마을 |
+| 천왕 평지 | Sky King Flats | — | 2차 | 경옥 골짜기의 청파채 주민 마을 |
 | 장검 골짜기 | Sword Vault Dale | — | 2차 | |
 | 실험 구역 | Test Area | — | 2차 | |
 | 북쪽 금지 구역 | North Wuling Exclusion Zone | 北部封鎖区域 | 2차 | 142년 대재앙으로 생김 |
@@ -400,8 +400,11 @@ updated: 2026-11-28
 | 내 손안의 구세주 | AIC Support: Palm-Top Savior | — | 2차 | 공업 지원 이벤트의 이벤트 임무. en은 이벤트 이름 |
 | 식양 호리병 / 식양 옥 호리병 / 보물 호리병 | Xiranite Gourd / Xiranite Jade Gourd | — | 2차 | 언녕이 만든 식양 방호 장치. 보물 호리병은 청파채 사람들이 부르는 말 |
 | 좌고언 | Zuo Guyan | — | 2차 | 무릉성 순찰대원. 「내 손안의 구세주」·「드래곤 버블 여행기」 |
+| 드래곤 버블 여행기 | Chubby Lung Journey | — | 2차 | 「내 손안의 구세주」에 이어지는 이벤트 임무 |
+| 식양 드래곤 버블 / 중식양 드래곤 버블 | Xiranite Chubby Lung / Heavy Xiranite Chubby Lung | — | 2차 | 관리자가 만든 드래곤 버블 모양 침식 탐지 장치. 「드래곤 버블 여행기」 |
+| 천장 | sky pole | — | 2차 | 침식 이상을 보고하는 장치. 「드래곤 버블 여행기」 |
 | 료무흔 / 화이 | — | — | 미확인 | 청파채 주민. 「내 손안의 구세주」 |
-| 백상 | — | — | 미확인 | 언녕의 제자(「내 손안의 구세주」). 여풍 친구 백상과 같은 사람인지 확인하지 못함 |
+| 백상 | Bai Shuang | — | 2차 | 언녕의 제자(「내 손안의 구세주」·「드래곤 버블 여행기」). 여풍 친구 백상과 같은 사람인지 확인하지 못함 |
 | 안 / 숙 / 익 | Shore / Stern / Benefit | — | 2차 | 2년 전 감시 작전의 응룡 팀장. ko는 「무명검록」 대사 |
 | 절벽 아래 활터 | Cliffbottom Archery Range | 崖の下の射場 | 2차 | 티프로스 궁술 훈련 시설을 여는 임무 |
 | 사의 그림 | Si's Painting | — | 2차 | [사의 그림](content/si_painting.md) |
@@ -1407,6 +1410,7 @@ updated: 2026-11-28
 
 ## 히스토리
 
+- 2026-11-29: 「드래곤 버블 여행기」 임무 이름, 식양 드래곤 버블·천장 추가. 천왕 평지·백상의 영어 표기를 대사로 맞춤.
 - 2026-11-28: 명하 기록의 천하무평·대항전·그레이 닥터, 「내 손안의 구세주」 인물과 식양 호리병, 옛 댐 임무의 인물·장소 추가. 언녕을 천사로 적음.
 - 2026-11-27: 명하·케르 이야기의 제목·하위 임무·인물·장소, 하지·낙안과 부적 추가. Pan'an·Luoyi·Fulei를 한국어 텍스트 표기 반안·낙역·복뢰로 확정.
 - 2026-11-26: 케르 스킬·재능, 달콤한 거래·유성 돌격, 미미노, 마르스폴리스(Morospolis)·용광로 요새 추가.
