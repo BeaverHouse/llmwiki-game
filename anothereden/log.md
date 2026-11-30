@@ -1,5 +1,7 @@
 # Another Eden — 변경 기록 (append-only, 최신이 위)
 
+- 2026-12-01 | ai | characters/nina.md 신규, guides/buddies.md·zone.md·pierce_party.md·earth_party.md·crystal_party.md·meta_characters.md, characters/wryz.md·mildy.md·myrus_es.md·shion_es.md·laclair_alter.md·komachi_as.md, glossary.md·index.md·backlog.md | 니나 카드를 쓰고 버디 문서에 메어·라이리스·チクチクだま를 넣고 보라 의상의 창술사 下克上을 NS로 밝힘 | Seesaa 「ニナ」·「メア」·「竜の子」·「バディ」·「紫装の槍使い」·「義侠の猟人」·「星導覚醒キャラ一覧」·「ユーチェリカ」
+
 - 2026-11-30 | ai | characters/mildy.md·tsukiha.md·mighty_alter.md·raids/geniusu.md 신규, guides/gekkou_party.md·sougekijin_party.md·staff_party.md·fire_party.md·crystal_party.md·coa_party.md·meta_equipment.md·grasta.md·meta_characters.md·rasen_no_kioku.md·superbosses.md, characters/clughorn.md·kamlanage.md·mistrare.md, glossary.md·index.md·backlog.md | 파티 문서가 멤버로 소개한 밀디·츠키하·어둠 잠식의 몽마 카드와 悠久の守神ゲニウス 강적 문서를 쓰고 撃陣の力 6종 입수처와 エンフォース 무기를 장비 문서에 넣음 | Seesaa 「ミルディ」·「ツキハ」·「昏蝕の夢魔」·「悠久の守神ゲニウス」·「非公式隠しボス難易度表」·蝕時 맵 페이지·「トトくん集め」·「落陽の墟と暉きの守手」·「ユーディキウムの影」·「セティー」·「レンリ」·「武器一覧」
 
 - 2026-11-29 | ai | guides/grasta.md, characters/guildna.md·altena.md·aldo.md, guides/meikyoukai.md·kaisei.md·slash_party.md, raids/muru_ankun.md, glossary.md·index.md·backlog.md | 글래스터 문서에 陣の呪 7종·大樹の陰バッジ·받기 내성 글래스터·常勝 계열을 넣고 不退転·重装 배지 입수처, 常勝ノ盃 5%/10% 갈림, ヒートカッター獲得バッジ 표기를 바로잡음 | Seesaa 「グラスタ一覧」·「バッジ一覧」·「封じられし禍つ魍魎の試練」·「サイラス」

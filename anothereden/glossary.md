@@ -8,7 +8,7 @@ sources:
   - https://namu.wiki/w/알마(어나더%20에덴) (아르카나·알케미 하이·스코프 한국어 표기)
   - "user-feedback (Austin): 어나더 던전·그린 키, 베기·찌르기·타격·마법, 라이카 표기 (2026-10-27)"
 created: 2026-10-17
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # Another Eden 고유명사 표기 (ko/en/ja)
@@ -173,7 +173,8 @@ updated: 2026-11-30
 | 튜시아 | Thysía | テュシア | 사이트 | |
 | 릴레노 / 우쿨렐레 님 / 지르야 | Limil / Lord Ukulele / Jilya | リレーノ / ウクレレ様 / ジルヤ | 사이트 | |
 | 몰디 | Mordy | モルディ | 사이트 | [헬레나](characters/helena.md) 땅 편성 |
-| — | — | ライリス | 미확인 | 사이트 번역표의 라이리스(Iridian)는 일본어가 「竜の子」라 같은 버디인지 확인하지 않음 |
+| 라이리스 | Iridian | 竜の子 (ライリス) | 사이트 | 게임 표시명은 「竜の子」, 외전에서 받는 이름이 ライリス(Seesaa 「竜の子」). 같은 버디다 |
+| 메어 | Mare | メア | 사이트 | [어둠 잠식의 몽마](characters/mighty_alter.md) 세트 버디 |
 
 ## 던전·콘텐츠
 
@@ -525,6 +526,8 @@ updated: 2026-11-30
 - [환경 장비](guides/meta_equipment.md) エンフォース 무기: エンフォースパイク, エンフォースアクス, 遥かなる未来の安寧, 鈍色のコイル, 良質なフレーム片, 極太のスパイク, 瑠璃色の魔石, ユーディキウムの書, ギャラントリー
 - [글래스터](guides/grasta.md) 撃陣 추가분: 撃陣の力<水>·<斬>·<突>·<風>·<打>·<斬魔>, 最大HPダメージUP鉱石, 止まらない成長鉱石
 - [코마치(AS)](characters/komachi_as.md): 舞心, 戦姫, 優美の舞, 舞姫流槍・地薙, 舞姫流槍・大桜嵐, グリフォンアサルト, ロックスラスト, クラッシュランス, ジャベリン, 飛翔閃, 飛翔撃, コメットテイル, キングダムスピア, ブラストボルト, 背水の陣錬成, HP低下時強化<槍>, 狂星の力<槍>, 竜纏の腕輪, サクヤビメの異節, サクヤビメの証
+- [니나](characters/nina.md): コーディネイト, オートコーディネイト, ソーイング, 理の再縫, 雨糸の檻, 細糸の檻, 縫糸の檻, 返し針, ショールーム, インスピレーション, ドリーミースティッチ, アラクネの書, アラクネの証
+- [버디](guides/buddies.md) 2026-12 추가분: 味見してあげるわ, ビビッドドリーム, ペイルドリーム, イリス・フラーマ, アルカス・トゥス, アルカス・サナ, アルカス・イリス, 竜の魔喰い, 竜の加護, 竜の風域, 虹の威光, 伐竜姫のストール, 一人前の竜の大冒険, コーミア工房
 
 ## 클래스
 
@@ -555,3 +558,4 @@ updated: 2026-11-30
 | 드래고미라주 | Drago Mirage | ドラゴミラージュ | 사이트 | [에바](characters/eva.md) |
 | 타쿠하타치지히메 / 애드미럴 / 케류켈 / 사쿠야비메 | Takuhatachijihime / Admiral / Kelkale / Sakuya-bime | タクハタチヂヒメ / アドミラル / ケリュケール / サクヤビメ | 사이트 | [국화의 검객 아카네](characters/akane_alter.md) / [이스카](characters/isuka.md) NS / [클로드(ES)](characters/claude_es.md) / [코마치(AS)](characters/komachi_as.md) |
 | 무라사메 / 알페카 / 나이트메어 | Murasame / Alphecca / Nightmare | ムラサメ / アルフェッカ / ナイトメア | 사이트 | [츠키하](characters/tsukiha.md) / [밀디](characters/mildy.md) / [어둠 잠식의 몽마](characters/mighty_alter.md) |
+| 아라크네 | Arachne | アラクネ | 사이트 | [니나](characters/nina.md) |

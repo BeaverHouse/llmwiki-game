@@ -11,7 +11,7 @@ sources:
   - https://anothereden.game-info.wiki/d/%C0%B1%C6%B3%B3%D0%C0%C3%A4%AA%A4%B9%A4%B9%A4%E1%A5%AD%A5%E3%A5%E9 (Seesaa Wiki 「星導覚醒おすすめキャラ」, 2026-04-09 수정본, Ver3.15.0 기준)
   - 사이트 데이터 ae_character·ae_translation (동료 표기)
 created: 2026-11-20
-updated: 2026-11-28
+updated: 2026-12-01
 ---
 
 # 땅 파티 (地裂陣 편성)
@@ -123,7 +123,7 @@ updated: 2026-11-28
 
 ### 다른 문서의 편성
 
-- SA 뮬루스 땅 파티(로키드·코마치(AS) 교대, 마무리 턴 보라 의상의 창술사 下克上)는 [뮬루스(ES)](../characters/myrus_es.md#ns).
+- SA 뮬루스 땅 파티(로키드·코마치(AS) 교대, 마무리 턴 보라 의상의 창술사(NS) 下克上)는 [뮬루스(ES)](../characters/myrus_es.md#ns).
 - 헬레나·쿠치나와 명 땅 편성(버디 몰디 2턴 AF)은 [헬레나](../characters/helena.md).
 
 ## 배포 동료 파티

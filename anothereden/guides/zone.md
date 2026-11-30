@@ -10,7 +10,7 @@ sources:
   - https://anothereden.game-info.wiki/d/%A5%B8%A5%EB%A5%D5%A5%A1%A5%CB%A1%BC%28%A5%A2%A5%CA%A5%B6%A1%BC%A5%B9%A5%BF%A5%A4%A5%EB%29 (Seesaa Wiki 「ジルファニー(アナザースタイル)」, 2026-10-11 수정본. 「赫晶」)
   - 사이트 데이터 ae_translation_all (용어 표기)
 created: 2026-10-23
-updated: 2026-11-27
+updated: 2026-12-01
 ---
 
 # ZONE과 ANOTHER ZONE
@@ -116,7 +116,7 @@ AF 중 번개 1행동에 +20(10%)이라 AF가 길어지는 대신, AF 밖에서�
 
 ### アナザーセンス
 
-이시층 동료의 패시브로, ANOTHER ZONE 전개 시 그 동료가 전위에 있으면 켜진다. 버프·디버프 리셋을 받지 않는다. ANOTHER ZONE 연장은 전개 순간에만 판정하므로 전개 뒤 전위로 옮겨도 소용없다. 범용성이 높은 예는 보라 의상의 창술사의 下克上, 심홍의 사자 이루루의 全属性耐性 디버프.
+이시층 동료의 패시브로, ANOTHER ZONE 전개 시 그 동료가 전위에 있으면 켜진다. 버프·디버프 리셋을 받지 않는다. ANOTHER ZONE 연장은 전개 순간에만 판정하므로 전개 뒤 전위로 옮겨도 소용없다. 범용성이 높은 예는 보라 의상의 창술사(NS)의 「レヴォルシオン」(적 레벨에 따른 피해 증가, [보라 의상의 창술사(AS)](../characters/violet_lancer_as.md#파티에서)), 심홍의 사자 이루루의 全属性耐性 디버프.
 
 ## ZONE 어빌리티
 
