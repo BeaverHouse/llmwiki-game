@@ -1,7 +1,7 @@
 ---
 title: 임무 입문
 type: guide
-aliases: [임무, 지역 밀기, 노멀 임무, 하드 임무, 소탕, 3별]
+aliases: [임무, 지역 밀기, 지역 돌기, 임무 덱, 노멀 임무, 하드 임무, 소탕, 3별]
 sources:
   - "https://forum.nexon.com/bluearchive/board_view?board=1071&thread=2719467 (임무 공식 가이드, 2026-11-19 열람)"
   - "https://forum.nexon.com/bluearchive/board_view?board=1071&thread=2719479 (전투 공식 가이드, 2026-11-19 열람)"
@@ -11,7 +11,7 @@ sources:
   - "https://gall.dcinside.com/mgallery/board/view/?id=ckrgkrptkfwk&no=1051 (선생님 공략 글의 공격 타입과 장갑 짝)"
   - "user-feedback (Austin): 임무 광역 딜러는 부채꼴·원형 범위로 고르고, 폭이 좁은 직선 관통은 단일로 보며, 총력전 평가가 임무에 그대로 통하지 않음 (2026-11-19)"
 created: 2026-11-19
-updated: 2026-11-25
+updated: 2026-11-29
 ---
 
 ## 임무 구조
