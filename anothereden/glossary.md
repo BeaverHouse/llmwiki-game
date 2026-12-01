@@ -62,7 +62,7 @@ updated: 2026-12-01
 | 아나벨 | Anabel | アナベル | 사이트 | |
 | 미나르카 | Minalca | ミナルカ | 사이트 | |
 | 까마귀 밤의 밀정 츠바메 | Tsubame (Alter) | 烏夜の隠密 ツバメ | 사이트 | [까마귀 밤의 밀정 츠바메](characters/tsubame_alter.md) |
-| 니르야 | Nilya | ニルヤ | 사이트 | |
+| 니르야 | Nilya | ニルヤ | 사이트 | [니르야](characters/nilya.md) |
 | 리나리아 | Linaria | リナリア | 사이트 | [리나리아](characters/linaria.md) |
 | 시온 | Shion | シオン | 사이트 | [시온(ES)](characters/shion_es.md). テイルズ 콜라보의 시온(Shionne)과 다른 동료 |
 | 이스카 | Isuka | イスカ | 사이트 | |
@@ -86,7 +86,7 @@ updated: 2026-12-01
 | 쿨레르보 | Krervo | クレルヴォ | 사이트 | |
 | 우츠하라 | Utpalaka | ウツハラ | 사이트 | [우츠하라](characters/utsuhara.md) |
 | 마이티 | Mighty | マイティ | 사이트 | |
-| 사잔카 | Sazanca | サザンカ | 사이트 | |
+| 사잔카 | Sazanca | サザンカ | 사이트 | [아르카디아 파티](guides/arcadia_party.md) |
 | 헬레나 | Helena | ヘレナ | 사이트 | [헬레나](characters/helena.md) |
 | 플람라피스 | Flammelapis | フラムラピス | 사이트 | [플람라피스(ES)](characters/flammelapis_es.md) |
 | 이프 | Yipha | イーファ | 사이트 | |
@@ -104,7 +104,7 @@ updated: 2026-12-01
 | 국화의 검객 아카네 | Akane (Alter) | 菊花の剣客 アカネ | 사이트 | |
 | 세티 | Cetie | セティー | 사이트 | |
 | 라클레어 | Laclair | ラクレア | 사이트 | 의협의 사냥꾼 라클레어와 다른 동료 |
-| 꽃피우는 공주 츠키하 | Tsukiha (Alter) | 花咲の姫君 ツキハ | 사이트 | |
+| 꽃피우는 공주 츠키하 | Tsukiha (Alter) | 花咲の姫君 ツキハ | 사이트 | [꽃피우는 공주 츠키하](characters/tsukiha_alter.md). Seesaa 페이지 이름은 「花咲の姫君」·「花咲の姫君(アナザースタイル)」 |
 | 빙무의 가희 유키노 | Yukino (Alter) | 氷塵の歌姫 | 사이트 | |
 | 유키노 | Yukino | ユキノ | 사이트 | |
 | 히스메나 | Hismena | ヒスメナ | 사이트 | [히스메나(ES)](characters/hismena_es.md). 월화의 영애 히스메나와 다른 동료 |
@@ -140,7 +140,7 @@ updated: 2026-12-01
 | 로키드 | Lokido | ロキド | 사이트 | 적막의 연기자 로키드와 다른 동료 |
 | — | — | ガーネット | 미확인 | |
 | — | — | トーム | 미확인 | |
-| 길드너 / 루프스 / 하디 / 피치카 / 라비나 | Guildna / Rufus / Hardy / Pizzica / Lovinia | ギルドナ / ルーフス / ハーディー / ピチカ / ラビナ | 사이트 | [길드너](characters/guildna.md) |
+| 길드너 / 루프스 / 하디 / 피치카 / 라비나 | Guildna / Rufus / Hardy / Pizzica / Lovinia | ギルドナ / ルーフス / ハーディー / ピチカ / ラビナ | 사이트 | [길드너](characters/guildna.md), [라비나(AS)](characters/lovinia_as.md) |
 | 알테나 | Altena | アルテナ | 사이트 | [알테나](characters/altena.md) |
 | 체리카 | Chelika | ユーチェリカ | 사이트 | [체리카](characters/chelika.md). 사이트 번역표의 스포일러 표기는 유우체리카(Spirika) |
 | 글렌 | Glenn | グレン | 사이트 | |

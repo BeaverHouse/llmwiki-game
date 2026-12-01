@@ -4,7 +4,7 @@ type: guide
 aliases: [고난이도 동료 명단, 고난이도 캐릭터 명단, 캐릭터 명단, 명단, 메타 캐릭터, 메타 명단, 환경 캐릭터, 티어, 티어표, 티어 리스트, 최강 캐릭터, 배포 캐릭터, 스토리 동료, 環境キャラ, 環境キャラ・装備まとめ, 星の夢のかけらガイド, 星夢, 配布キャラ, anothertier, endgame tier list, meta characters, tier list, roster]
 sources:
   - https://anothereden.game-info.wiki/d/%A1%DA%C6%C3%C0%DF%A5%B3%A5%F3%A5%C6%A5%F3%A5%C4%A1%DB%C0%B1%A4%CE%CC%B4%A4%CE%A4%AB%A4%B1%A4%E9%A5%AC%A5%A4%A5%C9 (Seesaa Wiki 「【特設コンテンツ】星の夢のかけらガイド」, 2026-08-04 수정본, 「中級者以上向け：交換推奨キャラまとめ(Ver3.16.50時点)」 표, CC BY-NC-SA 4.0)
-  - https://anothertier.com/ (anothertier, u/Natural_Pleasant 「endgame tier list v16」 Paid SA 탭, 2026-10-29 열람)
+  - https://anothertier.com/ (anothertier, u/Natural_Pleasant 「endgame tier list v16」 Paid SA 탭, 2026-10-29 열람. 2026-12-02에는 v17로 바뀌어 네코코(AS)·라비나(AS) 평가만 v17로 적음)
   - https://anothertier.com/free (anothertier Free 탭, 2026-10-29 열람)
   - https://anothereden.game-info.wiki/d/%A1%F95%A5%AD%A5%E3%A5%E9%B0%EC%CD%F7 (Seesaa Wiki 「☆5キャラ一覧」, 2026-10-23 수정본. 실장 버전·속성·무기·배포 표기)
   - https://anothereden.game-info.wiki/d/%C7%DB%C9%DB%A5%AD%A5%E3%A5%E9%A4%DE%A4%C8%A4%E1 (Seesaa Wiki 「配布キャラまとめ」, 2025-07-08 수정본)
@@ -28,7 +28,7 @@ sources:
   - "user-feedback (Austin): 메타 명단은 Seesaa·anothertier 교집합만 쓴다(일본·글로벌 유저층이 달라 기준이 다름), 두 사이트가 스타일을 다르게 고른 동료는 두 스타일 모두 적는다, 배포는 스토리 동료 전원 + 성능 좋은 배포, 교집합 밖은 파티·강적 문서가 멤버로 소개할 때만 문서를 만든다 (2026-10-29)"
   - 사이트 데이터 ae_translation_all (용어 표기)
 created: 2026-10-17
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # 고난이도 동료 명단
@@ -125,11 +125,12 @@ Seesaa 랭크 순(같은 랭크는 Seesaa 표 순서)이다.
 
 ## 교집합 밖
 
-파티 문서나 강적 문서가 멤버로 소개할 때만 문서를 둔다. 지금 문서가 있는 것은 질퍼니(AS)·빨간 외투의 화염술사(AS)·미스트레아·[니나](../characters/nina.md)(결정 파티), 우츠하라·오보로·오를레아(AS)(번개 파티, 강적 문서), [의협의 사냥꾼 라클레어](../characters/laclair_alter.md)(찌르기 파티), [가시나무 저주의 여인 셰이네](../characters/shanie_alter.md)·[멜로디(AS)](../characters/melody_as.md)(바람 파티, 강적 문서), 국화의 검객 아카네·이스카·클로드(ES)(베기 파티), 코마치(AS)(땅 파티), [츠키하](../characters/tsukiha.md)(불 파티), [어둠 잠식의 몽마](../characters/mighty_alter.md)(双撃陣 혼성 파티, 지팡이 파티), [밀디](../characters/mildy.md)(月光陣 혼성 파티)다.
+파티 문서나 강적 문서가 멤버로 소개할 때만 문서를 둔다. 지금 문서가 있는 것은 질퍼니(AS)·빨간 외투의 화염술사(AS)·미스트레아·[니나](../characters/nina.md)(결정 파티), 우츠하라·오보로·오를레아(AS)(번개 파티, 강적 문서), [의협의 사냥꾼 라클레어](../characters/laclair_alter.md)(찌르기 파티), [가시나무 저주의 여인 셰이네](../characters/shanie_alter.md)·[멜로디(AS)](../characters/melody_as.md)(바람 파티, 강적 문서), 국화의 검객 아카네·이스카·클로드(ES)(베기 파티), 코마치(AS)(땅 파티), [츠키하](../characters/tsukiha.md)(불 파티), [어둠 잠식의 몽마](../characters/mighty_alter.md)(双撃陣 혼성 파티, 지팡이 파티), [밀디](../characters/mildy.md)(月光陣 혼성 파티), [니르야](../characters/nilya.md)(결정 파티, 강적 문서), [꽃피우는 공주 츠키하](../characters/tsukiha_alter.md)(강적 문서), [라비나(AS)](../characters/lovinia_as.md)(강적 문서, 불·바람 편성)다. 네코코(AS)는 [네코코(ES)](../characters/necoco_es.md) 문서에 함께 둔다(땅·지팡이·번개 파티).
 
 - Seesaa 대상 시점(Ver3.15.60) 뒤 실장이라 Seesaa 평가 없음: 테오도로스, 요르나, 다르니스(AS), [질퍼니(AS)](../characters/jillfunny_as.md), 월화의 영애 히스메나(AS는 대상 시점 뒤, NS는 Seesaa 표에 없음. 두 스타일 모두 쓰인다).
 - Seesaa만 S 이상(anothertier S 미만): [빨간 외투의 화염술사(AS)](../characters/red_clad_flame_user_as.md), 의협의 사냥꾼 라클레어, [코마치(AS)](../characters/komachi_as.md), [이스카](../characters/isuka.md), [니나](../characters/nina.md), [밀디](../characters/mildy.md), 러블리(AS), 붉은 소매의 행상인 시구레, [어둠 잠식의 몽마](../characters/mighty_alter.md), [미스트레아](../characters/mistrare.md).
-- anothertier만 S 이상(Seesaa 표에 없음): [우츠하라](../characters/utsuhara.md), [에바](../characters/eva.md), [국화의 검객 아카네](../characters/akane_alter.md), [클로드(ES)](../characters/claude_es.md), 펠미나(ES), 멜로디(AS), 니르야, [오보로](../characters/oboro.md), [오를레아(AS)](../characters/orleya_as.md), 라디카, [츠키하](../characters/tsukiha.md), 꽃피우는 공주 츠키하(AS).
+- anothertier만 S 이상(Seesaa 표에 없음): [우츠하라](../characters/utsuhara.md), [에바](../characters/eva.md), [국화의 검객 아카네](../characters/akane_alter.md), [클로드(ES)](../characters/claude_es.md), 펠미나(ES), 멜로디(AS), [니르야](../characters/nilya.md), [오보로](../characters/oboro.md), [오를레아(AS)](../characters/orleya_as.md), 라디카, [츠키하](../characters/tsukiha.md), [꽃피우는 공주 츠키하(AS)](../characters/tsukiha_alter.md). v17에서 확인한 네코코(AS)도 S다.
+- 두 사이트 모두 S 미만이지만 강적 문서가 멤버로 소개: [라비나(AS)](../characters/lovinia_as.md)(anothertier v17 A, Seesaa 표에 없음).
 
 ## 히스토리
 

@@ -10,7 +10,7 @@ sources:
   - https://anothereden.game-info.wiki/d/%CE%F2%C0%EF%A4%CE%B9%C3%B3%BB%CE%B5 (Seesaa Wiki 「歴戦の甲鎧竜」, 2026-08-15 수정본. 보스 상대 평가)
   - 사이트 데이터 ae_translation_all (동료 한국어 표기)
 created: 2026-11-06
-updated: 2026-11-06
+updated: 2026-12-02
 ---
 
 # 타격 파티 (轟打陣 편성)
@@ -78,7 +78,7 @@ updated: 2026-11-06
 
 ## 배포 동료 파티
 
-출처에 배포 동료만으로 짠 타격 파티가 없다. 확인하지 못함.
+리이카 · 키드 · 스컬 · 녹시스 편성이 [배포 동료 파티](free_party.md#타격-리이카-문서)에 있다. 배포로는 ZONE을 펴기 어려워 스컬의 손수로 AF 게이지를 유지한다.
 
 ## 장비·글래스터
 
