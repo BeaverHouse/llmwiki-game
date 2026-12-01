@@ -1,14 +1,15 @@
 ---
 title: 악몽 열차 (Nightmare Train)
 type: raid-guide
-aliases: [나이트메어 트레인, 悪夢急行, ナイトメアトレイン]
+aliases: [나이트메어 트레인, 쌀숭 열차, 쌀숭열차, 悪夢急行, ナイトメアトレイン]
 sources:
   - "https://schaledb.com/data/kr/raids.min.json (raid Id 15 nightmare: 장갑·공격 속성·전투 시간·EN0023 보스 스킬 텍스트, 2026-11-13)"
   - https://kamigame.jp/bluearchive/page/446318009699559077.html
   - https://game8.jp/blue-archive/839493
   - https://dengekionline.com/article/202610/92036
+  - "https://gall.dcinside.com/m/projectmx/14716761 (블루 아카이브 갤러리 글 목록의 제목 '유즈 트렌드에서 쌀숭 열차 토먼트 조합 봤더니', 쌀숭 열차 용례, 2026-11-29 열람)"
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-11-29
 ---
 
 # 악몽 열차 (Nightmare Train)

@@ -1,5 +1,10 @@
 # Blue Archive — 변경 기록 (append-only, 최신이 위)
 
+- 2026-12-01 | ai | guides/recruitment.md·glossary.md·index.md | 모집 연출의 파란·핑크 봉투가 무엇이고 분홍 연출이 ★3 확정이라는 절을 넣고 봉투를 용어집에 등록함 | 답변 리뷰 4157·4158, kamigame ガチャの排出確率と演出
+- 2026-11-30 | ai | guides/beginner.md·index.md | 한 파티가 스트라이커 4명·스페셜 2명이고 조력자는 없는 학생도 그중 한 칸에 빌린다는 규칙을 넣음 | 답변 리뷰 4115·4118, 사이트 3S36-2·S92-0 파티 조회, 인벤 신규·복귀 가이드
+- 2026-11-29 | ai | glossary.md·guides/recruitment.md·guides/beginner.md·guides/mission.md·raids/nightmare.md·index.md | 쌀숭 열차·패스캐·공격 타입별 덱 이름 풀이와 페스 선택권, 신규 계정이 처음 키울 학생을 넣고 임무 문서에 지역 돌기 별칭을 붙임 | 답변 리뷰 4055·4056·4061~4063·4067·4070·4078·4079, 인벤 5주년 신규·복귀 가이드, 블루 아카이브 갤러리 글 제목
+- 2026-11-28 | ai | glossary.md | 대결전의 속성·3속성이 장갑별 전투를 뜻하고 3속성 플레가 세 장갑 합산이라는 뜻을 용어집에 넣음 | 답변 리뷰 4038, 나무위키 블루 아카이브/대결전
+
 - 2026-11-27 | ai | notes/3s39_goz_meta.md 신설, index.md·raids/goz.md | S39 실내 고즈 대결전 세 장갑 리포트를 쓰고 목록과 보스 문서에 연결함 | 사이트 3S39-1~3 요약·파티 조회, 학생 스킬
 - 2026-11-27 | ai | guides/eligma.md·guides/recruitment.md·glossary.md·guides/content_guide.md·guides/bounty_commission_scrimmage.md·index.md | 단계별 엘레프 필요량과 4성부터의 엘리그마, 선택권 규칙을 넣고 플레권 항목의 선택권 오해 문구를 고치고 전술대회·거점방어 별칭을 붙임 | 답변 리뷰 3979·3980·3998·4000·4006~4008, game8 神名文字の必要数·セレクトチケット
 - 2026-11-26 | ai | guides/stat_guide.md·glossary.md·index.md | 지형 적성이 엄폐 성공·엄폐 무시 확률도 정한다는 표와 같은 계열 버프·디버프 덮어쓰기 규칙을 넣고 방깎·장판을 용어집에 등록함 | 답변 리뷰 3963·3964, 나무위키 블루 아카이브/편성, 사이트 학생 조회
