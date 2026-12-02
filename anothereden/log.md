@@ -1,5 +1,7 @@
 # Another Eden — 변경 기록 (append-only, 최신이 위)
 
+- 2026-12-03 | ai | guides/free_party.md 신규, characters/feinne_as.md·aldo.md·riica.md·chelika.md, guides/blunt_party.md·fire_party.md·buddies.md, glossary.md·index.md·backlog.md | 카드에 흩어진 배포 편성을 배포 동료 파티 문서로 모으고 「チクチクだま」와 체리카 무기 입수처를 넣음 | Seesaa 「フィーネ(アナザースタイル)」·「アルド」·「アルド(アナザースタイル)」·「リィカ」·「バディ」·「ユーチェリカ」·「螺旋の記憶_螺旋の章_第3話」
+
 - 2026-11-30 | ai | characters/mildy.md·tsukiha.md·mighty_alter.md·raids/geniusu.md 신규, guides/gekkou_party.md·sougekijin_party.md·staff_party.md·fire_party.md·crystal_party.md·coa_party.md·meta_equipment.md·grasta.md·meta_characters.md·rasen_no_kioku.md·superbosses.md, characters/clughorn.md·kamlanage.md·mistrare.md, glossary.md·index.md·backlog.md | 파티 문서가 멤버로 소개한 밀디·츠키하·어둠 잠식의 몽마 카드와 悠久の守神ゲニウス 강적 문서를 쓰고 撃陣の力 6종 입수처와 エンフォース 무기를 장비 문서에 넣음 | Seesaa 「ミルディ」·「ツキハ」·「昏蝕の夢魔」·「悠久の守神ゲニウス」·「非公式隠しボス難易度表」·蝕時 맵 페이지·「トトくん集め」·「落陽の墟と暉きの守手」·「ユーディキウムの影」·「セティー」·「レンリ」·「武器一覧」
 
 - 2026-11-29 | ai | guides/grasta.md, characters/guildna.md·altena.md·aldo.md, guides/meikyoukai.md·kaisei.md·slash_party.md, raids/muru_ankun.md, glossary.md·index.md·backlog.md | 글래스터 문서에 陣の呪 7종·大樹の陰バッジ·받기 내성 글래스터·常勝 계열을 넣고 不退転·重装 배지 입수처, 常勝ノ盃 5%/10% 갈림, ヒートカッター獲得バッジ 표기를 바로잡음 | Seesaa 「グラスタ一覧」·「バッジ一覧」·「封じられし禍つ魍魎の試練」·「サイラス」

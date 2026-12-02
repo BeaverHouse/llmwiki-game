@@ -3,11 +3,12 @@ title: 체리카 (Chelika)
 type: guide
 aliases: [체리카, SA 체리카, 체리카(SA), ユーチェリカ, チェリカ, Chelika, 유우체리카, Spirika, 육등성 소녀, 六等星の少女, 星の導き, 星天の力, ステラノヴァ, アストラノヴァ]
 sources:
-  - https://anothereden.game-info.wiki/d/%A5%E6%A1%BC%A5%C1%A5%A7%A5%EA%A5%AB (Seesaa Wiki 「ユーチェリカ」, 2026-04-24 수정본, 댓글 없음, CC BY-NC-SA 4.0)
+  - https://anothereden.game-info.wiki/d/%A5%E6%A1%BC%A5%C1%A5%A7%A5%EA%A5%AB (Seesaa Wiki 「ユーチェリカ」, 2026-11-29 수정본, 댓글 없음, CC BY-NC-SA 4.0)
+  - https://anothereden.game-info.wiki/d/%CD%E6%C0%FB%A4%CE%B5%AD%B2%B1_%CD%E6%C0%FB%A4%CE%BE%CF_%C2%E83%CF%C3 (Seesaa Wiki 「螺旋の記憶_螺旋の章_第3話」, 2026-04-29 수정본. 무기 입수)
   - https://anothereden.game-info.wiki/d/%C0%B1%C6%B3%B3%D0%C0%C3%A5%AD%A5%E3%A5%E9%B0%EC%CD%F7 (Seesaa Wiki 「星導覚醒キャラ一覧」, 2026-10-23 수정본. SA 실장일·속성·무기)
   - 사이트 데이터 ae_character·ae_translation_all (2026-11-02. 천, 성도각성 있음)
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-12-03
 ---
 
 # 체리카
@@ -80,7 +81,7 @@ updated: 2026-11-02
 
 ## 장비·글래스터
 
-- 무기: 「パウルス・ステラ」. 魔法クリティカル率 100%UP + 약점 시 피해 50%UP + 승리 시 AF 게이지 50% 회복. 무기 효과를 열려면 [アン・キ・ディグマ](../raids/an_ki_digma.md)를 쓰러뜨려야 한다. 搦手 글래스터 칸이 비어 毒ペ 글래스터를 넣는다 → [글래스터](../guides/grasta.md).
+- 무기: 「パウルス・ステラ」. 魔法クリティカル率 100%UP + 약점 시 피해 50%UP + 승리 시 AF 게이지 50% 회복. 外伝 「螺旋の記憶と原初の旋律 螺旋の章」 3화에서 ユーカリオテ 3연전 뒤 체리카 가입 직전에 1개 얻는다. 무기 효과를 열려면 [アン・キ・ディグマ](../raids/an_ki_digma.md)를 쓰러뜨려야 한다. 표기는 Seesaa 「ユーチェリカ」가 「パウルス・ステラ」, 같은 위키의 3화 공략이 「パルウス・ステラ」다. 搦手 글래스터 칸이 비어 毒ペ 글래스터를 넣는다 → [글래스터](../guides/grasta.md).
 - 방어구: 蒐魔装の指輪(천 지팡이라 天冥値를 올리기 쉽고, 天冥値 비례 全属性攻撃 버프가 화력으로 이어진다) → [방어구](../guides/armor.md).
 
 ## 히스토리

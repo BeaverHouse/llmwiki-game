@@ -10,7 +10,7 @@ sources:
   - https://anothereden.game-info.wiki/d/%C0%D6%C5%E5%A4%CE%B1%EA%BB%C8%A4%A4%28%A5%A2%A5%CA%A5%B6%A1%BC%A5%B9%A5%BF%A5%A4%A5%EB%29 (Seesaa Wiki 「赤套の炎使い(アナザースタイル)」, 2025-08-04 수정본)
   - 사이트 데이터 ae_character·ae_translation_all (동료 표기, 2026-11-22)
 created: 2026-11-22
-updated: 2026-11-30
+updated: 2026-12-03
 ---
 
 # 불 파티 (烈火陣 편성)
@@ -116,7 +116,7 @@ updated: 2026-11-30
 
 ## 배포 동료 파티
 
-알도 NS 배포 편성(아이샤 · 키드 · 츠쿠요미 · 알도, 후위 세르주 · 알펜)은 [알도](../characters/aldo.md). 배포 불 동료는 [가리유](../characters/gariyu.md)(마법), [알도](../characters/aldo.md)(베기), [키드](../characters/kid.md)(서포터)다. 위 편성처럼 명 3명을 채워 짠 배포 파티는 출처에서 찾지 못했다.
+알도 NS 배포 편성(아이샤 · 키드 · 츠쿠요미 · 알도, 후위 세르주 · 알펜)은 [배포 동료 파티](free_party.md#알도ns-불-편성). 배포 불 동료는 [가리유](../characters/gariyu.md)(마법), [알도](../characters/aldo.md)(베기), [키드](../characters/kid.md)(서포터)다. 위 편성처럼 명 3명을 채워 짠 배포 파티는 출처에서 찾지 못했다.
 
 ## 약점
 
