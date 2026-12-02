@@ -32,8 +32,10 @@ sources:
   - "https://www.inven.co.kr/board/party/6553/408 (한국 서버 5주년 무료 페스 선택권, 2026-11-29 열람)"
   - "답변 리뷰 4061~4063: 진동 덱·관통 덱을 묻고 이어서 관통 덱이 중장갑 전투라고 밝힌 질문 (2026-11-29)"
   - "https://kamigame.jp/bluearchive/page/355020914322081320.html (募集の封筒, 모집 연출 색, 2026-12-01 열람)"
+  - "https://game8.jp/blue-archive/653325 (模擬総力戦, 2026-12-02 열람)"
+  - "답변 리뷰 4175·4178·4182·4210~4213: M777·플래컷·1팟클·모의 총력전·2스를 쓴 질문 (2026-12-02)"
 created: 2026-07-06
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 # 용어집 (Glossary)
@@ -144,7 +146,7 @@ updated: 2026-12-01
 | 빛만튀   | 빛나는 페로로 1-2마리만 때리고 퇴각하는 전략 | [perorodzilla.md](raids/perorodzilla.md) |
 | 민초택틱 | 무적 자리 탱커와 아이리 EX 이속 감소로 쿠로에게 자해 데미지를 입히는 전략 | [shiro_kuro.md](raids/shiro_kuro.md) |
 | 미래시   | 먼저 서비스한 일본 서버의 업데이트·시즌 기록으로 다른 서버의 앞날을 미리 보는 것. "미래시의 ○○ 총력전"은 일본 서버에서 이미 열린 시즌 | [beginner.md](guides/beginner.md) |
-| 플레 / 플레컷 / 플레택틱 / 플레권 | 플래티넘(총력전·대결전 최상위 등급. 총력전은 일본 서버 20,000위, 한국 서버 12,000위 이내), 그 커트라인 점수, 플래티넘에 드는 편성, 플래티넘 순위 구간. 난이도 이름이 아님. 플레권의 권은 순위 구간이라 모집 [선택권](guides/recruitment.md)과 상관없음. "플레권 목표"는 플래티넘 안에 들겠다는 말 | [beginner.md](guides/beginner.md) |
+| 플레 / 플레컷(플래컷) / 플레택틱 / 플레권 | 플래티넘(총력전·대결전 최상위 등급. 총력전은 일본 서버 20,000위, 한국 서버 12,000위 이내), 그 커트라인 점수, 플래티넘에 드는 편성, 플래티넘 순위 구간. 난이도 이름이 아님. 플레권의 권은 순위 구간이라 모집 [선택권](guides/recruitment.md)과 상관없음. "플레권 목표"는 플래티넘 안에 들겠다는 말 | [beginner.md](guides/beginner.md) |
 | 골드 | 플래티넘 다음 등급. 총력전은 일본 서버 20,001~120,000위, 한국 서버 12,001~55,000위. "총력전에서 골드를 생각한다"는 이 등급을 노린다는 말이고 재화 골드가 아님 | [beginner.md](guides/beginner.md) |
 | 페스 / 페스캐 | 페스 모집에서만 얻는 학생. 히나(드레스)·호시노(수영복) 등. 의상 이름 드레스와 같은 말이 아님. 패스캐·패스 선택권은 페스캐·[페스 선택권](guides/recruitment.md)을 잘못 쓴 말 | [recruitment.md](guides/recruitment.md) |
 | 익스 | 난이도 EXTREME. 순서는 EXTREME → INSANE → TORMENT → LUNATIC | [beginner.md](guides/beginner.md) |
@@ -162,3 +164,6 @@ updated: 2026-12-01
 | 종전시 | 종합전술시험. "이번 종전시 조합"은 지금 열린 종합전술시험 회차의 편성을 묻는 말이고 대결전이 아님 | [content_guide.md](guides/content_guide.md) |
 | 특임 / 경던 | 특별의뢰 / 그중 활동 보고서가 나오는 거점 방어 | [bounty_commission_scrimmage.md](guides/bounty_commission_scrimmage.md) |
 | 전N (전무 N성) | 전용무기 N성. "노조미 전3" = 노조미 전용무기 3성. "N성"만 쓰면 학생 성급, "N파티"는 파티 수 | [beginner.md](guides/beginner.md) |
+| M777 / 5MMM / 1스·2스·3스 | 스킬 레벨 표기. 네 자리가 EX·노말·패시브·서브 순서이고 M은 만렙(EX 5, 나머지 10), 숫자는 그 레벨. M777은 EX 5·노말 7·패시브 7·서브 7. 1스·2스·3스는 노말·패시브·서브 스킬이라 "2스 만렙"은 패시브 10 | [skill_build_trends.md](notes/skill_build_trends.md) |
+| 1팟 / 1팟클 | 1파티 / 1파티 클리어. 파티 하나로 보스를 잡는 것 | [beginner.md](guides/beginner.md) |
+| 모의 총력전 / 모의전 | 지금까지 열린 총력전 보스를 그 보스에 나왔던 난이도로 시즌과 상관없이 치는 연습 모드. 보상·순위가 없어 사이트 기록에 없음. 시즌 중 본 전투 전에 하는 모의 전투와 다름 | [beginner.md](guides/beginner.md) |
