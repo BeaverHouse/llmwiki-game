@@ -1,5 +1,6 @@
 # Blue Archive — 변경 기록 (append-only, 최신이 위)
 
+- 2026-12-03 | ai | notes/skill_build_trends.md | 사이트 학생 페이지가 읽는 형식(풀스작 줄의 굵은 딜러·힐러, 타협 여지 절 제목과 "패시브 =" 칸, ★ 행의 전무2+ 유지력 문구)을 되돌림 | bluearchive-torment-front src/lib/wiki.ts getStudentBuild, #61 이전 문서
 - 2026-12-02 | ai | glossary.md·guides/beginner.md·index.md | M777 스킬 표기·1팟클·플래컷·모의 총력전을 용어집에 넣고 입문 가이드에 모의 총력전과 사이트 기록에 EXTREME 이하·모의전이 없다는 안내를 넣음 | 답변 리뷰 4175·4178·4182·4210~4213·4223, game8 総力戦(模擬総力戦), 사이트 raid list
 - 2026-12-01 | ai | guides/recruitment.md·glossary.md·index.md | 모집 연출의 파란·핑크 봉투가 무엇이고 분홍 연출이 ★3 확정이라는 절을 넣고 봉투를 용어집에 등록함 | 답변 리뷰 4157·4158, kamigame ガチャの排出確率と演出
 - 2026-11-30 | ai | guides/beginner.md·index.md | 한 파티가 스트라이커 4명·스페셜 2명이고 조력자는 없는 학생도 그중 한 칸에 빌린다는 규칙을 넣음 | 답변 리뷰 4115·4118, 사이트 3S36-2·S92-0 파티 조회, 인벤 신규·복귀 가이드
