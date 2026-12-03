@@ -102,6 +102,23 @@ missing, stop that report rather than reuse old prose.
 - The guide owns mechanics and numbers. The report gives one clause of context
   and a link, never the guide's numbers again.
 - Write a property of the boss as one, never as something this season did.
+- A report explains three things: how the party works (where the buffs and
+  the cost go), how it scored high, and who adopted each student. Give each
+  notable pick its share in the whole cut and in the top ranks, so the reader
+  sees a staple, a top-rank-only pick or a pick for one party.
+- Leave skill multipliers and percentages out; the reader can look them up.
+  Keep a number only when the argument turns on it, such as whether a debuff
+  reaches a cap.
+- Write score gaps as clear time. When the top ranks sit suspiciously close
+  (under ten seconds between rank 1 and rank 1,000), retries decided them.
+  Search community posts and guides for what was retried: criticals,
+  stability, or a random pattern (first attack side, a dodge, who gets
+  targeted), above all when the top parties dropped the shield or mover the
+  boss asks for. Name each retry in the report. Such a season comes from an
+  easy clear with few parties: borrowing the one or two missing students
+  puts everyone on the same party, and enough retries do get the kill, so
+  only retry luck is left to separate ranks.
+- No sentence that only lists which difficulties had records.
 - The party page already shows sample size and summary cards. Open with what
   kind of fight it was; reuse a number only when it proves a point.
 - Recover the combat sequence, not just the roster: watch high-score videos
