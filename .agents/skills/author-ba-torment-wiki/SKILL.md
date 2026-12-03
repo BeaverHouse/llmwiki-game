@@ -83,6 +83,7 @@ contradict. If a dataset is missing, stop that report.
 
 Name the denominator before quoting a share: `essentialCharacters` excludes
 assists but counts appearances; party totals include assists and repeats.
+Deduplicate before calling either a share of users.
 
 ### What a report says
 
