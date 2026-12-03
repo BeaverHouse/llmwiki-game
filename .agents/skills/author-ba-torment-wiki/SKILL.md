@@ -43,7 +43,13 @@ Applies to every page, table cells and history lines included.
 - Leave out what the reader does not need: how the page was made, what was
   omitted, what could not be confirmed.
 - Say it plainly: who replaced whom and in which party, never "새 짝"; `90%` or
-  `대부분`, never "열에 아홉"; `상위권`, never `꼭대기` or `위쪽`.
+  `대부분`, never "열에 아홉"; `상위권`, never `꼭대기` or `위쪽`; `총력전 시즌 89`
+  or, once the season is named, `이전 시즌`, never `S89`, which stays in
+  `aliases`, `raid_ids` and raid IDs quoted in `sources`.
+- Every sentence keeps its subject and object, and they fit the verb. A rank, a
+  record or a share uses a student or a party and is never one: `1~5위는 모두
+  하레(캠핑)를 썼어요`, never `하레(캠핑)였어요`; `토키를 쓴 기록의 82%가 조력자로
+  빌렸어요`, never `토키의 82%가 조력자였어요`.
 - A tactic taken from an outside guide carries an inline link to that guide.
 - State a selection criterion as it was applied and check it against the table
   it describes.
@@ -81,9 +87,11 @@ Do not rewrite from the existing report. Read, for every difficulty or armor:
 The body and the Arona comments are views of one explanation and never
 contradict. If a dataset is missing, stop that report.
 
-Name the denominator before quoting a share: `essentialCharacters` excludes
-assists but counts appearances; party totals include assists and repeats.
-Deduplicate before calling either a share of users.
+Name the denominator before quoting a share. The summary's counts over one
+difficulty's records take each student once per record, own or borrowed, so
+they are shares of records. `essentialCharacters` excludes assists but counts
+appearances, and party totals include assists and repeats: deduplicate before
+calling either a share of users.
 
 ### What a report says
 
@@ -95,8 +103,8 @@ Deduplicate before calling either a share of users.
 - Who adopted it: each notable pick's share in the whole cut and in the top
   ranks, so the reader sees a staple, a top-rank-only pick or a pick for one
   party.
-- Score gaps as clear time, converted with the site's score constants for that
-  boss's battle length. When rank 1 and rank 1,000 sit under about ten seconds
+- Score gaps as clear time, the one the site's data prints beside a score.
+  When rank 1 and rank 1,000 sit under about ten seconds
   apart, retries decided the ranks: name what was retried (criticals,
   stability, or a random pattern such as the first attack side or who gets
   targeted), with a source. Such a season comes from an easy clear with few
