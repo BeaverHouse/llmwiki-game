@@ -29,7 +29,7 @@
 | [hod.md](raids/hod.md)                   | 호드                  | 중장갑 (관통)   | CC 게이지 기믹, 침식 타워, 치명저항 500                   |
 | [kaitenger.md](raids/kaitenger.md)       | 카이텐져              | 경장갑 (폭발)   | 1페이즈 5인조(레드 스킬 캔슬), 2페이즈 다단히트 실드 해제 |
 | [kurokage.md](raids/kurokage.md)         | 쿠로카게              | 탄력장갑 (진동) | 위압(최대 체력 감소) 기믹, 보호막 관통                    |
-| [nightmare.md](raids/nightmare.md)       | 악몽 열차             | 경장갑 (폭발)   | 전반 실내·후반 시가지, 원숭이 승무원 공간 분할, 회복 봉쇄·에키벤 드론, 인형 폭탄·브레이크 레버, 정화 게이지 폭발 특효 |
+| [nightmare.md](raids/nightmare.md)       | 악몽 열차             | 경장갑 (폭발)   | 전반·후반 지형이 다름, 원숭이 승무원 공간 분할, 회복 봉쇄·에키벤 드론, 인형 폭탄·브레이크 레버, 정화 게이지 폭발 특효 |
 | [perorodzilla.md](raids/perorodzilla.md) | 페로로지라            | 특수장갑 (신비) | 소환수 체력 공유, 빛로로 고정 데미지, 백열안광            |
 | [shiro_kuro.md](raids/shiro_kuro.md)     | 시로 & 쿠로           | 특수장갑 (신비) | 지속 범위 공격, 폭탄/차량 즉사 기믹, 민초택틱             |
 | [wakamo.md](raids/wakamo.md)             | 호버크래프트 / 와카모 | 중장갑 (관통)   | 1페이즈 CC+낙인, 2페이즈 타수 기믹                        |
