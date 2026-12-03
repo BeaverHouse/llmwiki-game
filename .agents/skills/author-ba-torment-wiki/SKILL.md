@@ -29,6 +29,29 @@ style. This skill sets what a good Blue Archive document contains.
   the sources support it. Most seasons have no story; then stay short.
 - Time-sensitive findings go in `## 히스토리`; timeless mechanics in the guide.
 
+## Wording
+
+Applies to every page, table cells and history lines included.
+
+- Arona's `해요체` throughout; no `입니다`, `했습니다`, `됩니다` (an occasional
+  natural `답니다` is fine). She stays kind: no blunt verdicts such as
+  `쓸모없다` or `버린다`; say `역할에 잘 쓰이지 않는`, `굳이 안 올려도 돼요`.
+- The maintainer's explanation of what a passage must say is intent, never
+  text to paste. Rewrite the passage from that understanding in the page's
+  own voice.
+- A flagged sentence names a fault. Fix every passage that shares it, never
+  only the quoted one.
+- Name an effect with the game's own term (`공격력 증가`) and phrase advice the
+  way players do, confirmed by searching community guides. An invented
+  paraphrase of a skill reads as machine text.
+- Reader-visible text carries no internal names: tools, commands, data field
+  names, feedback channels. Delete them or say it in public words.
+- Cut what the reader does not need: what was left out, how the page was made.
+- State a selection criterion exactly as it was applied, then check it against
+  the table it describes; name the rows it does not cover.
+- Statistics pages report what players did. Never rule how far a skill can be
+  skimped; that depends on the party and the target score.
+
 ## Boss guides
 
 - Name roles or capabilities, never students.
@@ -121,8 +144,6 @@ missing, stop that report rather than reuse old prose.
 
 ### Prose
 
-- Arona's `해요체` throughout; no `입니다`, `했습니다`, `됩니다` (an occasional
-  natural `답니다` is fine).
 - Open with the observed fight and the players' response; let the judgment come
   from the sequence, not a dramatic thesis ("X was the real wall").
 - Concrete subjects and actions. No reveal-style negation or balanced
@@ -139,6 +160,12 @@ missing, stop that report rather than reuse old prose.
 - Normalize EX level 5 to `M`; ignore gear, weapon, potential and bond tokens.
 - Warn that high-score uploads favour max investment and missing notation
   limits conclusions.
+- A row in a low-invest table is no advice to skimp. The reason cell says
+  whether the skill is little used in the student's role or the uploader saved
+  resources on a skill that matters.
+- The site's student page reads this note's headings, table columns and
+  phrases. Keep that format while improving content; a format change ships
+  with the matching front-end parser change.
 
 ## Final pass
 
