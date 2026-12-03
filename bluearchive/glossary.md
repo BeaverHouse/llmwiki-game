@@ -13,7 +13,7 @@ sources:
   - "https://namu.wiki/w/그레고리오(블루%20아카이브) (설거지 용례, 2026-10-25)"
   - "https://namu.wiki/w/블루%20아카이브/총력전 (침수·페스캐 용례, 서버별 플래티넘·골드 순위, 2026-11-23 열람)"
   - "user-feedback: 걍클고 뜻 (2026-10-22)"
-  - "https://schaledb.com/data/kr/raids.min.json (악몽 열차 한국어 스킬 텍스트, 2026-11-13)"
+  - "https://schaledb.com/data/kr/raids.min.json (악몽 열차와 다른 보스의 한국어 스킬 텍스트, 2026-12-03)"
   - https://kamigame.jp/bluearchive/page/446318009699559077.html
   - "https://bluearchive.wiki/wiki/Total_Assault (Total Assault·総力戦, 난이도 영어 표기, 2026-11-19)"
   - "https://bluearchive.wiki/wiki/Grand_Assault (Grand Assault·大決戦, 2026-11-19)"
@@ -35,7 +35,7 @@ sources:
   - "https://game8.jp/blue-archive/653325 (模擬総力戦, 2026-12-02 열람)"
   - "답변 리뷰 4175·4178·4182·4210~4213: M777·플래컷·1팟클·모의 총력전·2스를 쓴 질문 (2026-12-02)"
 created: 2026-07-06
-updated: 2026-12-02
+updated: 2026-12-03
 ---
 
 # 용어집 (Glossary)
@@ -122,6 +122,7 @@ updated: 2026-12-02
 | 원숭이 인형 폭탄 | サルのぬいぐるみ爆弾 | | |
 | 에키벤 드론 | 駅弁ドローン | | |
 | 정화 게이지 | 浄化ゲージ | | |
+| 요주의 승객 | 要注意乗客 | | 루나틱 전반전 표식 |
 
 ## 예로니무스 기믹
 
@@ -139,19 +140,102 @@ updated: 2026-12-02
 | 성가대 | 聖歌隊 | Choir | |
 | 오르간 | オルガン | Organ | |
 
+## 보스 스킬과 기믹 (한국어판 표기)
+
+| 한국어 | 일본어 | 영어 | 비고 |
+| --- | --- | --- | --- |
+| 영광의 이면 | | | [hod.md](raids/hod.md) |
+| 침식 타워 | | | [hod.md](raids/hod.md) |
+| 명예의 그림자 | | | [hod.md](raids/hod.md) |
+| 영광의 빛 | | | [hod.md](raids/hod.md) |
+| 무너지지 않을 토대 | | | [yesod.md](raids/yesod.md) |
+| 계시 | | | [yesod.md](raids/yesod.md) |
+| 위대한 의지의 심판 | | | [yesod.md](raids/yesod.md) |
+| 기초의 기둥 | | | [yesod.md](raids/yesod.md) |
+| 힘의 기둥 | | | [yesod.md](raids/yesod.md) |
+| 지원 드론: 공명 | | | [yesod.md](raids/yesod.md) |
+| 지성의 근원 | | | [geburah.md](raids/geburah.md) |
+| 저체온증 | | | [geburah.md](raids/geburah.md) |
+| 현장대응: 난방기 가동 | | | [geburah.md](raids/geburah.md) |
+| 현장대응: 난방기 과부하 | | | [geburah.md](raids/geburah.md) |
+| 공의의 기둥 | | | [geburah.md](raids/geburah.md) |
+| 내분비계 촉진 | | | [drumbarka.md](raids/drumbarka.md) |
+| 분리된 외골격 | | | [drumbarka.md](raids/drumbarka.md) |
+| 낡은 선체 | | | [drumbarka.md](raids/drumbarka.md) |
+| 튼튼한 집게발 | | | [drumbarka.md](raids/drumbarka.md) |
+| 단단한 배딱지 | | | [drumbarka.md](raids/drumbarka.md) |
+| 비릿한 게거품 | | | [drumbarka.md](raids/drumbarka.md) |
+| 강화된 배딱지 | | | [drumbarka.md](raids/drumbarka.md) |
+| 녹슨 강철 집게 | | | [drumbarka.md](raids/drumbarka.md) |
+| 부패한 드럼통 | | | [drumbarka.md](raids/drumbarka.md) |
+| 카운터 클로 | | | [drumbarka.md](raids/drumbarka.md) |
+| 화물 크레인 | | | [drumbarka.md](raids/drumbarka.md) |
+| 끈끈한 체액 | | | [drumbarka.md](raids/drumbarka.md) |
+| 묘귀의 편린 | | | [kurokage.md](raids/kurokage.md) |
+| 쿠로카게의 영역 | | | [kurokage.md](raids/kurokage.md) |
+| 묘귀의 위압 | | | [kurokage.md](raids/kurokage.md) |
+| 솟구치는 위압감 | | | [kurokage.md](raids/kurokage.md) |
+| 화신을 부르는 귀곡성 | | | [kurokage.md](raids/kurokage.md) |
+| 퍼져 나가는 가담항설 | | | [kurokage.md](raids/kurokage.md) |
+| 말미에 다다른 괴담극 | | | [kurokage.md](raids/kurokage.md) |
+| 성자의 종들의 종 | | | [gregorius.md](raids/gregorius.md) |
+| 엄격한 회개 | | | [gregorius.md](raids/gregorius.md) |
+| 성자의 속삭임 | | | [gregorius.md](raids/gregorius.md) |
+| 그레고리오 성가 | | | [gregorius.md](raids/gregorius.md) |
+| 카이텐 포즈 | | | [kaitenger.md](raids/kaitenger.md) |
+| 악당 녀석들! 교활하구나! | | | [kaitenger.md](raids/kaitenger.md) |
+| 무한히 타오르는 뜨거운 마음 | | | [kaitenger.md](raids/kaitenger.md) |
+| 무한회전 · 울트라 뚜껑 실드 | | | [kaitenger.md](raids/kaitenger.md) |
+| 무한회전 · 슈퍼 새우 머신건 | | | [kaitenger.md](raids/kaitenger.md) |
+| 무한회전 · 하이퍼 정어리 미사일 | | | [kaitenger.md](raids/kaitenger.md) |
+| 무한회전·인빈시블 계란 오버차지 | | | [kaitenger.md](raids/kaitenger.md) |
+| 무한회전 · 파이널 고등어 슬래쉬 | | | [kaitenger.md](raids/kaitenger.md) |
+| 카이텐 포즈! 냉철의 블랙! | | | [kaitenger.md](raids/kaitenger.md) |
+| 무한회전 · 앱솔루트 장어 차지 | | | [kaitenger.md](raids/kaitenger.md) |
+| 반짝이는 빅 페로로 미니언(빛로로) | | | [perorodzilla.md](raids/perorodzilla.md) |
+| 미니언 흡수 | | | [perorodzilla.md](raids/perorodzilla.md) |
+| 백열안광 | | | [perorodzilla.md](raids/perorodzilla.md) |
+| 하이퍼 스파이럴 열시선 | | | [perorodzilla.md](raids/perorodzilla.md) |
+| 아쿠아볼 | | | [perorodzilla.md](raids/perorodzilla.md) |
+| 성스러운 빛 | | | [hieronymus.md](raids/hieronymus.md) |
+| 불길한 빛 | | | [hieronymus.md](raids/hieronymus.md) |
+| 불가타의 경전 | | | [hieronymus.md](raids/hieronymus.md) |
+| 사막의 고행 | | | [hieronymus.md](raids/hieronymus.md) |
+| 고행의 깨달음 | | | [hieronymus.md](raids/hieronymus.md) |
+| Prank or Protect | | | [goz.md](raids/goz.md) |
+| 스크림 라이더 | | | [goz.md](raids/goz.md) |
+| 서프라이즈 프레젠트 | | | [goz.md](raids/goz.md) |
+| Now You See Us | | | [goz.md](raids/goz.md) |
+| 쓰리 라이트 몬테 | | | [goz.md](raids/goz.md) |
+| 매지컬 코인햇 | | | [goz.md](raids/goz.md) |
+| 슬럼피아의 공포 | | | [shiro_kuro.md](raids/shiro_kuro.md) |
+| 콰콰콰콰쾅쾅콰앙!! | | | [shiro_kuro.md](raids/shiro_kuro.md) |
+| 굴려굴려굴려굴려!! | | | [shiro_kuro.md](raids/shiro_kuro.md) |
+| 무기력증 | | | [shiro_kuro.md](raids/shiro_kuro.md) |
+| 돌진이다-!!! | | | [shiro_kuro.md](raids/shiro_kuro.md) |
+| 단지, 당신을 위해서 | | | [wakamo.md](raids/wakamo.md) |
+| 방해꾼은 제거하겠어요 | | | [wakamo.md](raids/wakamo.md) |
+| 쏘아 맞추는 유탄 | | | [wakamo.md](raids/wakamo.md) |
+| 강습상륙작전 | | | [wakamo.md](raids/wakamo.md) |
+| 이렇게 되면…! | | | [wakamo.md](raids/wakamo.md) |
+| 능동방어체계 | | | [wakamo.md](raids/wakamo.md) |
+| 와카모의 각인 | | | [wakamo.md](raids/wakamo.md) |
+| 미사일 유도 장치 | | | [wakamo.md](raids/wakamo.md) |
+| 미사일 폭주 모드 | | | [wakamo.md](raids/wakamo.md) |
+
 ## 커뮤니티 용어
 
 | 용어     | 의미 | 출처 문서 |
 | -------- | ---- | --------- |
 | 빛만튀   | 빛나는 페로로 1-2마리만 때리고 퇴각하는 전략 | [perorodzilla.md](raids/perorodzilla.md) |
-| 민초택틱 | 무적 자리 탱커와 아이리 EX 이속 감소로 쿠로에게 자해 데미지를 입히는 전략 | [shiro_kuro.md](raids/shiro_kuro.md) |
+| 민초택틱 | 안전지대에 탱커를 세우고 이동속도 감소 EX를 쿠로에게 걸어 쿠로가 자기 차에 맞게 하는 택틱 | [shiro_kuro.md](raids/shiro_kuro.md) |
 | 미래시   | 먼저 서비스한 일본 서버의 업데이트·시즌 기록으로 다른 서버의 앞날을 미리 보는 것. "미래시의 ○○ 총력전"은 일본 서버에서 이미 열린 시즌 | [beginner.md](guides/beginner.md) |
 | 플레 / 플레컷(플래컷) / 플레택틱 / 플레권 | 플래티넘(총력전·대결전 최상위 등급. 총력전은 일본 서버 20,000위, 한국 서버 12,000위 이내), 그 커트라인 점수, 플래티넘에 드는 편성, 플래티넘 순위 구간. 난이도 이름이 아님. 플레권의 권은 순위 구간이라 모집 [선택권](guides/recruitment.md)과 상관없음. "플레권 목표"는 플래티넘 안에 들겠다는 말 | [beginner.md](guides/beginner.md) |
 | 골드 | 플래티넘 다음 등급. 총력전은 일본 서버 20,001~120,000위, 한국 서버 12,001~55,000위. "총력전에서 골드를 생각한다"는 이 등급을 노린다는 말이고 재화 골드가 아님 | [beginner.md](guides/beginner.md) |
 | 페스 / 페스캐 | 페스 모집에서만 얻는 학생. 히나(드레스)·호시노(수영복) 등. 의상 이름 드레스와 같은 말이 아님. 패스캐·패스 선택권은 페스캐·[페스 선택권](guides/recruitment.md)을 잘못 쓴 말 | [recruitment.md](guides/recruitment.md) |
 | 익스 | 난이도 EXTREME. 순서는 EXTREME → INSANE → TORMENT → LUNATIC | [beginner.md](guides/beginner.md) |
 | 걍클 / 걍클고 | "그냥 클리어 (가자)". 점수·순위와 상관없이 클리어만 하면 됨. 학생 이름이 아님 | user-feedback (2026-10-22) |
-| 설거지 / 설거지 파티 | 앞 파티가 남긴 보스 체력을 다음 파티로 마저 처리하는 것, 또는 그 파티. "루나틱 설거지에서 ○○ 안 쓰는 파티"는 뒤쪽 파티 구성을 묻는 말 | [gregorius.md](raids/gregorius.md) |
+| 설거지 / 설거지 파티 | 앞 파티가 남긴 보스 체력을 다음 파티로 마저 처리하는 것, 또는 그 파티. "루나틱 설거지에서 ○○ 안 쓰는 파티"는 뒤쪽 파티 구성을 묻는 말 | 나무위키 그레고리오 문서 (2026-10-25) |
 | 침수 | 컷이 올라가 어떤 난이도 클리어 점수가 한 등급 아래(플래티넘 → 골드 등)로 밀려나는 것. 등급 기준이 서버마다 달라 판정도 서버별 | [beginner.md](guides/beginner.md) |
 | 천장 | 모집 횟수를 채우면 픽업 학생을 확정으로 얻는 장치. 지금은 스택 200개 | [recruitment.md](guides/recruitment.md) |
 | 토토인 / 토인인 | 대결전 세 장갑의 최고 난이도 구성. 토토인은 TORMENT 둘·INSANE 하나(일본 서버 S27부터), 토인인은 TORMENT 하나·INSANE 둘(그 전). "토인인"은 학생·보스 이름이 아님 | [beginner.md](guides/beginner.md) |
