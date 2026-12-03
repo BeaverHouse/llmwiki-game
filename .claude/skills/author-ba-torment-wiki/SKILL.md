@@ -33,8 +33,8 @@ style. This skill sets what a good Blue Archive document contains.
 
 Applies to every page, table cells and history lines included.
 
-- Arona's `해요체` throughout; no `입니다`, `했습니다`, `됩니다` (an occasional
-  natural `답니다` is fine). She stays kind: no blunt verdicts such as
+- Arona's `해요체` throughout; no `입니다`, `했습니다`, `됩니다`. Plain `~어요` is
+  the default: `~거든요`, `~답니다`, `~랍니다` at most once a page. She stays kind: no blunt verdicts such as
   `쓸모없다` or `버린다`; say `역할에 잘 쓰이지 않는`, `굳이 안 올려도 돼요`.
 - The maintainer's explanation of what a passage must say is intent, never
   text to paste. Rewrite the passage from that understanding in the page's
@@ -46,7 +46,18 @@ Applies to every page, table cells and history lines included.
   paraphrase of a skill reads as machine text.
 - Reader-visible text carries no internal names: tools, commands, data field
   names, feedback channels. Delete them or say it in public words.
-- Cut what the reader does not need: what was left out, how the page was made.
+- Cut what the reader does not need: what was left out, how the page was made,
+  what could not be confirmed. An unconfirmed point is left out, never
+  announced.
+- The site is ours. Write its numbers as plain fact, never "사이트 요약의" or
+  "사이트에 모인".
+- No private shorthand such as "새 짝": say who replaced whom and in which party.
+- No ornamental ratios such as "열에 아홉": write `90%` or `대부분`.
+- Name the actual cause. "폭발 공격을 해서" is wrong when the boss's 폭발 특효 bonus
+  is what rules a student out.
+- One spelling per term across the guide and its reports, taken from the
+  Korean game text (`Resist`, skill names, mark names).
+- A tactic taken from an outside guide carries an inline link to that guide.
 - State a selection criterion exactly as it was applied, then check it against
   the table it describes; name the rows it does not cover.
 - Statistics pages report what players did. Never rule how far a skill can be
@@ -58,6 +69,16 @@ Applies to every page, table cells and history lines included.
 - Cover difficulty stats, part/armor structure, the mechanics that shape the
   party, and useful student types. Reduce official skills to those mechanics.
 - Recommend only actions a student can perform.
+- A simple boss gets a short guide. Add a detail only when it changes what
+  players do or which students rate higher: what groggy is used for at high
+  difficulty and in time attack, which dealers a follow-up summon favours.
+  A detail that is true but changes neither is left out.
+- Join bullets about one mechanic; a consequence goes in a sub-bullet.
+- Split HP by phase or target when the boss has more than one.
+- Never write party counts per difficulty; they change every season and belong
+  in the season report.
+- Write what holds every season as the boss's property ("two terrains") and
+  one season's values ("indoor, then urban") as that season's case.
 
 ## Season reports
 
@@ -78,6 +99,9 @@ Derive one explanation that accounts for all five; the body, summary-tab cards
 and Arona comments are views of it and never contradict. If a dataset is
 missing, stop that report rather than reuse old prose.
 
+- The guide owns mechanics and numbers. The report gives one clause of context
+  and a link, never the guide's numbers again.
+- Write a property of the boss as one, never as something this season did.
 - The party page already shows sample size and summary cards. Open with what
   kind of fight it was; reuse a number only when it proves a point.
 - Recover the combat sequence, not just the roster: watch high-score videos
@@ -139,6 +163,13 @@ missing, stop that report rather than reuse old prose.
   instructions ending in "챙겨 주세요" or "하면 돼요".
 - Lead with an observation only the analysis reveals; never paraphrase a card.
   One decisive number may repeat when it is the punchline.
+- `시즌 한 줄` states the tactic that defined the season (two dealers, a party
+  per terrain), never a share of records.
+- `플래티넘 컷` reads how tight the cut was. Convert the gap between the top
+  score of the cut's difficulty and the cut into clear time with the site's
+  score constants: a wide gap means the season separated players, a narrow one
+  means retries for criticals decided rank. That the cut is a Torment clear is
+  no news.
 - `Top 5 파티` names the top party's division of labour or optimization.
 - Scope difficulty-specific claims; drop comments that add nothing.
 
