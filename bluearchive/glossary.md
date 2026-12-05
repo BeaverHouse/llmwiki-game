@@ -36,8 +36,10 @@ sources:
   - "답변 리뷰 4175·4178·4182·4210~4213: M777·플래컷·1팟클·모의 총력전·2스를 쓴 질문 (2026-12-02)"
   - "https://myanimelist.net/character/288550 (Plana: 싯딤의 상자 OS, 다른 시간대의 아로나, 2026-12-03 열람)"
   - "batorment 학생 검색: 프라나는 학생 목록에 없음 (2026-12-03)"
+  - "https://www.gamemeca.com/en/view.php?gid=1775268 (연합작전은 모든 유저가 참여하는 기간 한정 월드 레이드, 2026-12-05 열람)"
+  - "답변 리뷰 4398·4399·4415·4417·4427~4429: 연합작전·1파티·2페이즈를 쓴 질문 (2026-12-05)"
 created: 2026-07-06
-updated: 2026-12-03
+updated: 2026-12-05
 ---
 
 # 용어집 (Glossary)
@@ -58,6 +60,7 @@ updated: 2026-12-03
 | 학원교류회 | 学園交流会 | Scrimmage | 트리니티·게헨나·밀레니엄, 단계 A~D |
 | 총력전              | 総力戦       | Total Assault | 중국어 总力战 |
 | 대결전              | 大決戦       | Grand Assault | 중국어 大决战 |
+| 연합작전 | | World Raid | 모든 유저가 같이 보스 체력을 깎는 기간 한정 월드 레이드. 총력전·대결전과 다른 컨텐츠라 사이트 기록에 없음 |
 
 ## 총력전·대결전 난이도
 
@@ -258,5 +261,6 @@ updated: 2026-12-03
 | 특임 / 경던 | 특별의뢰 / 그중 활동 보고서가 나오는 거점 방어 | [bounty_commission_scrimmage.md](guides/bounty_commission_scrimmage.md) |
 | 전N (전무 N성) | 전용무기 N성. "노조미 전3" = 노조미 전용무기 3성. "N성"만 쓰면 학생 성급, "N파티"는 파티 수 | [beginner.md](guides/beginner.md) |
 | M777 / 5MMM / 1스·2스·3스 | 스킬 레벨 표기. 네 자리가 EX·노말·패시브·서브 순서이고 M은 만렙(EX 5, 나머지 10), 숫자는 그 레벨. M777은 EX 5·노말 7·패시브 7·서브 7. 1스·2스·3스는 노말·패시브·서브 스킬이라 "2스 만렙"은 패시브 10 | [skill_build_trends.md](notes/skill_build_trends.md) |
-| 1팟 / 1팟클 | 1파티 / 1파티 클리어. 파티 하나로 보스를 잡는 것 | [beginner.md](guides/beginner.md) |
+| 1팟 / 1팟클 / 1파티 | 1파티 / 1파티 클리어. 파티 하나로 보스를 잡는 것. "경장 비나 토먼트 1파티"는 파티 하나로 깬 기록을 묻는 말이고, 여러 파티 기록의 첫 파티(파티 1)가 아님 | [beginner.md](guides/beginner.md) |
+| 1페이즈 / 2페이즈 | 페이즈가 나뉜 보스의 전반전 / 후반전. "드럼통 게 2페이즈 파티"는 후반전 파티를 묻는 말 | [drumbarka.md](raids/drumbarka.md), [nightmare.md](raids/nightmare.md) |
 | 모의 총력전 / 모의전 | 지금까지 열린 총력전 보스를 그 보스에 나왔던 난이도로 시즌과 상관없이 치는 연습 모드. 보상·순위가 없어 사이트 기록에 없음. 시즌 중 본 전투 전에 하는 모의 전투와 다름 | [beginner.md](guides/beginner.md) |
