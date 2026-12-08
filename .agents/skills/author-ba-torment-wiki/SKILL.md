@@ -191,8 +191,9 @@ cards. Say who is borrowed in the sentence beside it.
   student its records borrowed most, or that most of them borrowed none.
 - The newest season of each mode also gets the party's share of the records,
   one video of that party alone in its paragraph, and the second most used
-  party when 10% or more of the records used it. Older seasons keep the party
-  and the borrowed-student line only.
+  party when 10% or more of the records used it. Older seasons keep the party,
+  the borrowed-student line and, under the party, one video of it as a link
+  inside a sentence, which the site does not embed.
 
 ## Build and training notes
 
