@@ -1,5 +1,6 @@
 # Blue Archive — 변경 기록 (append-only, 최신이 위)
 
+- 2026-12-08 | ai | glossary.md·guides/beginner.md·guides/recruitment.md·guides/eligma.md·AGENTS.md | 커뮤니티 용어 줄을 표기와 뜻만 남기고 질문 인용·해석·오독 방지 문구와 답변 리뷰 번호를 지우고, 입문 가이드의 질문 하나에 맞춘 예시를 일반 규칙으로 줄이고, 엘리그마 표의 엘레프 칸 제목을 바로 앞 단계에서 올리는 수로 밝히고, 질문에 맞춘 문장을 위키에 넣지 않는다는 규칙을 AGENTS.md에 넣음 | 유지보수자 지시
 - 2026-12-08 | ai | notes/ 32편·raids/ 15편·guides/ 6편·guides/eligma.md·guides/newbie_raid.md·guides/raid_parties.md·index.md·glossary.md | 시즌 코드(S89, 3S39)를 "총력전 시즌 89"·"이전 시즌"처럼 풀어 쓰고, 기록이나 순위를 학생·편성과 같다고 쓴 문장과 주어·목적어가 빠진 문장, 띄어쓰기를 고치고, 엘리그마 문서에 얻는 곳과 1성·2성부터의 필요량, 쓰는 요령을 넣어 해요체로 다시 쓰고, 입문 가이드를 총력전·모의 총력전·대결전 절로 나눠 티켓 수를 넣고 근거 없는 비나 60레벨대 클리어 문구를 빼고, 디시인사이드·아카라이브 글 링크를 모두 빼고, 입문 가이드의 초보자용 영상 목록을 보스별 뉴비 공략 영상 문서(guides/newbie_raid.md)로 옮기고 족보 문서(guides/raid_parties.md)를 새로 씀 | 유지보수자 검토, bluearchive.wiki Total Assault·Grand Assault, gamerch 大決戦のルール, game8 神名文字·神名のカケラ·神秘解放 공략, appmedia 固有4, 넥슨 커뮤니티·루리웹 엘리그마 사용 글, 유지보수자가 고른 보스별 영상과 설명, 사이트 시즌별 파티 기록과 영상
 - 2026-12-07 | ai | guides/beginner.md·glossary.md·index.md | 조력자가 빌려준 선생님의 인연 랭크만 받고 다른 옷 인연 합산은 받지 않는다는 규칙을 넣고 용어집 2페이즈 풀이에 와카모 다음 호버크래프트전을 넣음 | 답변 리뷰 4493·4494~4496, 나무위키(namu.moe) 블루 아카이브/학생부 인연 랭크, 위키 와카모 문서
 
