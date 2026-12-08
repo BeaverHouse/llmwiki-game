@@ -1,6 +1,6 @@
 ---
 name: maintain-ba-torment-wiki
-description: Review pending BA Torment game-wiki feedback or refresh the beginner guide from human-verified analyzed videos. Use for weekly/manual wiki maintenance, feedback triage, 피드백 처리, 뉴비 영상 갱신, or beginner-video curation.
+description: Review pending BA Torment game-wiki feedback or refresh the newbie raid videos from analyzed videos. Use for weekly/manual wiki maintenance, feedback triage, 피드백 처리, 뉴비 영상 갱신, or beginner-video curation.
 ---
 
 # Maintain BA Torment Wiki
@@ -68,24 +68,17 @@ cd ba-analyzer
 go run ./cmd/dump-video-analysis -mode newbie -limit 200
 ```
 
-Read `llmwiki-game/bluearchive/guides/beginner.md`, then:
+Read `llmwiki-game/bluearchive/guides/newbie_raid.md`, then:
 
 1. Resolve every Korean boss and content name through
    `llmwiki-game/bluearchive/glossary.md`; never transliterate a video title.
-2. Exclude URLs already present, but process every other human-verified match;
-   do not stop after the newest review-pending row.
+2. Exclude URLs already present, and go through every other row; do not stop
+   after the newest review-pending row.
 3. Prefer titles explicitly containing `初心者` when ordering them.
 4. Find every `{N}周年先生` title in the result, determine the largest current
    `N`, and prefer that generation. Never hardcode the anniversary number.
-5. Use only videos whose difficulty is explicit in the title. Keep different
-   armor, season, and difficulty routes; remove only true duplicate routes.
-6. Prefer a clear, reproducible beginner route over a marginally higher score.
-   Do not claim investment requirements that the verified analysis does not
-   establish.
-7. When asked to apply, update the links, explanation, source count/date,
-   frontmatter `updated`, and `bluearchive/log.md`.
-8. Put each video URL in its own paragraph so the wiki renderer embeds it.
-
-Review-pending rows are the priority queue, not wiki sources. Every selected
-link must remain backed by a human-verified analysis. Do not substitute merely
-discovered, queued, or AI-only analysis rows.
+5. Judge each candidate by the author skill's "Newbie clears and the party
+   cheat sheet" section. The list is a lead: a video found elsewhere that
+   meets the section qualifies too.
+6. When asked to apply, update the section, frontmatter `sources` and
+   `updated`, and `bluearchive/log.md`.

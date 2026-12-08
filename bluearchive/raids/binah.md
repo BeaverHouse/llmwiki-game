@@ -39,6 +39,6 @@ updated: 2026-12-03
 
 ## 시즌 리포트
 
-- [총력전 S86](../notes/s86_binah_meta.md)
-- [대결전 S25](../notes/3s25_binah_meta.md)
-- [대결전 S36 야외](../notes/3s36_binah_meta.md)
+- [총력전 시즌 86](../notes/s86_binah_meta.md)
+- [대결전 시즌 25](../notes/3s25_binah_meta.md)
+- [대결전 시즌 36 야외](../notes/3s36_binah_meta.md)

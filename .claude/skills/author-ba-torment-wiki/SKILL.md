@@ -1,6 +1,6 @@
 ---
 name: author-ba-torment-wiki
-description: Write or revise Blue Archive boss guides, season raid reports, and student build notes in llmwiki-game. Use for 공략, 총력전·대결전 리포트, 스작·육성 문서.
+description: Write or revise Blue Archive boss guides, season raid reports, student build notes, the newbie raid videos and the party cheat sheet in llmwiki-game. Use for 공략, 총력전·대결전 리포트, 스작·육성 문서, 뉴비 영상, 족보.
 ---
 
 # Wiki Authoring
@@ -43,7 +43,13 @@ Applies to every page, table cells and history lines included.
 - Leave out what the reader does not need: how the page was made, what was
   omitted, what could not be confirmed.
 - Say it plainly: who replaced whom and in which party, never "새 짝"; `90%` or
-  `대부분`, never "열에 아홉"; `상위권`, never `꼭대기` or `위쪽`.
+  `대부분`, never "열에 아홉"; `상위권`, never `꼭대기` or `위쪽`; `총력전 시즌 89`
+  or, once the season is named, `이전 시즌`, never `S89`, which stays in
+  `aliases`, `raid_ids` and raid IDs quoted in `sources`.
+- Every sentence keeps its subject and object, and they fit the verb. A rank, a
+  record or a share uses a student or a party and is never one: `1~5위는 모두
+  하레(캠핑)를 썼어요`, never `하레(캠핑)였어요`; `토키를 쓴 기록의 82%가 조력자로
+  빌렸어요`, never `토키의 82%가 조력자였어요`.
 - A tactic taken from an outside guide carries an inline link to that guide.
 - State a selection criterion as it was applied and check it against the table
   it describes.
@@ -81,9 +87,11 @@ Do not rewrite from the existing report. Read, for every difficulty or armor:
 The body and the Arona comments are views of one explanation and never
 contradict. If a dataset is missing, stop that report.
 
-Name the denominator before quoting a share: `essentialCharacters` excludes
-assists but counts appearances; party totals include assists and repeats.
-Deduplicate before calling either a share of users.
+Name the denominator before quoting a share. The summary's counts over one
+difficulty's records take each student once per record, own or borrowed, so
+they are shares of records. `essentialCharacters` excludes assists but counts
+appearances, and party totals include assists and repeats: deduplicate before
+calling either a share of users.
 
 ### What a report says
 
@@ -95,8 +103,8 @@ Deduplicate before calling either a share of users.
 - Who adopted it: each notable pick's share in the whole cut and in the top
   ranks, so the reader sees a staple, a top-rank-only pick or a pick for one
   party.
-- Score gaps as clear time, converted with the site's score constants for that
-  boss's battle length. When rank 1 and rank 1,000 sit under about ten seconds
+- Score gaps as clear time, the one the site's data prints beside a score.
+  When rank 1 and rank 1,000 sit under about ten seconds
   apart, retries decided the ranks: name what was retried (criticals,
   stability, or a random pattern such as the first attack side or who gets
   targeted), with a source. Such a season comes from an easy clear with few
@@ -147,6 +155,45 @@ Deduplicate before calling either a share of users.
 - `플래티넘 컷`: how tight the ranks were, in clear time, and what that meant.
   That the cut is a Torment clear is no news.
 - `Top 5 파티`: the top party's division of labour or optimization.
+
+## Newbie clears and the party cheat sheet
+
+A reader takes one party from these pages and leaves. Keep what that reader
+needs and never list everything found. Video links go straight to YouTube. A
+party is a blockquote line of six names spelled as the site spells them,
+`A · B · C · D / E · F`, with nothing else on the line: the site draws it as
+cards. Say who is borrowed in the sentence beside it.
+
+`guides/newbie_raid.md`:
+
+- One section per boss, the most recently opened boss first. `sources` names
+  the raid ID of the boss on top.
+- One difficulty per boss: INSANE when a borrowed dealer carries a low-level
+  account through it, otherwise EXTREME.
+- A section holds how the party works in two or three sentences, the one video
+  to copy alone in its paragraph so the site embeds it, its party when all six
+  students are known, and the other videos as a plain list.
+- A video qualifies when a low-level account can repeat it: the party, the
+  borrowed student and the levels are confirmed from the video or its
+  description, never from the title. Prefer an on-screen skill order and
+  commentary.
+- A listed video stays only when it serves a reader the first one does not: a
+  different student owned, a lower difficulty, another Grand Assault armor.
+- When a season ends, replace the section's video if a new one beats it on
+  those terms, or list the new one if it serves a different reader.
+
+`guides/raid_parties.md`:
+
+- The latest five Total Assault and the latest five Grand Assault seasons with
+  party data, newest first. Adding a season removes the oldest of its mode.
+  `sources` names every covered raid ID.
+- Per difficulty or armor: the most used party, one line per party, and the
+  student its records borrowed most, or that most of them borrowed none.
+- The newest season of each mode also gets the party's share of the records,
+  one video of that party alone in its paragraph, and the second most used
+  party when 10% or more of the records used it. Older seasons keep the party,
+  the borrowed-student line and, under the party, one video of it as a link
+  inside a sentence, which the site does not embed.
 
 ## Build and training notes
 

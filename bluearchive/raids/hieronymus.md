@@ -61,9 +61,9 @@ updated: 2026-12-03
 
 ## 시즌 리포트
 
-- [총력전 S91 시가지](../notes/s91_hieronymus_meta.md)
-- [대결전 S28](../notes/3s28_hieronymus_meta.md)
-- [대결전 S31](../notes/3s31_hieronymus_meta.md)
+- [총력전 시즌 91 시가지](../notes/s91_hieronymus_meta.md)
+- [대결전 시즌 28](../notes/3s28_hieronymus_meta.md)
+- [대결전 시즌 31](../notes/3s31_hieronymus_meta.md)
 
 ## 히스토리
 

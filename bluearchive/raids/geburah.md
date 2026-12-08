@@ -59,8 +59,8 @@ updated: 2026-12-03
 
 ## 시즌 리포트
 
-- [총력전 S82](../notes/s82_geburah_meta.md)
-- [대결전 S38 야외](../notes/3s38_geburah_meta.md)
+- [총력전 시즌 82](../notes/s82_geburah_meta.md)
+- [대결전 시즌 38 야외](../notes/3s38_geburah_meta.md)
 
 ## 히스토리
 

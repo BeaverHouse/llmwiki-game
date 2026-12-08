@@ -81,8 +81,8 @@ updated: 2026-12-03
 
 ## 시즌 리포트
 
-- [총력전 S88](../notes/s88_kaitenger_meta.md) (첫 루나틱)
-- [대결전 S29](../notes/3s29_kaitenger_meta.md)
+- [총력전 시즌 88](../notes/s88_kaitenger_meta.md) (첫 루나틱)
+- [대결전 시즌 29](../notes/3s29_kaitenger_meta.md)
 
 ## 히스토리
 
