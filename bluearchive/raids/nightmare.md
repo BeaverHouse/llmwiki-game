@@ -8,11 +8,11 @@ sources:
   - "https://schaledb.com/data/kr/enemies.min.json (원숭이 기관사·원숭이 차장·악몽 코어의 난이도별 체력과 방어력, 2026-12-03 열람)"
   - "https://kamigame.jp/bluearchive/page/446318009699559077.html (난이도별 전체 체력과 변경점, 2026-12-03 열람)"
   - "https://appmedia.jp/blue_archive/80530123 (편성 위치와 공간, 전반전 스페셜과 힐러, 2026-12-03 열람)"
-  - "https://arca.live/b/bluearchive/188329139 (후반전에도 딜러 둘을 쓰는 이유, 최고 속도 주기, 다른 공간 피해 0.5배, 2026-11-07 글)"
+  - "아카라이브 블루 아카이브 채널 글 (2026-11-07): 후반전에도 딜러 둘을 쓰는 이유, 최고 속도 주기, 다른 공간 피해 0.5배"
   - https://dengekionline.com/article/202610/92036
-  - "https://gall.dcinside.com/m/projectmx/14716761 (블루 아카이브 갤러리 글 목록의 제목 '유즈 트렌드에서 쌀숭 열차 토먼트 조합 봤더니', 쌀숭 열차 용례, 2026-11-29 열람)"
+  - "디시인사이드 블루 아카이브 갤러리 글 목록의 제목 '유즈 트렌드에서 쌀숭 열차 토먼트 조합 봤더니' (2026-11-29 열람): 쌀숭 열차 용례"
 created: 2026-11-13
-updated: 2026-12-03
+updated: 2026-12-07
 ---
 
 # 악몽 열차 (Nightmare Train)

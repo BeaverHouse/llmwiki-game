@@ -1,6 +1,6 @@
 ---
 name: author-ba-torment-wiki
-description: Write or revise Blue Archive boss guides, season raid reports, and student build notes in llmwiki-game. Use for 공략, 총력전·대결전 리포트, 스작·육성 문서.
+description: Write or revise Blue Archive boss guides, season raid reports, student build notes, the newbie raid videos and the party cheat sheet in llmwiki-game. Use for 공략, 총력전·대결전 리포트, 스작·육성 문서, 뉴비 영상, 족보.
 ---
 
 # Wiki Authoring
@@ -155,6 +155,44 @@ calling either a share of users.
 - `플래티넘 컷`: how tight the ranks were, in clear time, and what that meant.
   That the cut is a Torment clear is no news.
 - `Top 5 파티`: the top party's division of labour or optimization.
+
+## Newbie clears and the party cheat sheet
+
+A reader takes one party from these pages and leaves. Keep what that reader
+needs and never list everything found. Video links go straight to YouTube. A
+party is a blockquote line of six names spelled as the site spells them,
+`A · B · C · D / E · F`, with nothing else on the line: the site draws it as
+cards. Say who is borrowed in the sentence beside it.
+
+`guides/newbie_raid.md`:
+
+- One section per boss, the most recently opened boss first. `sources` names
+  the raid ID of the boss on top.
+- One difficulty per boss: INSANE when a borrowed dealer carries a low-level
+  account through it, otherwise EXTREME.
+- A section holds how the party works in two or three sentences, the one video
+  to copy alone in its paragraph so the site embeds it, its party when all six
+  students are known, and the other videos as a plain list.
+- A video qualifies when a low-level account can repeat it: the party, the
+  borrowed student and the levels are confirmed from the video or its
+  description, never from the title. Prefer an on-screen skill order and
+  commentary.
+- A listed video stays only when it serves a reader the first one does not: a
+  different student owned, a lower difficulty, another Grand Assault armor.
+- When a season ends, replace the section's video if a new one beats it on
+  those terms, or list the new one if it serves a different reader.
+
+`guides/raid_parties.md`:
+
+- The latest five Total Assault and the latest five Grand Assault seasons with
+  party data, newest first. Adding a season removes the oldest of its mode.
+  `sources` names every covered raid ID.
+- Per difficulty or armor: the most used party, one line per party, and the
+  student its records borrowed most, or that most of them borrowed none.
+- The newest season of each mode also gets the party's share of the records,
+  one video of that party alone in its paragraph, and the second most used
+  party when 10% or more of the records used it. Older seasons keep the party
+  and the borrowed-student line only.
 
 ## Build and training notes
 

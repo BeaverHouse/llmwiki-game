@@ -10,9 +10,9 @@ sources:
   - "https://schaledb.com/data/kr/raids.min.json (악몽 열차 지형과 스킬 설명)"
   - "https://kamigame.jp/bluearchive/page/446318009699559077.html (유우카(파자마) EX로 Attack 표시 원숭이를 그로기에 빠뜨리는 운용, 인형 폭탄·드론 처리 학생)"
   - https://dengekionline.com/article/202610/92036
-  - "https://arca.live/b/bluearchive/188329139 (이로하(수영복) 가방으로 브레이크 레버를 작동시키는 순서, 루나틱에서 후반전에 2딜 조합을 두 번 쓴 이유, 2026-11-07 글)"
+  - "아카라이브 블루 아카이브 채널 글 (2026-11-07): 이로하(수영복) 가방으로 브레이크 레버를 작동시키는 순서, 루나틱에서 후반전에 2딜 조합을 두 번 쓴 이유"
 created: 2026-11-13
-updated: 2026-12-03
+updated: 2026-12-07
 ---
 
 ## 개요

@@ -8,10 +8,10 @@ sources:
   - "https://namu.wiki/w/블루%20아카이브/임무 (스테이지 구조, 별 조건, 편성 원칙, 2026-11-19 열람)"
   - "https://bluearchive.wiki/wiki/Missions (AP 소모, Hard 엘레프, 2026-11-19 열람)"
   - "https://gamejay.net/2171 (선생님 공략 글의 별 조건과 편성)"
-  - "https://gall.dcinside.com/mgallery/board/view/?id=ckrgkrptkfwk&no=1051 (선생님 공략 글의 공격 타입과 장갑 짝)"
+  - "디시인사이드 갤러리의 선생님 공략 글: 공격 타입과 장갑 짝"
   - "user-feedback (Austin): 임무 광역 딜러는 부채꼴·원형 범위로 고르고, 폭이 좁은 직선 관통은 단일로 보며, 총력전 평가가 임무에 그대로 통하지 않음 (2026-11-19)"
 created: 2026-11-19
-updated: 2026-11-29
+updated: 2026-12-07
 ---
 
 ## 임무 구조

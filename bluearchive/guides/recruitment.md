@@ -10,13 +10,13 @@ sources:
   - "https://m.nexon.com/probability/7927?client_id=MjcwOA&language=ko (페스 모집 확률표, 2026-11-19 열람)"
   - "https://namu.wiki/w/블루%20아카이브/모집 (비용, 확률, 모집 종류, 스택, 2026-11-19 열람)"
   - "https://www.wikitree.co.kr/articles/1173051 (한국 서버 개편 보도)"
-  - "https://gall.dcinside.com/gamechosun/2909 (픽업 0.7%, 페스 6% 내역)"
-  - "https://arca.live/b/bluearchive/82360088 (선생님 글의 청휘석과 모집 횟수 환산)"
+  - "디시인사이드 갤러리 글: 픽업 0.7%, 페스 6% 내역"
+  - "아카라이브 블루 아카이브 채널의 선생님 글: 청휘석과 모집 횟수 환산"
   - "https://game8.jp/blue-archive/744568 (アーカイブ募集セレクトチケット: 대상 범위, 보유 학생은 엘레프 100개, 일본 서버, 2026-11-27 열람)"
   - "https://www.inven.co.kr/board/party/6553/408 (한국 서버 5주년 무료 페스 선택권: 선택 후 변경 불가, 하나코(수영복)·나기사(수영복) 추천 이유, 리콜렉트로 옮긴 학생은 페스 모집 제외, 2026-11-29 열람)"
   - "https://kamigame.jp/bluearchive/page/355020914322081320.html (ガチャの演出: 분홍 서명 ★3 확정, 보통 연출의 ★3, 아로나·프라나 연출, 2026-04-23 갱신, 2026-12-01 열람)"
 created: 2026-11-19
-updated: 2026-12-01
+updated: 2026-12-07
 ---
 
 한국 서버 규칙이에요.
