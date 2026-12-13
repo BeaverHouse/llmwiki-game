@@ -39,7 +39,7 @@ sources:
   - "https://namu.moe/w/%EC%8B%A4%EC%9E%A5 (實裝: 게임에 콘텐츠를 추가하는 것, 2026-12-06 열람)"
   - "디시인사이드 블루 아카이브 총력전 갤러리가 총력전과 대결전을 같이 다룸 (2026-12-06 열람)"
 created: 2026-07-06
-updated: 2026-12-13
+updated: 2026-12-14
 ---
 
 # 용어집 (Glossary)
@@ -264,7 +264,8 @@ updated: 2026-12-13
 | 장판 | 바닥에 깔아 범위 안에 있는 동안 걸리는 버프·디버프. 같은 계열 다른 스킬과 겹침 | [stat_guide.md](guides/stat_guide.md) |
 | 종전시 | 종합전술시험 | [content_guide.md](guides/content_guide.md) |
 | 특임 / 경던 | 특별의뢰 / 그중 활동 보고서가 나오는 거점 방어 | [bounty_commission_scrimmage.md](guides/bounty_commission_scrimmage.md) |
-| 전1 / 전2 / 전3 / 전4 / 전무 | 전용무기 성급. 전3은 전용무기 3성. "N성"만 쓰면 학생 성급 | [beginner.md](guides/beginner.md) |
+| 전무 | 전용무기. 전무 4성은 전용무기 4성 | [eligma.md](guides/eligma.md) |
+| 전1 / 전2 / 전3 / 전4 | 전용무기 성급. 전3은 전용무기 3성. "N성"만 쓰면 학생 성급 | [beginner.md](guides/beginner.md) |
 | M777 / 5MMM / 1스 / 2스 / 3스 | 스킬 레벨 표기. 네 자리가 EX·노말·패시브·서브 순서이고 M은 만렙(EX 5, 나머지 10), 숫자는 그 레벨. 1스·2스·3스는 노말·패시브·서브 스킬 | [skill_build_trends.md](notes/skill_build_trends.md) |
 | 1팟 / 1팟클 / 1파티 | 파티 하나로 보스를 잡는 것. 여러 파티로 깬 기록의 첫 파티와 다름 | [beginner.md](guides/beginner.md) |
 | 1페 / 2페 / 1페이즈 / 2페이즈 | 페이즈가 나뉜 보스의 전반전 / 후반전. 와카모를 잡으면 호버크래프트가 나오는 2연전에서는 호버크래프트가 2페 | [drumbarka.md](raids/drumbarka.md), [nightmare.md](raids/nightmare.md), [wakamo.md](raids/wakamo.md) |
