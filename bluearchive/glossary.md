@@ -28,7 +28,7 @@ sources:
   - "https://namu.wiki/w/블루%20아카이브/학원교류회 (学園交流会·Scrimmage, 2026-11-25 열람)"
   - "https://namu.wiki/w/블루%20아카이브/편성 (방깎·장판 용례, 2026-11-26 열람)"
   - "https://game8.jp/blue-archive/744568 (セレクトチケット, 2026-11-27 열람)"
-  - "디시인사이드 블루 아카이브 갤러리 글 목록의 '쌀숭 열차 토먼트 조합' 제목 (2026-11-29 열람)"
+  - "디시인사이드 블루 아카이브 갤러리 글 제목: '쌀숭 열차 토먼트 조합' (2026-11-29 열람), '페로로 4004 이거 1프레임 늦으면 바로 밀리는건가?'·'4003~4004 난이도 어떤지 아는 사람'·'4005+로 도망가는게 맞는거같은데' (2026-12-12 열람)"
   - "https://www.inven.co.kr/board/party/6553/408 (한국 서버 5주년 무료 페스 선택권, 2026-11-29 열람)"
   - "https://kamigame.jp/bluearchive/page/355020914322081320.html (募集の封筒, 모집 연출 색, 2026-12-01 열람)"
   - "https://game8.jp/blue-archive/653325 (模擬総力戦, 2026-12-02 열람)"
@@ -39,7 +39,7 @@ sources:
   - "https://namu.moe/w/%EC%8B%A4%EC%9E%A5 (實裝: 게임에 콘텐츠를 추가하는 것, 2026-12-06 열람)"
   - "디시인사이드 블루 아카이브 총력전 갤러리가 총력전과 대결전을 같이 다룸 (2026-12-06 열람)"
 created: 2026-07-06
-updated: 2026-12-08
+updated: 2026-12-13
 ---
 
 # 용어집 (Glossary)
@@ -245,7 +245,7 @@ updated: 2026-12-08
 | 플레 / 플레컷 / 플래컷 / 플레택틱 / 플레권 | 플래티넘(총력전·대결전 최상위 등급. 총력전은 일본 서버 20,000위, 한국 서버 12,000위 이내), 그 커트라인 점수, 플래티넘에 드는 편성, 플래티넘 순위 구간 | [beginner.md](guides/beginner.md) |
 | 골드 | 플래티넘 다음 등급. 총력전은 일본 서버 20,001~120,000위, 한국 서버 12,001~55,000위 | [beginner.md](guides/beginner.md) |
 | 페스 / 페스캐 / 패스캐 | 페스 모집에서만 얻는 학생. 히나(드레스)·호시노(수영복) 등 | [recruitment.md](guides/recruitment.md) |
-| 익스 | 난이도 EXTREME. INSANE 바로 아래 | [beginner.md](guides/beginner.md) |
+| 익스 / 익스모드 / 익스트림 모드 | 난이도 EXTREME. INSANE 바로 아래 | [beginner.md](guides/beginner.md) |
 | 걍클 / 걍클고 | "그냥 클리어 (가자)". 점수·순위와 상관없이 클리어만 노리는 것 | user-feedback (2026-10-22) |
 | 설거지 / 설거지 파티 | 앞 파티가 남긴 보스 체력을 다음 파티로 마저 처리하는 것, 또는 그 파티 | 나무위키 그레고리오 문서 (2026-10-25) |
 | 침수 | 컷이 올라가 어떤 난이도 클리어 점수가 한 등급 아래(플래티넘 → 골드 등)로 밀려나는 것. 등급 기준이 서버마다 달라 판정도 서버별 | [beginner.md](guides/beginner.md) |
@@ -257,6 +257,9 @@ updated: 2026-12-08
 | 택틱 | 편성과 운영 방식 | [beginner.md](guides/beginner.md) |
 | 족보 / 국룰 파티 | 그 시즌에 가장 많이 쓴 파티 | [raid_parties.md](guides/raid_parties.md) |
 | 날먹 | 육성을 거의 하지 않고 조력자 딜러에 기대어 깨는 것, 또는 그런 편성 | [newbie_raid.md](guides/newbie_raid.md) |
+| 버퍼 | 아군에게 공격력·치명 대미지·EX 대미지·코스트 같은 버프를 주는 학생. 게임 역할 분류에는 없고 대개 서포터 | [skill_build_trends.md](notes/skill_build_trends.md) |
+| 4004 / 4005+ | 점수를 만 단위까지 앞 네 자리로 부르는 말. 4004는 4,004만 점대 | |
+| 고점 | 높은 점수 구간, 곧 상위권 기록 | |
 | 방깎 | 적 방어력 감소 디버프 | [stat_guide.md](guides/stat_guide.md) |
 | 장판 | 바닥에 깔아 범위 안에 있는 동안 걸리는 버프·디버프. 같은 계열 다른 스킬과 겹침 | [stat_guide.md](guides/stat_guide.md) |
 | 종전시 | 종합전술시험 | [content_guide.md](guides/content_guide.md) |

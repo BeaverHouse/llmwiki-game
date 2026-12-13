@@ -10,7 +10,7 @@ sources:
   - "https://game8.jp/blue-archive/797182 (본체전에서 타워를 먼저 부수는 이유, 확정 치명 딜러, 2026-12-03 열람)"
   - "https://kamigame.jp/bluearchive/page/259489297458041132.html (군중제어 강화력 계산, 그로기로 공격 취소, 긴 CC 한 번으로 토먼트 게이지를 채우는 조건, 2026-12-03 열람)"
 created: 2026-07-06
-updated: 2026-12-03
+updated: 2026-12-11
 ---
 
 # 호드 (Hod)
@@ -59,6 +59,7 @@ updated: 2026-12-03
 ## 시즌 리포트
 
 - [총력전 시즌 80](../notes/s80_hod_meta.md)
+- [총력전 시즌 95 실내](../notes/s95_hod_meta.md)
 - [대결전 시즌 35 실내](../notes/3s35_hod_meta.md)
 
 ## 히스토리
