@@ -242,7 +242,7 @@ updated: 2026-12-14
 | 빛만튀   | 빛나는 페로로 1-2마리만 때리고 퇴각하는 전략 | [perorodzilla.md](raids/perorodzilla.md) |
 | 민초택틱 | 안전지대에 탱커를 세우고 이동속도 감소 EX를 쿠로에게 걸어 쿠로가 자기 차에 맞게 하는 택틱 | [shiro_kuro.md](raids/shiro_kuro.md) |
 | 미래시   | 먼저 서비스한 일본 서버의 업데이트·시즌 기록으로 다른 서버의 앞날을 미리 보는 것 | [beginner.md](guides/beginner.md) |
-| 플레 / 플레컷 / 플래컷 / 플레택틱 / 플레권 | 플래티넘(총력전·대결전 최상위 등급), 그 커트라인 점수, 플래티넘에 드는 편성, 플래티넘 순위 구간 | [beginner.md](guides/beginner.md) |
+| 플레 / 플레컷 / 플래컷 / 플레택틱 / 플레권 | 플래티넘(총력전·대결전 최상위 등급. 총력전은 일본 서버 20,000위, 한국 서버 12,000위 이내), 그 커트라인 점수, 플래티넘에 드는 편성, 플래티넘 순위 구간 | [beginner.md](guides/beginner.md) |
 | 골드 | 플래티넘 다음 등급. 총력전은 일본 서버 20,001~120,000위, 한국 서버 12,001~55,000위 | [beginner.md](guides/beginner.md) |
 | 페스 / 페스캐 / 패스캐 | 페스 모집에서만 얻는 학생. 히나(드레스)·호시노(수영복) 등 | [recruitment.md](guides/recruitment.md) |
 | 익스 / 익스모드 / 익스트림 모드 | 난이도 EXTREME. INSANE 바로 아래 | [beginner.md](guides/beginner.md) |
