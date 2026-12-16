@@ -1,5 +1,7 @@
 # Blue Archive — 변경 기록 (append-only, 최신이 위)
 
+- 2026-12-16 | ai | guides/beginner.md·index.md | 사이트 쓰는 법에 요약·트렌드 탭과 점수 계산기, 컷 표가 난이도를 합친 순위라 LUNATIC 클리어 수 아래는 TORMENT라는 읽는 법과 한 순위를 보는 방법을 넣음 | 답변 리뷰 4918~4924·4943·4950·4957~4961, 사이트 사용 가이드(guide_ko.md), 사이트 S92-0 TORMENT·LUNATIC 요약
+
 - 2026-12-15 | ai | guides/final_restriction_release.md·index.md | 호크마 특수장갑 시즌의 49층·99층·100층 이상 편성과 게이지·구속 장치 기믹을 넣음 | 답변 리뷰 4880·4881, game8 コクマー(特殊装甲) 공략
 - 2026-12-12 | ai | glossary.md | 점수를 앞 네 자리로 부르는 4004·4005+ 표기가 TORMENT 점수대라는 항목을 넣음 | 답변 리뷰 4782, 디시인사이드 블루 아카이브 갤러리 글 제목, 사이트 S92-0 점수 범위
 
