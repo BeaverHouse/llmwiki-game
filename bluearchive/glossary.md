@@ -275,7 +275,8 @@ updated: 2026-12-18
 | 특임 / 경던 | 특별의뢰 / 그중 활동 보고서가 나오는 거점 방어 | [bounty_commission_scrimmage.md](guides/bounty_commission_scrimmage.md) |
 | 전1 / 전2 / 전3 / 전4 / 전무 | 전용무기 성급. 전3은 전용무기 3성. "N성"만 쓰면 학생 성급 | [beginner.md](guides/beginner.md) |
 | M777 / 5MMM / 1스 / 2스 / 3스 | 스킬 레벨 표기. 네 자리가 EX·노말·패시브·서브 순서이고 M은 만렙(EX 5, 나머지 10), 숫자는 그 레벨. 1스·2스·3스는 노말·패시브·서브 스킬 | [skill_build_trends.md](notes/skill_build_trends.md) |
-| 1팟 / 1팟클 / 1파티 | 파티 하나로 보스를 잡는 것, 또는 여러 파티로 깬 기록의 첫 번째 파티 | [beginner.md](guides/beginner.md) |
+| 1팟 / 1파티 | 파티 하나로 보스를 잡는 것, 또는 여러 파티로 깬 기록의 첫 번째 파티 | [beginner.md](guides/beginner.md) |
+| 1팟클 | 파티 하나로 보스를 잡는 것 | [beginner.md](guides/beginner.md) |
 | 1페 / 2페 / 1페이즈 / 2페이즈 | 페이즈가 나뉜 보스의 전반전 / 후반전. 와카모를 잡으면 호버크래프트가 나오는 2연전에서는 호버크래프트가 2페 | [drumbarka.md](raids/drumbarka.md), [nightmare.md](raids/nightmare.md), [wakamo.md](raids/wakamo.md) |
 | 모의 총력전 / 모의전 | 지금까지 열린 총력전 보스를 그 보스에 나왔던 난이도로 시즌과 상관없이 치는 연습 모드. 보상·순위가 없어 사이트 기록에 없음 | [beginner.md](guides/beginner.md) |
 | 총대결전 | 총력전과 대결전을 묶어 부르는 말 | [beginner.md](guides/beginner.md) |
