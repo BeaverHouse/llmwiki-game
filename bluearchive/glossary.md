@@ -41,7 +41,7 @@ sources:
   - "https://schaledb.com/data/kr/items.min.json, https://forum.nexon.com/bluearchive-en/board_view?board=3222&thread=2523158 (상급 총력전 코인·Advanced Total Assault Coin, 2026-12-15 열람)"
   - "https://namu.moe/w/딜찍누 (딜로 찍어 누르기, 패턴을 쓰기 전에 극딜로 잡는 것, 2026-12-17 열람)"
 created: 2026-07-06
-updated: 2026-12-17
+updated: 2026-12-18
 ---
 
 # 용어집 (Glossary)
@@ -275,9 +275,9 @@ updated: 2026-12-17
 | 특임 / 경던 | 특별의뢰 / 그중 활동 보고서가 나오는 거점 방어 | [bounty_commission_scrimmage.md](guides/bounty_commission_scrimmage.md) |
 | 전1 / 전2 / 전3 / 전4 / 전무 | 전용무기 성급. 전3은 전용무기 3성. "N성"만 쓰면 학생 성급 | [beginner.md](guides/beginner.md) |
 | M777 / 5MMM / 1스 / 2스 / 3스 | 스킬 레벨 표기. 네 자리가 EX·노말·패시브·서브 순서이고 M은 만렙(EX 5, 나머지 10), 숫자는 그 레벨. 1스·2스·3스는 노말·패시브·서브 스킬 | [skill_build_trends.md](notes/skill_build_trends.md) |
-| 1팟 / 1팟클 / 1파티 | 파티 하나로 보스를 잡는 것. 여러 파티로 깬 기록의 첫 파티와 다름 | [beginner.md](guides/beginner.md) |
+| 1팟 / 1팟클 / 1파티 | 파티 하나로 보스를 잡는 것 | [beginner.md](guides/beginner.md) |
 | 1페 / 2페 / 1페이즈 / 2페이즈 | 페이즈가 나뉜 보스의 전반전 / 후반전. 와카모를 잡으면 호버크래프트가 나오는 2연전에서는 호버크래프트가 2페 | [drumbarka.md](raids/drumbarka.md), [nightmare.md](raids/nightmare.md), [wakamo.md](raids/wakamo.md) |
-| 모의 총력전 / 모의전 | 지금까지 열린 총력전 보스를 그 보스에 나왔던 난이도로 시즌과 상관없이 치는 연습 모드. 보상·순위가 없어 사이트 기록에 없음. 시즌 중 본 전투 전에 하는 모의 전투와 다름 | [beginner.md](guides/beginner.md) |
+| 모의 총력전 / 모의전 | 지금까지 열린 총력전 보스를 그 보스에 나왔던 난이도로 시즌과 상관없이 치는 연습 모드. 보상·순위가 없어 사이트 기록에 없음 | [beginner.md](guides/beginner.md) |
 | 총대결전 | 총력전과 대결전을 묶어 부르는 말 | [beginner.md](guides/beginner.md) |
 | 성작 | 엘레프로 학생 성급(신비 해방)이나 전용무기 성급을 올리는 것 | [eligma.md](guides/eligma.md) |
 | 실장 | 게임에 새 학생·컨텐츠가 추가되는 것(일본어 実装) | |
