@@ -38,8 +38,10 @@ sources:
   - "https://www.ggemguide.com/guides/mobile/785/ (엘레프 성작 순서: 성작은 엘레프로 성급을 올리는 것, 2026-12-06 열람)"
   - "https://namu.moe/w/%EC%8B%A4%EC%9E%A5 (實裝: 게임에 콘텐츠를 추가하는 것, 2026-12-06 열람)"
   - "디시인사이드 블루 아카이브 총력전 갤러리가 총력전과 대결전을 같이 다룸 (2026-12-06 열람)"
+  - "https://schaledb.com/data/kr/items.min.json, https://forum.nexon.com/bluearchive-en/board_view?board=3222&thread=2523158 (상급 총력전 코인·Advanced Total Assault Coin, 2026-12-15 열람)"
+  - "https://namu.moe/w/딜찍누 (딜로 찍어 누르기, 패턴을 쓰기 전에 극딜로 잡는 것, 2026-12-17 열람)"
 created: 2026-07-06
-updated: 2026-12-14
+updated: 2026-12-17
 ---
 
 # 용어집 (Glossary)
@@ -66,9 +68,14 @@ updated: 2026-12-14
 
 | 한국어 | 일본어 | 영어 | 비고 |
 | --- | --- | --- | --- |
+| 노말 | | NORMAL | 총력전 난이도는 NORMAL → HARD → VERYHARD → HARDCORE → EXTREME → INSANE → TORMENT → LUNATIC 순서로 올라감. 가장 낮은 것은 NORMAL, 가장 높은 것은 LUNATIC ([beginner.md](guides/beginner.md)) |
+| 하드 | | HARD | |
+| 베리하드 | | VERYHARD | |
+| 하드코어 | | HARDCORE | |
+| 익스트림 | | EXTREME | EXTREME 이하는 사이트 기록이 없어 [보스별 뉴비 공략 영상](guides/newbie_raid.md)과 위 순서로 답함. 기록이 없어도 게임에는 있는 난이도 |
 | 인세인 | | INSANE | |
 | 토먼트 | | TORMENT | |
-| 루나틱 | | LUNATIC | |
+| 루나틱 | | LUNATIC | 총력전 최고 난이도. 대결전에는 없음 |
 
 ## 모집
 
@@ -103,6 +110,7 @@ updated: 2026-12-14
 | 교양 WB | 応用WB | | 체육·사격·위생 3종 |
 | 엘리그마 | | Eligma | [eligma.md](guides/eligma.md) |
 | 엘레프 | | Eleph | [eligma.md](guides/eligma.md) |
+| 상급 총력전 코인 | | Advanced Total Assault Coin | HARDCORE 이상 클리어 보상. [beginner.md](guides/beginner.md) |
 
 ## 총력전 보스
 
@@ -273,3 +281,6 @@ updated: 2026-12-14
 | 총대결전 | 총력전과 대결전을 묶어 부르는 말 | [beginner.md](guides/beginner.md) |
 | 성작 | 엘레프로 학생 성급(신비 해방)이나 전용무기 성급을 올리는 것 | [eligma.md](guides/eligma.md) |
 | 실장 | 게임에 새 학생·컨텐츠가 추가되는 것(일본어 実装) | |
+| 실로로 | 실내 페로로지라. 실내 지형 [페로로지라](raids/perorodzilla.md) 총력전 | [s92_perorodzilla_meta.md](notes/s92_perorodzilla_meta.md) |
+| 딜찍누 | 딜로 찍어 누르기. 기믹을 풀거나 버티는 대신 딜러와 버프를 몰아 보스가 패턴을 쓰기 전에 잡는 공략 | [beginner.md](guides/beginner.md) |
+| 두 번 쓰기 / 2번 쓰는 / 노중복 | 같은 학생을 한 파티에는 본인 것으로, 다른 파티에는 조력자로 빌려 넣는 편성. 노중복은 조력자까지 겹치는 학생이 하나도 없는 편성 | [s92_perorodzilla_meta.md](notes/s92_perorodzilla_meta.md) |

@@ -4,13 +4,13 @@ type: raid-guide
 aliases: [드럼바르카, 드럽통 게, ドラム缶ガニ]
 sources:
   - "https://schaledb.com/data/kr/raids.min.json (부위별 장갑, 공격 속성, 전투 시간, 난이도별 한국어 스킬 설명, 2026-12-03 열람)"
-  - "https://schaledb.com/data/kr/enemies.min.json (난이도별 전체 체력과 페이즈 전환 체력, 선체·집게발 체력, 방어력, 명중 수치, 2026-12-03 열람)"
+  - "https://schaledb.com/data/kr/enemies.min.json (난이도별 전체 체력과 페이즈 전환 체력, 선체·집게발 체력, 방어력, 명중 수치, 2026-12-03 열람; HARDCORE 체력, 2026-12-15 열람)"
   - "https://schaledb.com/data/kr/localization.min.json (끈끈한 체액, 받는 대미지량, EX 스킬 피격 대미지량, 받는 특효 대미지량 표기, 2026-12-03 열람)"
   - "https://bbs.ruliweb.com/etcs/board/185438/read/1398296 (평타가 배딱지를 노리는 점, 선체는 평타·기본 스킬 딜러로 부수는 이유, 게거품을 받는 탱커, 전반전 파티의 포기, 2026-09-21 글)"
   - "https://game8.jp/blue-archive/786114 (컨트롤러의 약화 효과를 풀어 찌르기를 피하는 대처, 방어 자세에 맞춘 그로기, 2026-12-03 열람)"
   - "https://game8.jp/blue-archive/786906 (토먼트 2파티 순서: 체력이 1.1억 아래로 내려가는 순간 전반전 파티 포기, 2026-12-03 열람)"
 created: 2026-07-21
-updated: 2026-12-03
+updated: 2026-12-15
 ---
 
 # 드럼통 게 (DRUMBARKA)
@@ -33,6 +33,7 @@ updated: 2026-12-03
 | TORMENT | 2.4억 | 1.3억 | 1.1억 | 420만 | 50만 |
 | INSANE | 1억 | 5,500만 | 4,500만 | 300만 | 20만 |
 | EXTREME | 800만 | 400만 | 400만 | 30만 | 4만 |
+| HARDCORE | 240만 | | | 10만 | 1만 |
 
 방어력은 전반전이 1200, 후반전이 2000이에요. 인세인부터 치명 대미지 저항은 80%예요.
 
