@@ -1,6 +1,6 @@
 # Blue Archive — 변경 기록 (append-only, 최신이 위)
 
-- 2026-12-16 | ai | guides/final_restriction_release.md·guides/content_guide.md·index.md·glossary.md | 최근 한 달 영상 검색과 보스·장갑별 공략 링크를 넣고 기존 99층 영상을 시즌 예시로 표시하고 호크마 기믹을 반응로 게이지·엄폐물·발리스타 통제기·강철바퀴·화염방사로 다시 씀 | game8 제약해제결전·호크마 페이지, kamigame 호크마 공략, SchaleDB 한국어 레이드 데이터, wikiru 시즌 목록, Blue_ArchiveJP 공식 X 공지, YouTube 검색 결과 확인
+- 2026-12-16 | ai | guides/final_restriction_release.md·guides/content_guide.md·index.md | 최근 한 달 영상 검색과 보스·장갑별 공략 링크를 넣고 기존 99층 영상을 시즌 예시로 표시함 | game8 제약해제결전·보스별 페이지, wikiru 시즌 목록, Blue_ArchiveJP 공식 X 공지, YouTube 검색 결과 확인
 - 2026-12-15 | ai | guides/beginner.md·raids/binah.md·raids/hieronymus.md·raids/drumbarka.md·glossary.md | 총력전 난이도가 오를수록 커지는 체력, INSANE부터 바뀌는 공격 타입과 스킬, 클리어 코인 표, 실패 보상 조건을 넣고 세 보스 표에 HARDCORE·EXTREME 행을 넣고 비나 INSANE 체력을 770만으로 고치고 상급 총력전 코인을 용어집에 넣음 | SchaleDB 레이드·적·아이템 데이터, bluearchive.wiki Total Assault·Binah, gamerch 総力戦, 넥슨 공식 포럼 FAQ
 - 2026-12-15 | ai | guides/bond.md 신설, index.md | 선물 등급·반응별 인연 경험치, 선물 상자 세 종류, 랭크 1~100 누적 경험치를 정리함 | Bond EXP Calculator 표, SchaleDB 아이템 데이터, Blue Archive Wiki Affection, Austin 피드백
 
