@@ -13,7 +13,8 @@ sources:
   - "https://namu.wiki/w/그레고리오(블루%20아카이브) (설거지 용례, 2026-10-25)"
   - "https://namu.wiki/w/블루%20아카이브/총력전 (침수·페스캐 용례, 서버별 플래티넘·골드 순위, 2026-11-23 열람)"
   - "user-feedback: 걍클고 뜻 (2026-10-22)"
-  - "https://schaledb.com/data/kr/raids.min.json (악몽 열차와 다른 보스의 한국어 스킬 텍스트, 2026-12-03)"
+  - "https://schaledb.com/data/kr/raids.min.json (악몽 열차·호크마와 다른 보스의 한국어 스킬 텍스트, 2026-12-16)"
+  - "https://schaledb.com/data/jp/raids.min.json (호크마 기믹 일본어 표기, 2026-12-16)"
   - https://kamigame.jp/bluearchive/page/446318009699559077.html
   - "https://bluearchive.wiki/wiki/Total_Assault (Total Assault·総力戦, 난이도 영어 표기, 2026-11-19)"
   - "https://bluearchive.wiki/wiki/Grand_Assault (Grand Assault·大決戦, 2026-11-19)"
@@ -46,8 +47,9 @@ sources:
   - "답변 리뷰 4493: 호버크래프트 루나틱 2페 조합을 물은 질문 (2026-12-07)"
   - "답변 리뷰 4592·4600·4601·4604·4607: 버퍼 육성·고점 필수픽을 물은 질문, batorment 학생 조회의 나기사(수영복)·이부키(수영복)·키사키 역할과 스킬 (2026-12-09)"
   - "답변 리뷰 4685~4692: 익스모드·익스트림 모드를 LUNATIC·TORMENT로 읽은 답변 (2026-12-11)"
+  - "https://schaledb.com/data/kr/items.min.json, https://forum.nexon.com/bluearchive-en/board_view?board=3222&thread=2523158 (상급 총력전 코인·Advanced Total Assault Coin, 2026-12-15 열람)"
 created: 2026-07-06
-updated: 2026-12-12
+updated: 2026-12-16
 ---
 
 # 용어집 (Glossary)
@@ -111,6 +113,7 @@ updated: 2026-12-12
 | 교양 WB | 応用WB | | 체육·사격·위생 3종 |
 | 엘리그마 | | Eligma | [eligma.md](guides/eligma.md) |
 | 엘레프 | | Eleph | [eligma.md](guides/eligma.md) |
+| 상급 총력전 코인 | | Advanced Total Assault Coin | HARDCORE 이상 클리어 보상. [beginner.md](guides/beginner.md) |
 
 ## 총력전 보스
 
@@ -143,6 +146,15 @@ updated: 2026-12-12
 | 에키벤 드론 | 駅弁ドローン | | |
 | 정화 게이지 | 浄化ゲージ | | |
 | 요주의 승객 | 要注意乗客 | | 루나틱 전반전 표식 |
+
+## 호크마 기믹
+
+| 한국어 | 일본어 | 영어 | 비고 |
+| --- | --- | --- | --- |
+| 반응로 게이지 | リアクターゲージ | | 지속 피해로만 줄어드는 게이지 |
+| 발리스타 통제기 | バリスタ制御装置 | | EX로만 때릴 수 있는 장치 |
+| 대형 발리스타 | 大型バリスタ | | 강철바퀴가 닿으면 피해를 받는 발리스타 |
+| 강철바퀴 | 鋼鉄の車輪 | | 25층부터 대형 발리스타로 굴러가는 바퀴 |
 
 ## 예로니무스 기믹
 
