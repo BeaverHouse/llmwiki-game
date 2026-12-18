@@ -50,7 +50,7 @@ updated: 2026-12-18
 
 | 한국어              | 일본어       | 영어 | 비고         |
 | ------------------- | ------------ | ---- | ------------ |
-| 종합전술시험        | 合同火力演習 | Joint Firing Drill | 4-4-4는 4단계 세 번 클리어 |
+| 종합전술시험        | 合同火力演習 | Joint Firing Drill | 줄여서 종전시. 4-4-4는 4단계 세 번 클리어 |
 | 종합전술시험 - 사격 | 射撃演習     |      |              |
 | 종합전술시험 - 돌파 | 突破演習     |      |              |
 | 종합전술시험 - 방어 | 防御演習     |      |              |
@@ -58,11 +58,11 @@ updated: 2026-12-18
 | 제약해제결전        | 制約解除決戦 |      |              |
 | 전술대항전          | 戦術対抗戦   | Tactical Challenge | PvP. 한국 서버 게임 내 표기는 전술 대회 |
 | 현상수배 | 指名手配 | Bounty | 지역 고가도로·사막 기찻길·교실 |
-| 특별의뢰 | 特別依頼 | Commissions | 거점 방어·물건 회수 |
+| 특별의뢰 | 特別依頼 | Commissions | 줄여서 특임. 거점 방어·물건 회수 |
 | 학원교류회 | 学園交流会 | Scrimmage | 트리니티·게헨나·밀레니엄, 단계 A~D |
 | 총력전              | 総力戦       | Total Assault | 중국어 总力战 |
 | 대결전              | 大決戦       | Grand Assault | 중국어 大决战 |
-| 연합작전 | | World Raid | 모든 유저가 같이 보스 체력을 깎는 기간 한정 월드 레이드. 사이트 기록에 없음 |
+| 연합작전 | | World Raid | 모든 유저가 같이 보스 체력을 깎는 기간 한정 월드 레이드. 총력전·대결전과 다른 컨텐츠라 사이트 기록에 없음 |
 
 ## 총력전·대결전 난이도
 
@@ -85,7 +85,7 @@ updated: 2026-12-18
 | 특별 스택 | | | 특별 픽업·페스 모집의 스택 |
 | 모집 마일리지 | | | |
 | 선택권 / 확정 모집권 / 3성 학생 선택권 | セレクトチケット | | 대상 ★3 학생 한 명을 골라 얻는 티켓 | [recruitment.md](guides/recruitment.md) |
-| 봉투 / 파란 봉투 / 핑크 봉투 | 募集の封筒 | | 모집 연출의 봉투. 분홍 연출은 ★3 확정, 파란 연출은 보통(드물게 ★3) | [recruitment.md](guides/recruitment.md) |
+| 봉투 / 파란 봉투 / 핑크 봉투 | 募集の封筒 | | 모집 연출의 봉투. 분홍 연출은 ★3 확정, 파란 연출은 보통(드물게 ★3). 보상 아이템이 아님 | [recruitment.md](guides/recruitment.md) |
 
 ## 싯딤의 상자
 
@@ -250,38 +250,38 @@ updated: 2026-12-18
 | 빛만튀   | 빛나는 페로로 1-2마리만 때리고 퇴각하는 전략 | [perorodzilla.md](raids/perorodzilla.md) |
 | 민초택틱 | 안전지대에 탱커를 세우고 이동속도 감소 EX를 쿠로에게 걸어 쿠로가 자기 차에 맞게 하는 택틱 | [shiro_kuro.md](raids/shiro_kuro.md) |
 | 미래시   | 먼저 서비스한 일본 서버의 업데이트·시즌 기록으로 다른 서버의 앞날을 미리 보는 것 | [beginner.md](guides/beginner.md) |
-| 플레 / 플레컷 / 플래컷 / 플레택틱 / 플레권 | 플래티넘(총력전·대결전 최상위 등급. 총력전은 일본 서버 20,000위, 한국 서버 12,000위 이내), 그 커트라인 점수, 플래티넘에 드는 편성, 플래티넘 순위 구간 | [beginner.md](guides/beginner.md) |
-| 골드 | 플래티넘 다음 등급. 총력전은 일본 서버 20,001~120,000위, 한국 서버 12,001~55,000위 | [beginner.md](guides/beginner.md) |
-| 페스 / 페스캐 / 패스캐 | 페스 모집에서만 얻는 학생. 히나(드레스)·호시노(수영복) 등 | [recruitment.md](guides/recruitment.md) |
-| 익스 / 익스모드 / 익스트림 모드 | 난이도 EXTREME. INSANE 바로 아래 | [beginner.md](guides/beginner.md) |
-| 걍클 / 걍클고 | "그냥 클리어 (가자)". 점수·순위와 상관없이 클리어만 노리는 것 | user-feedback (2026-10-22) |
+| 플레 / 플레컷 / 플래컷 / 플레택틱 / 플레권 | 플래티넘(총력전·대결전 최상위 등급. 총력전은 일본 서버 20,000위, 한국 서버 12,000위 이내), 그 커트라인 점수, 플래티넘에 드는 편성, 플래티넘 순위 구간. 난이도 이름이 아님. 플레권의 권은 순위 구간이라 모집 [선택권](guides/recruitment.md)과 상관없음 | [beginner.md](guides/beginner.md) |
+| 골드 | 플래티넘 다음 등급. 총력전은 일본 서버 20,001~120,000위, 한국 서버 12,001~55,000위. 재화 골드가 아님 | [beginner.md](guides/beginner.md) |
+| 페스 / 페스캐 / 패스캐 | 페스 모집에서만 얻는 학생. 히나(드레스)·호시노(수영복) 등. 의상 이름 드레스와 같은 말이 아님. 패스캐·패스 선택권은 페스캐·[페스 선택권](guides/recruitment.md)을 잘못 쓴 말 | [recruitment.md](guides/recruitment.md) |
+| 익스 / 익스모드 / 익스트림 모드 | 난이도 EXTREME. INSANE 바로 아래이고 TORMENT·LUNATIC과 다른 난이도. 대결전 최고 난이도는 TORMENT | [beginner.md](guides/beginner.md) |
+| 걍클 / 걍클고 | "그냥 클리어 (가자)". 점수·순위와 상관없이 클리어만 노리는 것. 학생 이름이 아님 | user-feedback (2026-10-22) |
 | 설거지 / 설거지 파티 | 앞 파티가 남긴 보스 체력을 다음 파티로 마저 처리하는 것, 또는 그 파티 | 나무위키 그레고리오 문서 (2026-10-25) |
 | 침수 | 컷이 올라가 어떤 난이도 클리어 점수가 한 등급 아래(플래티넘 → 골드 등)로 밀려나는 것. 등급 기준이 서버마다 달라 판정도 서버별 | [beginner.md](guides/beginner.md) |
 | 천장 | 모집 횟수를 채우면 픽업 학생을 확정으로 얻는 장치. 지금은 스택 200개 | [recruitment.md](guides/recruitment.md) |
-| 토토인 / 토인인 | 대결전 세 장갑의 최고 난이도 구성. 토토인은 TORMENT 둘·INSANE 하나(일본 서버 시즌 27부터), 토인인은 TORMENT 하나·INSANE 둘(그 전) | [beginner.md](guides/beginner.md) |
-| 속성 / 3속성 | 대결전 용어. 속성은 장갑별 전투 하나, 3속성은 그 시즌의 세 장갑 전부. 순위·플래티넘은 세 장갑 점수의 합으로 정함 | [beginner.md](guides/beginner.md) |
-| 폭발 덱 / 관통 덱 / 신비 덱 / 진동 덱 | 그 공격 타입이 약점인 장갑 전투의 파티. 폭발은 경장갑, 관통은 중장갑, 신비는 특수장갑, 진동은 탄력장갑. 버퍼는 공격 타입과 상관없이 들어감 | [beginner.md](guides/beginner.md) |
+| 토토인 / 토인인 | 대결전 세 장갑의 최고 난이도 구성. 토토인은 TORMENT 둘·INSANE 하나(일본 서버 시즌 27부터), 토인인은 TORMENT 하나·INSANE 둘(그 전). 학생·보스 이름이 아님 | [beginner.md](guides/beginner.md) |
+| 속성 / 3속성 | 대결전 용어. 속성은 장갑별 전투 하나, 3속성은 그 시즌의 세 장갑 전부. 순위·플래티넘은 세 장갑 점수의 합으로 정함. 학생 속성 구성이 아님 | [beginner.md](guides/beginner.md) |
+| 폭발 덱 / 관통 덱 / 신비 덱 / 진동 덱 | 그 공격 타입이 약점인 장갑 전투의 파티. 폭발은 경장갑, 관통은 중장갑, 신비는 특수장갑, 진동은 탄력장갑. 버퍼는 공격 타입과 상관없이 들어가서 파티 안 학생이 모두 그 타입인 것은 아님 | [beginner.md](guides/beginner.md) |
 | 일섭 / 한섭 | 일본 서버 / 한국 서버. 사이트 시즌 기록은 일섭 기준 | [beginner.md](guides/beginner.md) |
 | 택틱 | 편성과 운영 방식 | [beginner.md](guides/beginner.md) |
 | 족보 / 국룰 파티 | 그 시즌에 가장 많이 쓴 파티 | [raid_parties.md](guides/raid_parties.md) |
 | 날먹 | 육성을 거의 하지 않고 조력자 딜러에 기대어 깨는 것, 또는 그런 편성 | [newbie_raid.md](guides/newbie_raid.md) |
-| 버퍼 | 아군에게 공격력·치명 대미지·EX 대미지·코스트 같은 버프를 주는 학생. 게임 역할 분류에는 없고 대개 서포터 | [skill_build_trends.md](notes/skill_build_trends.md) |
+| 버퍼 | 아군에게 공격력·치명 대미지·EX 대미지·코스트 같은 버프를 주는 학생. 게임 역할 분류에는 없고 대개 서포터. 키사키 말고도 나기사(수영복)·이부키(수영복)처럼 아군 버프 스킬이 있는 서포터는 버퍼. 버퍼인지는 학생 스킬로 가림 | [skill_build_trends.md](notes/skill_build_trends.md) |
 | 인권 / 인권캐 / 인권 버퍼 | 없으면 총력전·대결전 편성이 안 돼서 픽업 때 꼭 데려가는 학생. 서브 스킬로 아군 코스트 회복력을 올리는 서포터를 주로 이렇게 부름 | |
-| 4004 / 4005+ | 점수를 만 단위까지 앞 네 자리로 부르는 말. 4004는 4,004만 점대 | |
-| 고점 | 높은 점수 구간, 곧 상위권 기록 | |
+| 4004 / 4005+ | 점수를 만 단위까지 앞 네 자리로 부르는 말. 4004는 4,004만 점대. TORMENT 기록은 4,000만 점 남짓까지이고 LUNATIC은 5,000만 점대 | [beginner.md](guides/beginner.md) |
+| 고점 | 높은 점수 구간, 곧 상위권 기록. 보스 이름이 아님 | [beginner.md](guides/beginner.md) |
 | 방깎 | 적 방어력 감소 디버프 | [stat_guide.md](guides/stat_guide.md) |
 | 장판 | 바닥에 깔아 범위 안에 있는 동안 걸리는 버프·디버프. 같은 계열 다른 스킬과 겹침 | [stat_guide.md](guides/stat_guide.md) |
-| 종전시 | 종합전술시험 | [content_guide.md](guides/content_guide.md) |
+| 종전시 | 종합전술시험. 대결전이 아님 | [content_guide.md](guides/content_guide.md) |
 | 특임 / 경던 | 특별의뢰 / 그중 활동 보고서가 나오는 거점 방어 | [bounty_commission_scrimmage.md](guides/bounty_commission_scrimmage.md) |
-| 전1 / 전2 / 전3 / 전4 / 전무 | 전용무기 성급. 전3은 전용무기 3성. "N성"만 쓰면 학생 성급 | [beginner.md](guides/beginner.md) |
-| M777 / 5MMM / 1스 / 2스 / 3스 | 스킬 레벨 표기. 네 자리가 EX·노말·패시브·서브 순서이고 M은 만렙(EX 5, 나머지 10), 숫자는 그 레벨. 1스·2스·3스는 노말·패시브·서브 스킬 | [skill_build_trends.md](notes/skill_build_trends.md) |
+| 전1 / 전2 / 전3 / 전4 / 전무 | 전용무기 성급. 전3은 전용무기 3성. "N성"만 쓰면 학생 성급, "N파티"는 파티 수 | [beginner.md](guides/beginner.md) |
+| M777 / 5MMM / 1스 / 2스 / 3스 | 스킬 레벨 표기. 네 자리가 EX·노말·패시브·서브 순서이고 M은 만렙(EX 5, 나머지 10), 숫자는 그 레벨. M777은 EX 5·노말 7·패시브 7·서브 7. 1스·2스·3스는 노말·패시브·서브 스킬이라 2스 만렙은 패시브 10 | [skill_build_trends.md](notes/skill_build_trends.md) |
 | 1팟 / 1파티 | 파티 하나로 보스를 잡는 것, 또는 여러 파티로 깬 기록의 첫 번째 파티 | [beginner.md](guides/beginner.md) |
 | 1팟클 | 파티 하나로 보스를 잡는 것 | [beginner.md](guides/beginner.md) |
 | 1페 / 2페 / 1페이즈 / 2페이즈 | 페이즈가 나뉜 보스의 전반전 / 후반전. 와카모를 잡으면 호버크래프트가 나오는 2연전에서는 호버크래프트가 2페 | [drumbarka.md](raids/drumbarka.md), [nightmare.md](raids/nightmare.md), [wakamo.md](raids/wakamo.md) |
 | 모의 총력전 / 모의전 | 지금까지 열린 총력전 보스를 그 보스에 나왔던 난이도로 시즌과 상관없이 치는 연습 모드. 보상·순위가 없어 사이트 기록에 없음 | [beginner.md](guides/beginner.md) |
-| 총대결전 | 총력전과 대결전을 묶어 부르는 말 | [beginner.md](guides/beginner.md) |
+| 총대결전 | 총력전과 대결전을 묶어 부르는 말. 컨텐츠 이름이 아님 | [beginner.md](guides/beginner.md) |
 | 성작 | 엘레프로 학생 성급(신비 해방)이나 전용무기 성급을 올리는 것 | [eligma.md](guides/eligma.md) |
-| 실장 | 게임에 새 학생·컨텐츠가 추가되는 것(일본어 実装) | |
-| 실로로 | 실내 페로로지라. 실내 지형 [페로로지라](raids/perorodzilla.md) 총력전 | [s92_perorodzilla_meta.md](notes/s92_perorodzilla_meta.md) |
+| 실장 | 게임에 새 학생·컨텐츠가 추가되는 것(일본어 実装). 학생 이름의 일부가 아님 | |
+| 실로로 | 실내 페로로지라. 실내 지형 [페로로지라](raids/perorodzilla.md) 총력전(최근은 시즌 92)이고 학생이나 시로쿠로가 아님 | [s92_perorodzilla_meta.md](notes/s92_perorodzilla_meta.md) |
 | 딜찍누 | 딜로 찍어 누르기. 기믹을 풀거나 버티는 대신 딜러와 버프를 몰아 보스가 패턴을 쓰기 전에 잡는 공략 | [beginner.md](guides/beginner.md) |
-| 두 번 쓰기 / 2번 쓰는 / 노중복 | 같은 학생을 한 파티에는 본인 것으로, 다른 파티에는 조력자로 빌려 넣는 편성. 노중복은 조력자까지 겹치는 학생이 하나도 없는 편성 | [s92_perorodzilla_meta.md](notes/s92_perorodzilla_meta.md) |
+| 두 번 쓰기 / 2번 쓰는 / 노중복 | 같은 학생을 한 파티에는 본인 것으로, 다른 파티에는 조력자로 빌려 넣는 편성이고 전용무기 2성(전2)이 아님. 노중복은 조력자까지 겹치는 학생이 하나도 없는 편성 | [s92_perorodzilla_meta.md](notes/s92_perorodzilla_meta.md) |

@@ -2,7 +2,7 @@
 
 - 2026-12-14 | ai | guides/mission.md·guides/eligma.md·index.md | 임무 문서에 계정 레벨과 학생 레벨 절을 넣고 엘리그마 문서에 가진 엘레프를 뺀 엘리그마 계산식을 넣음 | game8 生徒レベルの上げ方, 엘리그마 문서의 가격 구간
 
-- 2026-12-13 | ai | glossary.md·guides/beginner.md·guides/recruitment.md·AGENTS.md | 커뮤니티 용어 줄을 표기와 뜻만 남기고 질문 인용·해석·오독 방지 문구와 답변 리뷰 번호를 지우고, 입문 가이드의 질문 하나에 맞춘 예시를 일반 규칙으로 줄이고, 질문에 맞춘 문장을 위키에 넣지 않는다는 규칙을 AGENTS.md에 넣음 | 유지보수자 지시
+- 2026-12-13 | ai | glossary.md·guides/beginner.md·guides/recruitment.md·AGENTS.md | 커뮤니티 용어 줄에서 질문 인용·해석과 답변 리뷰 번호를 지우고 다른 표기를 첫 칸으로 옮기고, 입문 가이드의 질문 하나에 맞춘 예시를 일반 규칙으로 줄이고, 질문에 맞춘 문장을 위키에 넣지 않는다는 규칙을 AGENTS.md에 넣음 | 유지보수자 지시
 
 - 2026-12-13 | ai | guides/stat_guide.md·glossary.md·index.md | 명중률 식, 명중 3000 보스, 서포터 전무 2성의 이로운 효과 유지력을 스탯 가이드에 넣고 인권·인권 버퍼를 용어집에 넣음 | 나무위키 블루 아카이브/편성
 
