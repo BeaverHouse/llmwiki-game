@@ -4,7 +4,11 @@
 
 - 2026-12-16 | ai | guides/beginner.md·index.md | 사이트 쓰는 법에 요약·트렌드 탭과 점수 계산기, 컷 표가 난이도를 합친 순위라 LUNATIC 클리어 수 아래는 TORMENT라는 읽는 법과 한 순위를 보는 방법을 넣음 | 답변 리뷰 4918~4924·4943·4950·4957~4961, 사이트 사용 가이드(guide_ko.md), 사이트 S92-0 TORMENT·LUNATIC 요약
 
+- 2026-12-16 | ai | guides/final_restriction_release.md·guides/content_guide.md·index.md | 최근 한 달 영상 검색과 보스·장갑별 공략 링크를 넣고 기존 99층 영상을 시즌 예시로 표시함 | game8 제약해제결전·보스별 페이지, wikiru 시즌 목록, Blue_ArchiveJP 공식 X 공지, YouTube 검색 결과 확인
+- 2026-12-15 | ai | guides/beginner.md·raids/binah.md·raids/hieronymus.md·raids/drumbarka.md·glossary.md | 총력전 난이도가 오를수록 커지는 체력, INSANE부터 바뀌는 공격 타입과 스킬, 클리어 코인 표, 실패 보상 조건을 넣고 세 보스 표에 HARDCORE·EXTREME 행을 넣고 비나 INSANE 체력을 770만으로 고치고 상급 총력전 코인을 용어집에 넣음 | SchaleDB 레이드·적·아이템 데이터, bluearchive.wiki Total Assault·Binah, gamerch 総力戦, 넥슨 공식 포럼 FAQ
+- 2026-12-15 | ai | guides/bond.md 신설, index.md | 선물 등급·반응별 인연 경험치, 선물 상자 세 종류, 랭크 1~100 누적 경험치를 정리함 | Bond EXP Calculator 표, SchaleDB 아이템 데이터, Blue Archive Wiki Affection, Austin 피드백
 - 2026-12-15 | ai | guides/final_restriction_release.md·index.md | 호크마 특수장갑 시즌의 49층·99층·100층 이상 편성과 게이지·구속 장치 기믹을 넣음 | 답변 리뷰 4880·4881, game8 コクマー(特殊装甲) 공략
+
 - 2026-12-12 | ai | glossary.md | 점수를 앞 네 자리로 부르는 4004·4005+ 표기가 TORMENT 점수대라는 항목을 넣음 | 답변 리뷰 4782, 디시인사이드 블루 아카이브 갤러리 글 제목, 사이트 S92-0 점수 범위
 
 - 2026-12-11 | ai | notes/s95_hod_meta.md 신설, index.md·raids/hod.md | 총력전 시즌 95 실내 호드 리포트를 토먼트 미카 1파티와 루나틱 2파티·1~5위 3파티·흔한 3파티로 쓰고 목록과 보스 문서에 연결함 | 사이트 S95-0 루나틱·토먼트 요약(전체·상위 1,000건)과 파티 조회, 학생 스킬, kamigame 屋内ホド 공략

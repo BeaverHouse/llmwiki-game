@@ -46,6 +46,7 @@ sources:
   - "답변 리뷰 4493: 호버크래프트 루나틱 2페 조합을 물은 질문 (2026-12-07)"
   - "답변 리뷰 4592·4600·4601·4604·4607: 버퍼 육성·고점 필수픽을 물은 질문, batorment 학생 조회의 나기사(수영복)·이부키(수영복)·키사키 역할과 스킬 (2026-12-09)"
   - "답변 리뷰 4685~4692: 익스모드·익스트림 모드를 LUNATIC·TORMENT로 읽은 답변 (2026-12-11)"
+  - "https://schaledb.com/data/kr/items.min.json, https://forum.nexon.com/bluearchive-en/board_view?board=3222&thread=2523158 (상급 총력전 코인·Advanced Total Assault Coin, 2026-12-15 열람)"
   - "https://namu.moe/w/딜찍누 (딜로 찍어 누르기, 패턴을 쓰기 전에 극딜로 잡는 것, 2026-12-17 열람)"
   - "답변 리뷰 4962·4976·4978·4996·4998~5000: 실로로·수코토 2번 쓰는 메인팟·딜찍누·익스트림·인세인이 제일 낮은 난이도인지를 물은 질문 (2026-12-17)"
 created: 2026-07-06
@@ -118,6 +119,7 @@ updated: 2026-12-17
 | 교양 WB | 応用WB | | 체육·사격·위생 3종 |
 | 엘리그마 | | Eligma | [eligma.md](guides/eligma.md) |
 | 엘레프 | | Eleph | [eligma.md](guides/eligma.md) |
+| 상급 총력전 코인 | | Advanced Total Assault Coin | HARDCORE 이상 클리어 보상. [beginner.md](guides/beginner.md) |
 
 ## 총력전 보스
 

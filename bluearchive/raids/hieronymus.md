@@ -4,14 +4,14 @@ type: raid-guide
 sources:
   - "BA Torment 기존 보스 가이드 (2026-07-06 옮김)"
   - "https://schaledb.com/data/kr/raids.min.json (예로니무스 공격 속성과 난이도별 한국어 스킬 설명, 2026-12-03 열람)"
-  - "https://schaledb.com/data/kr/enemies.min.json (예로니무스와 성유물의 난이도별 체력·방어력, 페이즈 전환 체력, 2026-12-03 열람)"
+  - "https://schaledb.com/data/kr/enemies.min.json (예로니무스와 성유물의 난이도별 체력·방어력, 페이즈 전환 체력, 2026-12-03 열람; HARDCORE·EXTREME 체력·방어력·성유물 체력, 2026-12-15 열람)"
   - "https://gamerch.com/bluearchive/834637 (자색 성유물은 EX로만 타깃, 일찍 깨는 운영, 2026-12-03 열람)"
   - "https://gameranbu.jp/bluearchive/9ebad0e1416d816544f7 (녹색 성유물 중첩이 파티 교체 때 초기화, 2026-12-03 열람)"
   - "https://kamigame.jp/bluearchive/page/243708706120828664.html (파티 교체 때 초기화, 2페이즈부터 차는 ATG, 인세인 이상의 특수장갑 탱커, 2페이즈에 나오는 붉은 성유물, 2026-12-03 열람)"
   - "https://kamigame.jp/bluearchive/page/316299045234557213.html (저주 대상에 따른 리트, 2026-12-03 열람)"
   - "https://note.com/nurumayu_ryota/n/n21d0bc275452 (루나틱 후반전의 붉은 성유물, 2026-08-16 글)"
 created: 2026-07-06
-updated: 2026-12-03
+updated: 2026-12-15
 ---
 
 # 예로니무스 (Hieronymus)
@@ -31,6 +31,8 @@ updated: 2026-12-03
 | LUNATIC | 280,000,000 | 8000   | 100      | 75%        | 180,000,000     | 52,000         |
 | TORMENT | 42,000,000  | 6500   | 100      | 75%        | 21,000,000      | 44,000         |
 | INSANE  | 24,000,000  | 2900   | 100      | 75%        | 12,000,000      | 38,000         |
+| EXTREME | 6,000,000   | 2900   |          |            |                 | 35,002         |
+| HARDCORE | 2,500,000  | 2000   |          |            |                 | 15,002         |
 
 ## 기믹
 

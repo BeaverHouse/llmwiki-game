@@ -8,7 +8,10 @@ sources:
   - "BA Torment 사이트 집계: 대결전 시즌 35 특수장갑 요약의 플래티넘 컷·점수 범위, 대결전 시즌 35 리포트의 장갑별 최고점 (2026-10-18), 총력전 시즌 90 토먼트 요약의 플래티넘 컷이 20,000위까지 제공됨 (2026-10-25)"
   - "https://schaledb.com/data/jp/raids.json (시즌 리포트가 따르는 일본 서버 시즌 번호)"
   - "https://bluearchive.wiki/wiki/Gregorius (총력전 시즌 90 보상표의 지역별 플래티넘·골드 순위, 2026-12-04 열람)"
-  - "https://bluearchive.wiki/wiki/Total_Assault (난이도 순서와 개방 조건, 첫날부터 열리는 HARD, 하루 티켓 3장과 보유 상한 6장, 2026-12-04 열람)"
+  - "https://bluearchive.wiki/wiki/Total_Assault (난이도 순서와 개방 조건, 첫날부터 열리는 HARD, 하루 티켓 3장과 보유 상한 6장, 2026-12-04 열람; 난이도별 클리어 코인과 실패 보상, 2026-12-15 열람)"
+  - "https://gamerch.com/bluearchive/377640 (難易度別クリア報酬, 攻撃タイプはINSANE以上のみ, 失敗時は1日1回一つ下の報酬, 2026-12-15 열람)"
+  - "https://schaledb.com/data/kr/raids.min.json (INSANE부터 바뀌는 공격 타입과 스킬, 2026-12-15 열람)"
+  - "https://forum.nexon.com/bluearchive-en/board_view?board=3222&thread=2523158 (난이도별 클리어 코인, 실패 보상 조건, 2026-12-15 열람)"
   - "https://bluearchive.wiki/wiki/Grand_Assault (두 장갑 TORMENT·한 장갑 INSANE과 일본 서버 시즌 27의 변경, 장갑별 티켓과 보유 상한 7장, 2026-12-04 열람)"
   - "https://gamerch.com/bluearchive/776795 (大決戦のルール: 다른 장갑에 학생 재사용, 장갑마다 조력자 한 번, 세 장갑 합산 순위, 한 장갑 클리어부터 순위 반영, 2026-12-04 열람)"
   - "https://namu.wiki/w/블루%20아카이브/총력전 (지역별 플래티넘·골드 순위, 난이도 단계와 개방 조건, 동점 순위, 서버별 시즌 목록, 2026-11-23 열람)"
@@ -38,6 +41,22 @@ updated: 2026-12-16
 - 난이도는 NORMAL, HARD, VERYHARD, HARDCORE, EXTREME, INSANE, TORMENT, LUNATIC 순서예요.
 - 한 시즌 안에서 바로 아래 난이도를 한 번 깨야 위 난이도가 열려요. 시즌 첫날부터 HARD가 열려 있어서 빠르면 이틀째에 TORMENT를 쳐요. 난이도마다 열리는 날짜나 요구 레벨은 따로 없어요.
 - 티켓은 하루에 3장을 받고 6장까지 모아 둘 수 있어요.
+- 난이도가 오를수록 보스 체력이 커져요. 보스마다 난이도별 체력은 보스 문서의 난이도별 스탯 표에 있어요.
+- 보스는 EXTREME까지 일반 공격을 하고, INSANE부터 보스마다 정해진 관통·폭발·신비 공격을 해요. INSANE부터는 보스 스킬도 INSANE용으로 바뀌거나 늘어나요.
+- 클리어 보상은 아래와 같아요.
+
+| 난이도 | 총력전 코인 | 상급 총력전 코인 |
+| --- | --- | --- |
+| NORMAL | 40 | |
+| HARD | 60 | |
+| VERYHARD | 80 | |
+| HARDCORE | 100 | 10 |
+| EXTREME | 120 | 20 |
+| INSANE | 140 | 40 |
+| TORMENT | 160 | 60 |
+| LUNATIC | 180 | 80 |
+
+- 한 난이도라도 깬 뒤에는 NORMAL보다 높은 난이도에서 져도 하루 한 번 바로 아래 난이도의 클리어 보상과 최소 점수를 받아요.
 
 ### 모의 총력전
 
