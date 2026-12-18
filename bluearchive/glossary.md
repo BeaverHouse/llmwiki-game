@@ -273,7 +273,8 @@ updated: 2026-12-18
 | 장판 | 바닥에 깔아 범위 안에 있는 동안 걸리는 버프·디버프. 같은 계열 다른 스킬과 겹침 | [stat_guide.md](guides/stat_guide.md) |
 | 종전시 | 종합전술시험. 대결전이 아님 | [content_guide.md](guides/content_guide.md) |
 | 특임 / 경던 | 특별의뢰 / 그중 활동 보고서가 나오는 거점 방어 | [bounty_commission_scrimmage.md](guides/bounty_commission_scrimmage.md) |
-| 전1 / 전2 / 전3 / 전4 / 전무 | 전용무기 성급. 전3은 전용무기 3성. "N성"만 쓰면 학생 성급, "N파티"는 파티 수 | [beginner.md](guides/beginner.md) |
+| 전무 | 전용무기 | [beginner.md](guides/beginner.md) |
+| 전1 / 전2 / 전3 / 전4 | 전용무기 성급. 전3은 전용무기 3성. "N성"만 쓰면 학생 성급, "N파티"는 파티 수 | [beginner.md](guides/beginner.md) |
 | M777 / 5MMM / 1스 / 2스 / 3스 | 스킬 레벨 표기. 네 자리가 EX·노말·패시브·서브 순서이고 M은 만렙(EX 5, 나머지 10), 숫자는 그 레벨. M777은 EX 5·노말 7·패시브 7·서브 7. 1스·2스·3스는 노말·패시브·서브 스킬이라 2스 만렙은 패시브 10 | [skill_build_trends.md](notes/skill_build_trends.md) |
 | 1팟 / 1파티 | 파티 하나로 보스를 잡는 것, 또는 여러 파티로 깬 기록의 첫 번째 파티 | [beginner.md](guides/beginner.md) |
 | 1팟클 | 파티 하나로 보스를 잡는 것 | [beginner.md](guides/beginner.md) |
