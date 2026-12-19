@@ -1,5 +1,6 @@
 # Blue Archive — 변경 기록 (append-only, 최신이 위)
 
+- 2026-12-19 | ai | glossary.md·guides/beginner.md·notes/3s38_geburah_meta.md·AGENTS.md | 조금만 생각하면 아는 용어 줄과 문장을 지우고, 그런 내용을 넣지 않는다는 규칙을 AGENTS.md에 넣음 | 유지보수자 지시
 - 2026-12-14 | ai | guides/mission.md·guides/eligma.md·index.md | 임무 문서에 계정 레벨과 학생 레벨 절을 넣고 엘리그마 문서에 가진 엘레프를 뺀 엘리그마 계산식을 넣음 | game8 生徒レベルの上げ方, 엘리그마 문서의 가격 구간
 
 - 2026-12-13 | ai | glossary.md·guides/beginner.md·guides/recruitment.md·AGENTS.md | 커뮤니티 용어 줄에서 질문 인용·해석과 답변 리뷰 번호를 지우고 다른 표기를 첫 칸으로 옮기고, 입문 가이드의 질문 하나에 맞춘 예시를 일반 규칙으로 줄이고, 질문에 맞춘 문장을 위키에 넣지 않는다는 규칙을 AGENTS.md에 넣음 | 유지보수자 지시
