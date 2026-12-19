@@ -6,6 +6,7 @@ sources:
   - https://schaledb.com/data/jp/raids.json
   - https://forum.nexon.com/bluearchive/board_view?board=1071&thread=2719465
   - https://appmedia.jp/blue_archive/78805118
+  - https://namu.wiki/w/미래시
   - "batorment 학생 데이터: 전용 무기 '전무 3성' 표기, 성급·전용무기 단계 필드 (2026-10-18)"
   - "https://bluearchive.wiki/wiki/Shop (Eligma·Eleph, 2026-10-21)"
   - "https://bluearchive.wiki/wiki/Gregorius (荘厳なる聖歌隊·苦難のオルガン, Choir·Organ, 2026-10-23)"
@@ -244,6 +245,7 @@ updated: 2026-12-19
 | -------- | ---- | --------- |
 | 빛만튀   | 빛나는 페로로 1-2마리만 때리고 퇴각하는 전략 | [perorodzilla.md](raids/perorodzilla.md) |
 | 민초택틱 | 안전지대에 탱커를 세우고 이동속도 감소 EX를 쿠로에게 걸어 쿠로가 자기 차에 맞게 하는 택틱 | [shiro_kuro.md](raids/shiro_kuro.md) |
+| 미래시   | 먼저 서비스한 일본 서버의 업데이트·시즌 기록으로 다른 서버의 앞날을 미리 보는 것 | [beginner.md](guides/beginner.md) |
 | 설거지 / 설거지 파티 | 앞 파티가 남긴 보스 체력을 다음 파티로 마저 처리하는 것, 또는 그 파티 | 나무위키 그레고리오 문서 (2026-10-25) |
 | 침수 | 컷이 올라가 어떤 난이도 클리어 점수가 한 등급 아래(플래티넘 → 골드 등)로 밀려나는 것. 등급 기준이 서버마다 달라 판정도 서버별 | [beginner.md](guides/beginner.md) |
 | 토토인 / 토인인 | 대결전 세 장갑의 최고 난이도 구성. 토토인은 TORMENT 둘·INSANE 하나(일본 서버 시즌 27부터), 토인인은 TORMENT 하나·INSANE 둘(그 전). 학생·보스 이름이 아님 | [beginner.md](guides/beginner.md) |
