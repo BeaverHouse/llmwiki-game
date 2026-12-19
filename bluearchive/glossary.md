@@ -262,7 +262,6 @@ updated: 2026-12-19
 | 토토인 / 토인인 | 대결전 세 장갑의 최고 난이도 구성. 토토인은 TORMENT 둘·INSANE 하나(일본 서버 시즌 27부터), 토인인은 TORMENT 하나·INSANE 둘(그 전). 학생·보스 이름이 아님 | [beginner.md](guides/beginner.md) |
 | 속성 / 3속성 | 대결전에서 장갑 하나의 전투를 속성 하나라고 부름. 3속성은 그 시즌의 세 장갑 전투 전부. 학생의 공격 타입을 가리키는 말이 아님 | [beginner.md](guides/beginner.md) |
 | 폭발 덱 / 관통 덱 / 신비 덱 / 진동 덱 | 대결전에서 그 공격 타입이 약점인 장갑 전투에 쓰는 파티. 폭발 덱은 경장갑, 관통 덱은 중장갑, 신비 덱은 특수장갑, 진동 덱은 탄력장갑 전투의 파티. 버퍼는 공격 타입과 상관없이 넣어서 파티의 학생이 모두 그 타입은 아님 | [beginner.md](guides/beginner.md) |
-| 일섭 / 한섭 | 일본 서버 / 한국 서버. 사이트 시즌 기록은 일섭 기준 | [beginner.md](guides/beginner.md) |
 | 택틱 | 편성과 운영 방식 | [beginner.md](guides/beginner.md) |
 | 족보 / 국룰 파티 | 그 시즌에 가장 많이 쓴 파티 | [raid_parties.md](guides/raid_parties.md) |
 | 날먹 | 육성을 거의 하지 않고 조력자 딜러에 기대어 깨는 것, 또는 그런 편성 | [newbie_raid.md](guides/newbie_raid.md) |
@@ -272,9 +271,7 @@ updated: 2026-12-19
 | 고점 | 높은 점수 구간, 곧 상위권 기록. 보스 이름이 아님 | [beginner.md](guides/beginner.md) |
 | 방깎 | 적 방어력 감소 디버프 | [stat_guide.md](guides/stat_guide.md) |
 | 장판 | 바닥에 깔아 범위 안에 있는 동안 걸리는 버프·디버프. 같은 계열 다른 스킬과 겹침 | [stat_guide.md](guides/stat_guide.md) |
-| 종전시 | 종합전술시험. 대결전이 아님 | [content_guide.md](guides/content_guide.md) |
-| 특임 / 경던 | 특별의뢰 / 그중 활동 보고서가 나오는 거점 방어 | [bounty_commission_scrimmage.md](guides/bounty_commission_scrimmage.md) |
-| 전무 | 전용무기 | [beginner.md](guides/beginner.md) |
+| 경던 | 특별의뢰 가운데 활동 보고서가 나오는 거점 방어 | [bounty_commission_scrimmage.md](guides/bounty_commission_scrimmage.md) |
 | 전1 / 전2 / 전3 / 전4 | 전용무기 성급. 전3은 전용무기 3성. 전 없이 3성이라고만 쓰면 학생 성급 | [beginner.md](guides/beginner.md) |
 | M777 / 5MMM / 1스 / 2스 / 3스 | 스킬 레벨 표기. 네 자리가 EX·노말·패시브·서브 순서이고 M은 만렙(EX 5, 나머지 10), 숫자는 그 레벨. M777은 EX 5·노말 7·패시브 7·서브 7. 1스·2스·3스는 노말·패시브·서브 스킬이라 2스 만렙은 패시브 10 | [skill_build_trends.md](notes/skill_build_trends.md) |
 | 1팟 / 1파티 | 파티 하나로 보스를 잡는 것, 또는 여러 파티로 깬 기록의 첫 번째 파티 | [beginner.md](guides/beginner.md) |
