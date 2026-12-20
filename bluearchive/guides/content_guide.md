@@ -14,8 +14,9 @@ sources:
   - "디시인사이드 갤러리의 선생님 공략 글: 상성 배치 원칙"
   - "user-feedback (Austin): 전술대항전은 코스트를 당겨 주는 학생이 필수 (2026-11-18)"
   - "https://namu.wiki/w/블루%20아카이브/종합전술시험 (회차 구성·클리어 규칙·점수와 코인·시험별 적과 편성, 종전시 용례, 2026-11-25 열람)"
+  - "https://yuzutrends.app/ (서버별 일정, 일본 서버 통계, 학생 육성 플래너와 육성 스캐너, 인연 랭크 계산기, 클리어 기록 저장, 마지막 데이터 갱신 JP 2026-12-17·KR 2025-09-09, 2026-12-20 열람)"
 created: 2026-07-06
-updated: 2026-12-16
+updated: 2026-12-20
 ---
 
 # 블루 아카이브 컨텐츠 가이드
@@ -99,7 +100,7 @@ YouTube 검색 링크는 `https://www.youtube.com/results?search_query={키워�
 
 ## 유용한 외부 사이트
 
-- Yuzu Trends (한국 서버 포함): https://yuzutrends.app/
+- Yuzu Trends(https://yuzutrends.app/): 일본·한국·글로벌 서버 일정, 일본 서버 총력전·대결전 통계, 학생 육성 플래너(학생 전체의 육성 목표와 필요 재료 관리, 학생 프로필 화면 녹화로 육성 상태 입력), 인연 랭크 계산기, 내 클리어 기록 저장. 한국 서버 통계는 2025-09-09 뒤로 갱신되지 않았습니다.
 - 일본 서버 영상 모음: https://www.souriki-border.com/
 - 비공식 데이터베이스: https://schaledb.com/
 - 메인 지역 퍼즐 공략: https://juto.tistory.com/category/블루아카이브/임무공략
