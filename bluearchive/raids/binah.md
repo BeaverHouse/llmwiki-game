@@ -6,7 +6,7 @@ sources:
   - "운영자 확인: 타임어택에서 그로기를 쓰는 방법 (2026-12-03)"
   - "https://schaledb.com/data/kr/enemies.min.json (HARDCORE~INSANE 체력·방어력·치명저항, 2026-12-15 열람)"
 created: 2026-07-06
-updated: 2026-12-15
+updated: 2026-12-21
 ---
 
 # 비나 (Binah)
@@ -18,8 +18,6 @@ updated: 2026-12-15
 - **특징**: 기믹 없는 단일 보스, 높은 방어력
 
 ## 난이도별 스탯
-
-<!-- API: 방어력=Enemy.Defense, 치명저항=Enemy.CriticalResist, 치명뎀저항=Enemy.CriticalDamageResist (100=1%), 안정성 보정=Enemy.StabilityModifier (100=1%, -50%=-5000) -->
 
 | 난이도  | HP         | 방어력 | 치명저항 | 치명뎀저항 | 안정성 보정 |
 | ------- | ---------- | ------ | -------- | ---------- | ----------- |

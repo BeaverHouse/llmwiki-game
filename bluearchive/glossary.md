@@ -11,8 +11,7 @@ sources:
   - "https://bluearchive.wiki/wiki/Shop (Eligma·Eleph, 2026-10-21)"
   - "https://bluearchive.wiki/wiki/Gregorius (荘厳なる聖歌隊·苦難のオルガン, Choir·Organ, 2026-10-23)"
   - "https://namu.wiki/w/그레고리오(블루%20아카이브) (설거지 용례, 2026-10-25)"
-  - "https://namu.wiki/w/블루%20아카이브/총력전 (침수·페스캐 용례, 서버별 플래티넘·골드 순위, 2026-11-23 열람)"
-  - "user-feedback: 걍클고 뜻 (2026-10-22)"
+  - "https://namu.wiki/w/블루%20아카이브/총력전 (침수 용례, 2026-11-23 열람)"
   - "https://schaledb.com/data/kr/raids.min.json (악몽 열차와 다른 보스의 한국어 스킬 텍스트, 2026-12-03)"
   - https://kamigame.jp/bluearchive/page/446318009699559077.html
   - "https://bluearchive.wiki/wiki/Total_Assault (Total Assault·総力戦, 난이도 영어 표기, 2026-11-19)"
@@ -21,23 +20,19 @@ sources:
   - "https://www.233leyuan.com/post-detail/2067609358565556224 (总力战·大决战 용례, 2026-11-19)"
   - "https://forum.nexon.com/bluearchive/board_view?board=1071&thread=2719471 (한국 서버 표기 전술 대회)"
   - "https://forum.nexon.com/bluearchive/board_view?board=1071&thread=2719463 (모집 스택·특별 스택·모집 마일리지)"
-  - "https://namu.wiki/w/블루%20아카이브/대결전 (토토인·토인인, 택틱·일섭·3속성 용례, 세 속성 점수 합산 순위, 2026-11-28 열람)"
-  - "https://namu.wiki/w/블루%20아카이브/종합전술시험 (Joint Firing Drill, 종전시 용례, 2026-11-25 열람)"
-  - "https://namu.wiki/w/블루%20아카이브/업무 (特別依頼·Commissions, 특임·경던 용례, 2026-11-25 열람)"
+  - "https://namu.wiki/w/블루%20아카이브/대결전 (토토인·토인인·3속성 용례, 세 속성 점수 합산 순위, 2026-11-28 열람)"
+  - "https://namu.wiki/w/블루%20아카이브/종합전술시험 (Joint Firing Drill, 2026-11-25 열람)"
+  - "https://namu.wiki/w/블루%20아카이브/업무 (特別依頼·Commissions, 경던 용례, 2026-11-25 열람)"
   - "https://namu.wiki/w/블루%20아카이브/현상수배 (指名手配·Bounty, 2026-11-25 열람)"
   - "https://namu.wiki/w/블루%20아카이브/학원교류회 (学園交流会·Scrimmage, 2026-11-25 열람)"
-  - "https://namu.wiki/w/블루%20아카이브/편성 (방깎·장판 용례 2026-11-26 열람, 5.2.3 서포터의 인권 캐릭터 용례 2026-12-13 열람)"
   - "https://game8.jp/blue-archive/744568 (セレクトチケット, 2026-11-27 열람)"
   - "디시인사이드 블루 아카이브 갤러리 글 제목: '쌀숭 열차 토먼트 조합' (2026-11-29 열람), '페로로 4004 이거 1프레임 늦으면 바로 밀리는건가?'·'4003~4004 난이도 어떤지 아는 사람'·'4005+로 도망가는게 맞는거같은데' (2026-12-12 열람)"
-  - "https://www.inven.co.kr/board/party/6553/408 (한국 서버 5주년 무료 페스 선택권, 2026-11-29 열람)"
   - "https://kamigame.jp/bluearchive/page/355020914322081320.html (募集の封筒, 모집 연출 색, 2026-12-01 열람)"
   - "https://game8.jp/blue-archive/653325 (模擬総力戦, 2026-12-02 열람)"
   - "https://myanimelist.net/character/288550 (Plana: 싯딤의 상자 OS, 다른 시간대의 아로나, 2026-12-03 열람)"
   - "batorment 학생 검색: 프라나는 학생 목록에 없음 (2026-12-03)"
   - "https://www.gamemeca.com/en/view.php?gid=1775268 (연합작전은 모든 유저가 참여하는 기간 한정 월드 레이드, 2026-12-05 열람)"
   - "https://www.ggemguide.com/guides/mobile/785/ (엘레프 성작 순서: 성작은 엘레프로 성급을 올리는 것, 2026-12-06 열람)"
-  - "https://namu.moe/w/%EC%8B%A4%EC%9E%A5 (實裝: 게임에 콘텐츠를 추가하는 것, 2026-12-06 열람)"
-  - "디시인사이드 블루 아카이브 총력전 갤러리가 총력전과 대결전을 같이 다룸 (2026-12-06 열람)"
   - "https://schaledb.com/data/kr/items.min.json, https://forum.nexon.com/bluearchive-en/board_view?board=3222&thread=2523158 (상급 총력전 코인·Advanced Total Assault Coin, 2026-12-15 열람)"
   - "https://namu.moe/w/딜찍누 (딜로 찍어 누르기, 패턴을 쓰기 전에 극딜로 잡는 것, 2026-12-17 열람)"
   - "에펨코리아 블루 아카이브 게시판 글 '뉴비 가이드 11. 인연 랭크, 카페, 스케줄'·'학생 인연 랭크에 대한 공략': 이격 학생끼리 인연 랭크 보너스 합산 (2026-12-19 열람)"
@@ -69,7 +64,7 @@ updated: 2026-12-19
 
 | 한국어 | 일본어 | 영어 | 비고 |
 | --- | --- | --- | --- |
-| 노말 | | NORMAL | 총력전 난이도는 NORMAL → HARD → VERYHARD → HARDCORE → EXTREME → INSANE → TORMENT → LUNATIC 순서로 올라감. 가장 낮은 것은 NORMAL, 가장 높은 것은 LUNATIC ([beginner.md](guides/beginner.md)) |
+| 노말 | | NORMAL | 난이도 순서는 [beginner.md](guides/beginner.md) |
 | 하드 | | HARD | |
 | 베리하드 | | VERYHARD | |
 | 하드코어 | | HARDCORE | |
@@ -251,37 +246,17 @@ updated: 2026-12-19
 | 빛만튀   | 빛나는 페로로 1-2마리만 때리고 퇴각하는 전략 | [perorodzilla.md](raids/perorodzilla.md) |
 | 민초택틱 | 안전지대에 탱커를 세우고 이동속도 감소 EX를 쿠로에게 걸어 쿠로가 자기 차에 맞게 하는 택틱 | [shiro_kuro.md](raids/shiro_kuro.md) |
 | 미래시   | 먼저 서비스한 일본 서버의 업데이트·시즌 기록으로 다른 서버의 앞날을 미리 보는 것 | [beginner.md](guides/beginner.md) |
-| 플레 / 플레컷 / 플래컷 / 플레택틱 / 플레권 | 플레는 플래티넘(총력전·대결전 최상위 등급. 총력전은 일본 서버 20,000위, 한국 서버 12,000위 이내). 플레컷은 플래티넘 커트라인 점수, 플레택틱은 플래티넘에 드는 편성, 플레권은 플래티넘에 드는 순위. 난이도 이름이 아니고, 플레권은 모집 [선택권](guides/recruitment.md) 같은 아이템이 아님 | [beginner.md](guides/beginner.md) |
-| 골드 | 플래티넘 다음 등급. 총력전은 일본 서버 20,001~120,000위, 한국 서버 12,001~55,000위. 재화 골드가 아님 | [beginner.md](guides/beginner.md) |
-| 페스 / 페스캐 / 패스캐 | 페스는 페스 모집, 페스캐는 페스 모집에서만 얻는 학생(히나(드레스)·호시노(수영복) 등). 이름에 (드레스)가 붙은 학생을 가리키는 말이 아님. 패스캐·패스 선택권은 페스캐·[페스 선택권](guides/recruitment.md)을 잘못 쓴 말 | [recruitment.md](guides/recruitment.md) |
-| 익스 / 익스모드 / 익스트림 모드 | 난이도 EXTREME. INSANE 바로 아래이고 TORMENT·LUNATIC과 다른 난이도 | [beginner.md](guides/beginner.md) |
-| 걍클 / 걍클고 | "그냥 클리어 (가자)". 점수·순위와 상관없이 클리어만 노리는 것. 학생 이름이 아님 | user-feedback (2026-10-22) |
 | 설거지 / 설거지 파티 | 앞 파티가 남긴 보스 체력을 다음 파티로 마저 처리하는 것, 또는 그 파티 | 나무위키 그레고리오 문서 (2026-10-25) |
 | 침수 | 컷이 올라가 어떤 난이도 클리어 점수가 한 등급 아래(플래티넘 → 골드 등)로 밀려나는 것. 등급 기준이 서버마다 달라 판정도 서버별 | [beginner.md](guides/beginner.md) |
-| 천장 | 모집 횟수를 채우면 픽업 학생을 확정으로 얻는 장치. 지금은 스택 200개 | [recruitment.md](guides/recruitment.md) |
 | 토토인 / 토인인 | 대결전 세 장갑의 최고 난이도 구성. 토토인은 TORMENT 둘·INSANE 하나(일본 서버 시즌 27부터), 토인인은 TORMENT 하나·INSANE 둘(그 전). 학생·보스 이름이 아님 | [beginner.md](guides/beginner.md) |
 | 속성 / 3속성 | 대결전에서 장갑 하나의 전투를 속성 하나라고 부름. 3속성은 그 시즌의 세 장갑 전투 전부. 학생의 공격 타입을 가리키는 말이 아님 | [beginner.md](guides/beginner.md) |
-| 폭발 덱 / 관통 덱 / 신비 덱 / 진동 덱 | 대결전에서 그 공격 타입이 약점인 장갑 전투에 쓰는 파티. 폭발 덱은 경장갑, 관통 덱은 중장갑, 신비 덱은 특수장갑, 진동 덱은 탄력장갑 전투의 파티. 버퍼는 공격 타입과 상관없이 넣어서 파티의 학생이 모두 그 타입은 아님 | [beginner.md](guides/beginner.md) |
-| 택틱 | 편성과 운영 방식 | [beginner.md](guides/beginner.md) |
 | 족보 / 국룰 파티 | 그 시즌에 가장 많이 쓴 파티 | [raid_parties.md](guides/raid_parties.md) |
-| 날먹 | 육성을 거의 하지 않고 조력자 딜러에 기대어 깨는 것, 또는 그런 편성 | [newbie_raid.md](guides/newbie_raid.md) |
-| 버퍼 | 아군에게 공격력·치명 대미지·EX 대미지·코스트 같은 버프를 주는 학생. 게임의 역할 분류에 버퍼는 없고, 버퍼라고 부르는 학생의 역할은 대개 서포터. 키사키 말고도 나기사(수영복)·이부키(수영복)처럼 아군 버프 스킬이 있는 서포터는 버퍼. 버퍼인지는 학생 스킬로 가림 | [skill_build_trends.md](notes/skill_build_trends.md) |
-| 인권 / 인권캐 / 인권 버퍼 | 없으면 총력전·대결전 편성이 안 돼서 픽업 때 꼭 데려가는 학생. 서브 스킬로 아군 코스트 회복력을 올리는 서포터를 주로 이렇게 부름 | |
 | 4004 / 4005+ | 점수의 앞 네 자리(만 단위)로 점수대를 부르는 말. 4004는 4,004만 점대, 4005+는 4,005만 점 이상. TORMENT 기록은 4,000만 점 남짓까지이고 LUNATIC은 5,000만 점대 | [beginner.md](guides/beginner.md) |
-| 고점 | 높은 점수 구간, 곧 상위권 기록. 보스 이름이 아님 | [beginner.md](guides/beginner.md) |
-| 방깎 | 적 방어력 감소 디버프 | [stat_guide.md](guides/stat_guide.md) |
-| 장판 | 바닥에 깔아 범위 안에 있는 동안 걸리는 버프·디버프. 같은 계열 다른 스킬과 겹침 | [stat_guide.md](guides/stat_guide.md) |
 | 경던 | 특별의뢰 가운데 활동 보고서가 나오는 거점 방어 | [bounty_commission_scrimmage.md](guides/bounty_commission_scrimmage.md) |
 | 전1 / 전2 / 전3 / 전4 | 전용무기 성급. 전3은 전용무기 3성. 전 없이 3성이라고만 쓰면 학생 성급 | [beginner.md](guides/beginner.md) |
 | M777 / 5MMM / 1스 / 2스 / 3스 | 스킬 레벨 표기. 네 자리가 EX·노말·패시브·서브 순서이고 M은 만렙(EX 5, 나머지 10), 숫자는 그 레벨. M777은 EX 5·노말 7·패시브 7·서브 7. 1스·2스·3스는 노말·패시브·서브 스킬이라 2스 만렙은 패시브 10 | [skill_build_trends.md](notes/skill_build_trends.md) |
-| 1팟 / 1파티 | 파티 하나로 보스를 잡는 것, 또는 여러 파티로 깬 기록의 첫 번째 파티 | [beginner.md](guides/beginner.md) |
-| 1팟클 | 파티 하나로 보스를 잡는 것 | [beginner.md](guides/beginner.md) |
-| 1페 / 2페 / 1페이즈 / 2페이즈 | 페이즈가 나뉜 보스의 전반전 / 후반전. 와카모를 잡으면 호버크래프트가 나오는 2연전에서는 호버크래프트가 2페 | [drumbarka.md](raids/drumbarka.md), [nightmare.md](raids/nightmare.md), [wakamo.md](raids/wakamo.md) |
 | 모의 총력전 / 모의전 | 지금까지 열린 총력전 보스를 그 보스에 나왔던 난이도로 시즌과 상관없이 치는 연습 모드. 보상·순위가 없어 사이트 기록에 없음 | [beginner.md](guides/beginner.md) |
-| 총대결전 | 총력전과 대결전을 묶어 부르는 말. 컨텐츠 이름이 아님 | [beginner.md](guides/beginner.md) |
 | 성작 | 엘레프로 학생 성급(신비 해방)이나 전용무기 성급을 올리는 것 | [eligma.md](guides/eligma.md) |
-| 실장 | 게임에 새 학생·컨텐츠가 추가되는 것(일본어 実装). 학생 이름의 일부가 아님 | |
 | 이격 | 같은 학생이 다른 스타일로 따로 나온 것. 히나의 이격은 히나(수영복)·히나(드레스). 이격끼리는 인연 랭크 보너스가 합쳐짐 | [beginner.md](guides/beginner.md) |
 | 실로로 | 실내 지형 [페로로지라](raids/perorodzilla.md) 총력전. 최근은 시즌 92. 시로쿠로를 가리키는 말이 아님 | [s92_perorodzilla_meta.md](notes/s92_perorodzilla_meta.md) |
 | 딜찍누 | 딜로 찍어 누르기. 기믹을 풀거나 버티는 대신 딜러와 버프를 몰아 보스가 패턴을 쓰기 전에 잡는 공략 | [beginner.md](guides/beginner.md) |
-| 두 번 쓰기 / 2번 쓰는 / 노중복 | 두 번 쓰기는 같은 학생을 한 파티에는 내 학생으로, 다른 파티에는 조력자로 빌려서 두 번 넣는 편성. 전용무기 2성(전2)을 가리키는 말이 아님. 노중복은 반대로 조력자까지 쳐도 두 번 넣은 학생이 없는 편성 | [s92_perorodzilla_meta.md](notes/s92_perorodzilla_meta.md) |
