@@ -1,5 +1,7 @@
 # Blue Archive — 변경 기록 (append-only, 최신이 위)
 
+- 2026-12-21 | ai | guides/stat_guide.md·index.md | EX 대미지 버프가 EX로 건 오한·중독 지속 피해와 와카모 추가 피해에 피해가 들어가는 순간 기준으로 붙고 강화형 EX와 시로코*테러 수류탄에는 붙지 않는다는 절을 넣음 | AppMedia キサキの評価
+
 - 2026-12-20 | ai | guides/bond.md·guides/content_guide.md·guides/beginner.md·index.md | 인연 랭크가 주는 능력치(랭크 50까지)와 성급별 랭크 상한, 스케줄·카페 경험치를 넣고, Yuzu Trends 설명을 한국 서버 통계가 2025-09-09 뒤로 멈춘 실제 내용과 육성 플래너로 고치고 입문 가이드에 한국 서버 순위 기록이 없다는 줄을 넣음 | AppMedia 絆ランク上げのメリット, yuzutrends.app 첫 화면
 
 - 2026-12-14 | ai | guides/mission.md·guides/eligma.md·index.md | 임무 문서에 계정 레벨과 학생 레벨 절을 넣고 엘리그마 문서에 가진 엘레프를 뺀 엘리그마 계산식을 넣음 | game8 生徒レベルの上げ方, 엘리그마 문서의 가격 구간
