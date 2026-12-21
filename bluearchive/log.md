@@ -1,6 +1,6 @@
 # Blue Archive — 변경 기록 (append-only, 최신이 위)
 
-- 2026-12-21 | ai | glossary.md·guides/beginner.md·guides/stat_guide.md·notes/3s38_geburah_meta.md·index.md·AGENTS.md | 조금만 생각하면 아는 용어 줄과 문장을 지우고 그런 내용을 넣지 않는다는 규칙을 AGENTS.md에 넣고, 스탯 가이드에 EX 대미지 버프가 붙는 피해 절을 넣음 | 유지보수자 지시, AppMedia キサキの評価
+- 2026-12-21 | ai | glossary.md·guides 9개·raids 15개·notes 시즌 리포트 29개·notes/skill_build_trends.md·index.md·AGENTS.md | 조금만 생각하면 아는 용어 줄과 문장, 있는 숫자로 셈한 값, 같은 문서 안의 되풀이를 지우고 그런 내용을 넣지 않는다는 규칙을 AGENTS.md에 넣고, 스탯 가이드에 EX 대미지 버프가 붙는 피해 절을 넣음 | 유지보수자 지시, AppMedia キサキの評価
 
 - 2026-12-20 | ai | guides/bond.md·guides/content_guide.md·guides/beginner.md·index.md | 인연 랭크가 주는 능력치(랭크 50까지)와 성급별 랭크 상한, 스케줄·카페 경험치를 넣고, Yuzu Trends 설명을 한국 서버 통계가 2025-09-09 뒤로 멈춘 실제 내용과 육성 플래너로 고치고 입문 가이드에 한국 서버 순위 기록이 없다는 줄을 넣음 | AppMedia 絆ランク上げのメリット, yuzutrends.app 첫 화면
 
